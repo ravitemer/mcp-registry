@@ -1,0 +1,29 @@
+id: arteon_tools
+name: Arteon Tools
+description: >-
+  Free hosted MCP server with eight read-only tools: convert about 1,200 units,
+  count words and characters, score readability, check WCAG contrast, convert
+  color formats and Roman numerals, and search the Arteon tool catalog. No account
+  or API key needed.
+author: Arteon
+url: https://arteontools.com/ai-assistants
+category: productivity
+tags:
+  - unit-conversion
+  - word-count
+  - readability
+  - accessibility
+  - color
+installations:
+  - name: Remote (Streamable HTTP)
+    description: Connect to the hosted endpoint. No API key required.
+    config: |-
+      {
+        "type": "streamable-http",
+        "url": "https://arteontools.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+featured: false
+verified: false
