@@ -1,0 +1,30 @@
+id: sandscale
+name: Sandscale
+description: >-
+  Hosted MCP server for Sandscale, which gives each coding agent its own
+  Firecracker microVM. Agents create sandboxes, run commands and move files from
+  Claude Code, Codex, Cursor or any MCP client. Sign in with OAuth. Billing is
+  per awake vCPU-hour, and there is a free plan.
+author: Sandscale
+url: https://sandscale.dev/docs
+category: development
+tags:
+  - sandbox
+  - microvm
+  - firecracker
+  - code-execution
+  - coding-agents
+installations:
+  - name: Remote
+    description: Hosted streamable HTTP server, signed in with OAuth
+    config: |-
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.sandscale.dev/mcp"
+      }
+    prerequisites:
+      - Sandscale account
+    transports:
+      - streamable-http
+featured: false
+verified: false
