@@ -1,19 +1,15 @@
 id: sandscale
 name: Sandscale
 description: >-
-  Hosted MCP server for Sandscale, which gives each coding agent its own
-  Firecracker microVM. Agents create sandboxes, run commands and move files from
-  Claude Code, Codex, Cursor or any MCP client. Sign in with OAuth. Billing is
-  per awake vCPU-hour, and there is a free plan.
+  Hosted remote MCP for Sandscale. Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
+  Sign in with OAuth. Billing is per awake vCPU-hour, and there is a free plan.
 author: Sandscale
 url: https://sandscale.dev/docs
 category: development
 tags:
-  - sandbox
-  - microvm
-  - firecracker
-  - code-execution
-  - coding-agents
+  - mcp
+  - developer-tools
+  - cloud
 installations:
   - name: Remote
     description: Hosted streamable HTTP server, signed in with OAuth
