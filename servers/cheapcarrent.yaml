@@ -1,0 +1,29 @@
+id: cheapcarrent
+name: CheapCarRent Search
+description: >-
+  Read-only car rental search across local rental companies. Look up cities and
+  airports, then get live availability and prices for chosen dates. Tools:
+  list_locations and search_cars. No authentication required.
+author: CheapCarRent
+url: https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp
+license: MIT
+category: travel
+tags:
+  - travel
+  - car-rental
+  - search
+  - prices
+  - remote
+installations:
+  - name: Remote
+    description: Hosted Streamable HTTP endpoint, no API key
+    config: |-
+      {
+        "type": "streamable-http",
+        "url": "https://cheapcarent.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+featured: false
+verified: false
