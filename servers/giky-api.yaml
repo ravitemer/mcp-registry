@@ -1,0 +1,21 @@
+id: giky_api
+name: Giky API
+description: Discover image, video, music, and voice models and inspect their input schemas before building generation workflows. Model discovery is public. Account task tools require a Giky API key, and task creation can use credits.
+author: Giky API
+url: https://gikyapi.com/docs/mcp/
+category: development
+tags:
+  - media
+  - model-catalog
+  - input-schemas
+installations:
+  - name: Remote
+    description: Connect over Streamable HTTP for anonymous model discovery. This example does not provide an API key.
+    config: |
+      {
+        "url": "https://gikyapi.com/mcp"
+      }
+    transports:
+      - streamable-http
+featured: false
+verified: false
