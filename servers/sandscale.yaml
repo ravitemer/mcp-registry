@@ -1,0 +1,26 @@
+id: sandscale
+name: Sandscale
+description: >-
+  Hosted remote MCP for Sandscale. Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
+  Sign in with OAuth. Billing is per awake vCPU-hour, and there is a free plan.
+author: Sandscale
+url: https://sandscale.dev/docs
+category: development
+tags:
+  - mcp
+  - developer-tools
+  - cloud
+installations:
+  - name: Remote
+    description: Hosted streamable HTTP server, signed in with OAuth
+    config: |-
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.sandscale.dev/mcp"
+      }
+    prerequisites:
+      - Sandscale account
+    transports:
+      - streamable-http
+featured: false
+verified: false
