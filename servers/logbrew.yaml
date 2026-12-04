@@ -1,0 +1,48 @@
+id: logbrew
+name: LogBrew
+description: >-
+  Gives AI agents read access to LogBrew error monitoring, logs, traces, and
+  product analytics: list open issues, read a stack trace with the logs around
+  it, follow a slow trace, and check what changed after a release.
+author: LogBrew
+url: https://docs.logbrew.co/guides/mcp
+category: development
+tags:
+  - error-tracking
+  - logging
+  - tracing
+  - observability
+  - product-analytics
+  - debugging
+installations:
+  - name: Remote (OAuth)
+    description: Sign in with your LogBrew account in the browser.
+    config: |-
+      {
+        "url": "https://logbrew.co/mcp"
+      }
+    prerequisites:
+      - LogBrew account
+    transports:
+      - streamable-http
+  - name: Remote (read key)
+    description: For clients without OAuth. A project read key reads 1 project and cannot change anything.
+    config: |-
+      {
+        "url": "https://logbrew.co/mcp",
+        "headers": {
+          "Authorization": "Bearer ${LOGBREW_READ_KEY}"
+        }
+      }
+    prerequisites:
+      - LogBrew account
+      - LogBrew project read key
+    parameters:
+      - name: LogBrew Project Read Key
+        key: LOGBREW_READ_KEY
+        description: Create one with `logbrew projects keys create <project-id> --kind read` (https://docs.logbrew.co/guides/verify-setup)
+        placeholder: your_logbrew_read_key
+    transports:
+      - streamable-http
+featured: false
+verified: false
