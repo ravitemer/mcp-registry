@@ -1,0 +1,28 @@
+id: soloknuckle
+name: Soloknuckle
+description: Zero-config production hygiene MCP server for AI coding agents; secrets, forbidden patterns, lint/typecheck/tests, a11y.
+author: z99wE
+url: https://github.com/z99wE/soloknuckle
+license: ISC
+category: development
+tags:
+  - production-hygiene
+  - secrets
+  - security
+  - testing
+  - accessibility
+  - ci
+installations:
+  - name: NPX
+    description: Run pinned soloknuckle MCP server over stdio.
+    config: |
+      {
+        "command": "npx",
+        "args": ["-y", "soloknuckle-mcp@1.3.6"]
+      }
+    prerequisites:
+      - Node.js >=20
+    transports:
+      - stdio
+featured: false
+verified: false
