@@ -1,0 +1,41 @@
+id: socialmediascraper
+name: SocialMediaScraper
+description: 'MIT Node stdio adapter: discover a 197-operation catalog (2026-11-23.2), inspect schemas
+  and preview unsent requests; this profile disables paid execution with estimate budget0, not a billing
+  cap. Live data separately requires your key, prepaid balance and opt-in. Docs: https://socialmediascraper.org/docs/
+  Pricing: https://socialmediascraper.org/pricing/'
+author: SocialMediaScraper (aistudio12)
+url: https://socialmediascraper.org/
+license: MIT
+category: development
+tags:
+- social-media
+- api
+- research
+- request-planning
+- offline-preview
+installations:
+- name: Custom (npm exec / GitHub release)
+  description: 'Uses the existing public v0.1.1 development-release archive, not an unverified npm package-name
+    install. Source: https://github.com/aistudio12/socialmediascraper-mcp-node ; archive SHA-256 98d24faf67114de1596645e40f5808fe514c0acec27a0b8c410aa735439fcc0e.
+    Starts stdio and waits for a client. search_operations, inspect_operation and preview_request work
+    locally; execute_request remains disabled. No provider key is collected or inherited by this offline
+    configuration. Preview output is an unsent plan/estimate, not retrieved user data. The 20 MIT task
+    Skills at https://github.com/aistudio12/socialmediascraper-skills are separate instructions, not20servers.
+    Refer to official docs/pricing before manually configuring separately authorized paid access; budgets/estimates
+    are not current quotes, reserved credits or account billing limits. No hosted OAuth, model or paid-data
+    call is tested by this registry submission.'
+  config: "{\n  \"command\": \"npm\",\n  \"args\": [\n    \"exec\",\n    \"--yes\",\n    \"--ignore-scripts\"\
+    ,\n    \"--no-audit\",\n    \"--no-fund\",\n    \"--package=https://github.com/aistudio12/socialmediascraper-mcp-node/releases/download/v0.1.1/socialmediascraper-mcp-0.1.1.tgz\"\
+    ,\n    \"--\",\n    \"socialmediascraper-mcp\"\n  ],\n  \"env\": {\n    \"SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS\"\
+    : \"false\",\n    \"SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD\": \"0\",\n    \"SOCIALMEDIASCRAPER_API_KEY\"\
+    : \"\"\n  }\n}"
+  prerequisites:
+  - Node.js >=20 declared; retained adapter verified on Node22.22.3/macOS, Node20 and other OS runtime
+    not directly tested
+  - npm; network access for first archive/dependency setup
+  - An MCP stdio client; no model or provider key required for this offline profile
+  transports:
+  - stdio
+featured: false
+verified: false
