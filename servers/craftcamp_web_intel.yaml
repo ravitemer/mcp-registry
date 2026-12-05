@@ -1,0 +1,57 @@
+id: craftcamp_web_intel
+name: CraftCamp Web Intelligence
+description: >-
+  Ten hosted Streamable HTTP web-intelligence MCP servers on Apify
+  (salmon_chaparral): multi-ATS jobs, B2B domain contacts & DNS hygiene,
+  Shopify store/app intel, llms.txt/SEO auditor, iOS/Play Store reviews,
+  Google News/RSS, Polymarket/Kalshi odds, SEC EDGAR filings,
+  Substack/Podcasts, and Chrome/VS Code/WP extensions.
+author: CraftCamp1
+url: https://github.com/CraftCamp1/apify-mcp-servers
+license: MIT
+category: web-scraping
+tags:
+  - web-scraping
+  - data-extraction
+  - seo
+  - ecommerce
+  - sec-edgar
+  - jobs
+  - apify
+  - remote
+installations:
+  - name: Remote (OAuth 2.1)
+    description: >-
+      Hosted Streamable HTTP endpoint on Apify using native OAuth 2.1
+      (no API token required; $0 Actor start fee, $5/mo free Apify credit).
+    config: |-
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+  - name: Remote (Bearer Token)
+    description: >-
+      Hosted Streamable HTTP endpoint on Apify using an Apify API token for
+      clients without OAuth 2.1.
+    config: |-
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel",
+        "headers": {
+          "Authorization": "Bearer ${APIFY_TOKEN}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: Apify API Token
+        key: APIFY_TOKEN
+        description: Apify API token from https://console.apify.com/settings/integrations
+        placeholder: apify_api_xxxxxxxxxxxxxxxx
+        required: true
+    transports:
+      - streamable-http
+featured: false
+verified: false
