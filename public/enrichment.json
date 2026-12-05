@@ -1,176 +1,176 @@
 {
   "version": "1.0.0",
-  "lastUpdated": 1796394168,
+  "lastUpdated": 1796483741,
   "servers": {
     "filesystem": {
-      "stars": 92529,
-      "lastCommit": 1796038709,
-      "updatedAt": 1796394168
+      "stars": 92555,
+      "lastCommit": 1796461523,
+      "updatedAt": 1796483741
     },
     "github": {
-      "stars": 34965,
+      "stars": 34992,
       "lastCommit": 1796392035,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "context7": {
-      "stars": 65865,
-      "lastCommit": 1796391909,
-      "updatedAt": 1796394168
+      "stars": 65927,
+      "lastCommit": 1796405300,
+      "updatedAt": 1796483741
     },
     "sequentialthinking": {
-      "stars": 92529,
-      "lastCommit": 1796038709,
-      "updatedAt": 1796394168
+      "stars": 92555,
+      "lastCommit": 1796461523,
+      "updatedAt": 1796483741
     },
     "apify": {
-      "stars": 19254,
-      "lastCommit": 1796389762,
-      "updatedAt": 1796394168
+      "stars": 19373,
+      "lastCommit": 1796463810,
+      "updatedAt": 1796483741
     },
     "aws_kb_retrieval_server": {
       "stars": 304,
       "lastCommit": 1748455032,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "brave_search": {
       "stars": 304,
       "lastCommit": 1748455032,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "browserbase": {
-      "stars": 3396,
+      "stars": 3395,
       "lastCommit": 1784584094,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "git": {
-      "stars": 92529,
-      "lastCommit": 1796038709,
-      "updatedAt": 1796394168
+      "stars": 92555,
+      "lastCommit": 1796461523,
+      "updatedAt": 1796483741
     },
     "gitlab": {
       "stars": 304,
       "lastCommit": 1748455032,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "memory": {
-      "stars": 92529,
-      "lastCommit": 1796038709,
-      "updatedAt": 1796394168
+      "stars": 92555,
+      "lastCommit": 1796461523,
+      "updatedAt": 1796483741
     },
     "postgres": {
       "stars": 304,
       "lastCommit": 1748455032,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "puppeteer": {
       "stars": 304,
       "lastCommit": 1748455032,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "redis": {
       "stars": 304,
       "lastCommit": 1748455032,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "sentry": {
       "stars": 304,
       "lastCommit": 1748455032,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "slack": {
       "stars": 304,
       "lastCommit": 1748455032,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "sqlite": {
       "stars": 304,
       "lastCommit": 1748455032,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "stripe": {
       "stars": 2114,
-      "lastCommit": 1796339814,
-      "updatedAt": 1796394168
+      "lastCommit": 1796419966,
+      "updatedAt": 1796483741
     },
     "tavily": {
-      "stars": 2511,
+      "stars": 2512,
       "lastCommit": 1795004106,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "time": {
-      "stars": 92529,
-      "lastCommit": 1796038709,
-      "updatedAt": 1796394168
+      "stars": 92555,
+      "lastCommit": 1796461523,
+      "updatedAt": 1796483741
     },
     "esignatures": {
       "stars": 40,
       "lastCommit": 1794919005,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "riza": {
       "stars": 13,
       "lastCommit": 1734466929,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "fetch": {
-      "stars": 92529,
-      "lastCommit": 1796038709,
-      "updatedAt": 1796394168
+      "stars": 92555,
+      "lastCommit": 1796461523,
+      "updatedAt": 1796483741
     },
     "vapi": {
       "stars": 58,
-      "lastCommit": 1796348775,
-      "updatedAt": 1796394168
+      "lastCommit": 1796419188,
+      "updatedAt": 1796483741
     },
     "browser_tools": {
-      "stars": 7349,
+      "stars": 7347,
       "lastCommit": 1793214379,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "figma": {
-      "stars": 16384,
+      "stars": 16386,
       "lastCommit": 1794781362,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "firecrawl": {
-      "stars": 7991,
-      "lastCommit": 1796374858,
-      "updatedAt": 1796394168
+      "stars": 7996,
+      "lastCommit": 1796483717,
+      "updatedAt": 1796483741
     },
     "perplexity": {
       "stars": 311,
       "lastCommit": 1743096750,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "playwright": {
-      "stars": 40508,
+      "stars": 40554,
       "lastCommit": 1796164439,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "task_master": {
-      "stars": 28602,
+      "stars": 28594,
       "lastCommit": 1796170624,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "aws_docs": {
       "stars": 9993,
-      "lastCommit": 1796343415,
-      "updatedAt": 1796394168
+      "lastCommit": 1796429765,
+      "updatedAt": 1796483741
     },
     "blender": {
-      "stars": 37177,
+      "stars": 37374,
       "lastCommit": 1796384909,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "magic": {
-      "stars": 6812,
+      "stars": 6832,
       "lastCommit": 1788986302,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "supabase": {
       "stars": 837,
       "lastCommit": 1787344039,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     },
     "bgpt": {
       "stars": 43,
@@ -180,7 +180,7 @@
     "intodns_mcp": {
       "stars": 2,
       "lastCommit": 1793132362,
-      "updatedAt": 1796394168
+      "updatedAt": 1796483741
     }
   }
 }
