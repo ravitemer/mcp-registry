@@ -1,0 +1,29 @@
+id: sprites_ads
+name: Sprites Ads
+description: >-
+  Hosted MCP server from Sprites, an AI marketing agent for Google, Meta,
+  LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO. Changes are
+  proposed as approval cards and only run after you approve them.
+author: sprites-ai
+url: https://github.com/sprites-ai/ads-mcp-servers
+license: MIT
+category: marketing
+tags:
+  - ads
+  - marketing
+  - google-ads
+  - meta-ads
+  - seo
+  - remote
+installations:
+  - name: Remote
+    description: Hosted streamable HTTP endpoint with OAuth 2.1 sign-in
+    config: |-
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.sprites.ai/mcp"
+      }
+    transports:
+      - streamable-http
+featured: false
+verified: false
