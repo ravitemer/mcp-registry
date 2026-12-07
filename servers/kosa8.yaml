@@ -1,0 +1,45 @@
+id: kosa8
+name: kosa8
+description: >-
+  Zero Trust cybersecurity infrastructure for AI agents. Run commands, code,
+  builds and servers in sealed kosa8 Cloud microVMs: host-enforced egress rules,
+  secrets kept out of the sandbox, snapshots and forks, preview URLs, GitHub
+  pull requests and a signed audit log.
+author: kosa8
+url: https://docs.kosa8.com/guides/cloud-mcp/
+category: code-interpreter
+tags:
+  - sandbox
+  - microvm
+  - code-execution
+  - security
+  - zero-trust
+  - agents
+installations:
+  - name: Remote (OAuth)
+    description: Hosted server; sign in to kosa8 in the browser on first use
+    config: |-
+      {
+        "url": "https://api.kosa8.com/mcp"
+      }
+    transports:
+      - streamable-http
+  - name: Remote (API key)
+    description: Hosted server with a kosa8 Cloud API key
+    config: |-
+      {
+        "url": "https://api.kosa8.com/mcp",
+        "headers": {
+          "Authorization": "Bearer ${KOSA8_API_KEY}"
+        }
+      }
+    parameters:
+      - name: kosa8 Cloud API key
+        key: KOSA8_API_KEY
+        description: Create one at https://app.kosa8.com
+        placeholder: k8c_live_...
+        required: true
+    transports:
+      - streamable-http
+featured: false
+verified: false
