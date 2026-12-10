@@ -1,0 +1,25 @@
+id: revenue_scout
+name: Revenue Scout
+description: Find and review sales opportunities in public social conversations with the original posts, supporting evidence
+  and reply drafts.
+author: Akii Technologies
+url: https://revenuescout.ai/product/agents
+category: productivity
+tags:
+- sales
+- prospecting
+- lead-research
+installations:
+- name: Remote
+  description: Use a scoped Revenue Scout API key from your account. Choose only the brands and permissions your agent needs.
+  config: "{\n  \"url\": \"https://revenuescout.ai/api/mcp\",\n  \"headers\": {\n    \"Authorization\": \"Bearer ${REVENUE_SCOUT_API_KEY}\"\
+    \n  }\n}"
+  parameters:
+  - name: Revenue Scout API key
+    key: REVENUE_SCOUT_API_KEY
+    description: Scoped key created through Revenue Scout Settings. Keep the key private.
+    required: true
+  transports:
+  - streamable-http
+featured: false
+verified: false
