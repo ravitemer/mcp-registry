@@ -1,0 +1,30 @@
+id: podhoc
+name: Podhoc
+description: >-
+  Create private podcasts from source material. Choose the language, duration
+  and voice, check the credit estimate, then generate and download the audio.
+  Generation uses Podhoc credits.
+author: Nexo Apex SL
+url: https://podhoc.com/integrations/ai-agents/
+license: Proprietary (hosted service)
+category: audio
+tags:
+  - podcasts
+  - audio
+  - research
+  - text-to-speech
+installations:
+  - name: Remote
+    config: |-
+      {
+        "type": "streamable-http",
+        "url": "https://api-ext.podhoc.com/v1/mcp",
+        "headers": { "X-Api-Key": "${env:PODHOC_API_KEY}" }
+      }
+    prerequisites:
+      - An active or trialing Podhoc Pro account
+      - Set PODHOC_API_KEY in the environment where you start MCP Hub. Create a scoped key with an expiry and credit limit at https://app.podhoc.com/account/api-access.
+    transports:
+      - streamable-http
+featured: false
+verified: false
