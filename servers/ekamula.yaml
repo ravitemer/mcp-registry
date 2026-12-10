@@ -1,0 +1,26 @@
+id: ekamula
+name: Ekamula
+description: >-
+  Long-term memory for your AI. Say it once and every AI remembers: personal
+  memory only you can see, and organization memory your team's AI shares. Sign
+  in with OAuth when prompted.
+author: Walkover
+url: https://github.com/walkover-mcp/ekamula
+category: productivity
+tags:
+  - memory
+  - knowledge
+  - remote
+installations:
+  - name: Remote
+    description: Hosted Streamable HTTP endpoint; sign in with OAuth when prompted
+    config: |-
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.ekamula.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+featured: false
+verified: false
