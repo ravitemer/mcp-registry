@@ -1,0 +1,28 @@
+id: ultra
+name: Ultra
+description: >-
+  Connects an AI assistant to a team's Ultra workspace. Search and update team
+  knowledge, find and run shared skills, create or find work cards, and use the
+  services the workspace has connected. Remote server with per-user OAuth sign-in.
+author: ultramcp
+url: https://github.com/ultramcp/ultra-plugins
+category: productivity
+tags:
+  - knowledge-base
+  - team-knowledge
+  - skills
+  - productivity
+  - remote
+installations:
+  - name: Remote
+    config: |-
+      {
+        "type": "streamable-http",
+        "url": "https://www.ultramcp.com/mcp"
+      }
+    prerequisites:
+      - An Ultra workspace account at https://www.ultramcp.com
+    transports:
+      - streamable-http
+featured: false
+verified: false
