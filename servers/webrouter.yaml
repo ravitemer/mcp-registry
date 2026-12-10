@@ -1,0 +1,27 @@
+id: webrouter
+name: WebRouter
+description: >-
+  Search public sources without an API key, then read the selected result as
+  Markdown using the same server. Queries and selected URLs are sent to the
+  serving providers.
+author: Nimbleway
+url: https://github.com/Nimbleway/webrouter
+category: web-search
+tags:
+  - web-search
+  - markdown
+installations:
+  - name: Local executable (macOS and Linux)
+    config: |-
+      {
+        "command": "sh",
+        "args": [
+          "-c",
+          "set -eu; d=$(mktemp -d); trap 'rm -rf \"$d\"' EXIT; cd \"$d\"; env -i HOME=\"$d\" PATH=\"$PATH\" WEB_ROUTER_MCP_TOOLS=search,extract WEB_ROUTER_MCP_LOAD_ENV=off web-router-mcp"
+        ]
+      }
+    prerequisites:
+      - "Install with uv tool install --python '>=3.11' --with 'mcp>=2.2,<3' --with python-dotenv webrouter==0.17.0"
+      - Ensure web-router-mcp is on MCPHub's PATH.
+    transports:
+      - stdio
