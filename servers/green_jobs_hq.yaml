@@ -1,0 +1,29 @@
+id: green_jobs_hq
+name: Green Jobs HQ
+description: >-
+  Search live climate, renewable-energy and sustainability jobs worldwide.
+  Filter by sector (solar, wind, storage, ESG, climate tech), job function,
+  country, remote status and salary. Free, read-only, no API key.
+author: freeman14
+url: https://github.com/freeman14/green-jobs-hq-mcp
+license: MIT
+category: job-search
+tags:
+  - jobs
+  - climate
+  - sustainability
+  - renewable-energy
+  - remote-jobs
+  - remote
+installations:
+  - name: Remote
+    description: Hosted server, no API key or signup.
+    config: |-
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.greenjobshq.com"
+      }
+    transports:
+      - streamable-http
+featured: false
+verified: false
