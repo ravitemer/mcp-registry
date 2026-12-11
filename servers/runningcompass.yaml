@@ -1,0 +1,26 @@
+id: runningcompass
+name: RunningCompass
+description: >-
+  Search public running events and retrieve race details from RunningCompass.
+  No account or API key is required.
+author: RunningCompass
+url: https://www.runningcompass.com/
+category: sports
+tags:
+  - running
+  - sports
+  - events
+  - race-calendar
+installations:
+  - name: Remote
+    description: Connect to the hosted Streamable HTTP MCP endpoint.
+    config: |-
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.runningcompass.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+featured: false
+verified: false
