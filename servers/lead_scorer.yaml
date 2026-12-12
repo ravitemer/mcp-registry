@@ -1,0 +1,31 @@
+id: lead_scorer
+name: Lead Scorer
+description: >-
+  Use your AI agent to monitor posts and comments, schedule approved LinkedIn
+  content, qualify prospects, prepare outreach drafts, and track opportunities
+  through close. Connect your Lead Scorer workspace with OAuth. The CRM has a
+  free plan, and some enrichment tools use credits.
+author: NYMPHAR.AI
+url: https://lead-scorer.com/docs/mcp
+license: Proprietary
+category: productivity
+tags:
+  - marketing
+  - sales
+  - crm
+  - lead-scoring
+  - linkedin
+  - remote
+installations:
+  - name: Remote
+    description: Connect to the hosted Streamable HTTP server and sign in with OAuth.
+    config: |-
+      {
+        "url": "https://mcp.lead-scorer.com/mcp"
+      }
+    prerequisites:
+      - Lead Scorer account (https://lead-scorer.com)
+    transports:
+      - streamable-http
+featured: false
+verified: false
