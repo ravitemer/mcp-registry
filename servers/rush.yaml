@@ -1,0 +1,29 @@
+id: rush
+name: Rush
+description: >-
+  Hand a task to an agent you define on Rush and get back a pull request with
+  checks, a report, files or an answer, with the record and cost of every run.
+  Start runs, wait on them, send follow-ups, read what changed, stop them, and
+  save reusable agents. Sign in with a Rush account (OAuth); no API key.
+author: Phoenix
+url: https://getrush.ai/docs/concepts/mcp-server/
+category: development
+tags:
+  - agents
+  - coding-agent
+  - pull-requests
+  - automation
+  - remote
+installations:
+  - name: Remote
+    description: Rush's hosted server; sign in with your Rush account when asked.
+    config: |-
+      {
+        "url": "https://api.phoenix.so/mcp"
+      }
+    prerequisites:
+      - Rush account (https://getrush.ai)
+    transports:
+      - streamable-http
+featured: false
+verified: false
