@@ -1,0 +1,28 @@
+id: mint
+name: Mint MCP Server
+description: >-
+  Generate, inspect, revise, and download static 3D models (GLB), PBR materials,
+  and coordinated asset packs from text prompts or reference images over remote
+  Streamable HTTP. Tool discovery is public; account operations use Mint OAuth
+  and generation consumes Mint Credits.
+author: Mint
+url: https://mcp.mint.gg/
+category: design
+tags:
+  - 3d
+  - glb
+  - 3d-modeling
+  - pbr-materials
+  - creative
+  - remote
+installations:
+  - name: Remote Streamable HTTP
+    description: Connect directly to Mint's hosted remote MCP endpoint using OAuth.
+    config: |-
+      {
+        "url": "https://mcp.mint.gg/mcp"
+      }
+    transports:
+      - streamable-http
+featured: false
+verified: false
