@@ -1,7 +1,7 @@
 id: magic_hour
 name: Magic Hour MCP
 description: >-
-  Official hosted MCP server for Magic Hour with 44 tools for generating and
+  Official hosted MCP server for Magic Hour with tools for generating and
   editing AI video, images, and audio. Supports uploads, asynchronous project
   polling, and exact media download retrieval.
 author: Magic Hour
