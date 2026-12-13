@@ -1,0 +1,29 @@
+id: holosol_ftl_composer
+name: Holosol FTL DeFi Composer MCP
+description: >-
+  Solana DeFi composer and 78-endpoint x402 v2 API gateway MCP server covering
+  live 37-DEX hot pools, LP analytics, token safety checks, IDL decoding, and
+  atomic route simulation at ftl.holosol.xyz.
+author: staccDOTsol
+url: https://github.com/staccDOTsol/ftl
+license: MIT
+category: developer-tools
+tags:
+  - solana
+  - defi
+  - x402
+  - dex
+  - swap
+  - liquidity
+installations:
+  - name: Streamable HTTP (Hosted)
+    description: Connect directly to the hosted Holosol FTL Streamable HTTP MCP endpoint.
+    config: |-
+      {
+        "url": "https://ftl.holosol.xyz/mcp",
+        "type": "streamable-http"
+      }
+    transports:
+      - streamable-http
+featured: false
+verified: false

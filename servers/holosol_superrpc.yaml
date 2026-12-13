@@ -1,0 +1,30 @@
+id: holosol_superrpc
+name: Holosol SuperRPC MCP
+description: >-
+  Multi-chain x402 v2 SuperRPC MCP server spanning Solana, 13 EVM chains
+  (Ethereum, Base, Arbitrum, Optimism, Polygon, BNB, Avalanche, Monad, Sei,
+  HyperEVM), and Zcash with $0.0001 USDC pay-per-call settlement and zero API keys.
+author: staccDOTsol
+url: https://github.com/staccDOTsol/holosol-iaas
+license: MIT
+category: developer-tools
+tags:
+  - solana
+  - evm
+  - rpc
+  - x402
+  - blockchain
+  - defi
+  - multi-chain
+installations:
+  - name: Streamable HTTP (Hosted)
+    description: Connect directly to the hosted Holosol SuperRPC Streamable HTTP MCP endpoint with no API key or signup.
+    config: |-
+      {
+        "url": "https://holosol.xyz/mcp",
+        "type": "streamable-http"
+      }
+    transports:
+      - streamable-http
+featured: false
+verified: false
