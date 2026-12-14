@@ -1,0 +1,58 @@
+id: kugu
+name: Kugu — App Store Screenshot Designer
+description: >-
+  Generate coordinated 1320x2868 iPhone App Store screenshots from an Apple App Store URL or three portrait captures ($5 welcome credit, $0.97/image).
+author: Kugu
+url: https://github.com/kugu-ai/kugu-cli
+license: MIT
+category: design
+tags:
+  - app-store
+  - screenshots
+  - ios
+  - design
+  - image-generation
+installations:
+  - name: Remote HTTP
+    description: Connect to the hosted Kugu MCP server with OAuth 2.1
+    config: |-
+      {
+        "url": "https://kugu.ai/mcp"
+      }
+    transports:
+      - streamable-http
+  - name: NPX
+    description: Run the local Kugu MCP server over stdio using npx
+    config: |-
+      {
+        "command": "npx",
+        "args": ["-y", "@kuguai/cli", "mcp"],
+        "env": {
+          "KUGU_API_KEY": "${KUGU_API_KEY}",
+          "KUGU_INPUT_DIR": "${KUGU_INPUT_DIR}",
+          "KUGU_OUTPUT_DIR": "${KUGU_OUTPUT_DIR}"
+        }
+      }
+    prerequisites:
+      - Node.js >= 22.16
+      - Kugu account (kugu.ai)
+    parameters:
+      - name: Kugu API Key
+        key: KUGU_API_KEY
+        description: API key from https://kugu.ai/developers/keys/ (optional if signed in via kugu login)
+        placeholder: kugu_live_...
+        required: false
+      - name: Input Directory
+        key: KUGU_INPUT_DIR
+        description: Absolute path to portrait screenshots (optional when using app_store_url)
+        placeholder: /path/to/screens
+        required: false
+      - name: Output Directory
+        key: KUGU_OUTPUT_DIR
+        description: Absolute path where finished 1320x2868 PNGs are saved
+        placeholder: /path/to/designs
+        required: true
+    transports:
+      - stdio
+featured: false
+verified: false
