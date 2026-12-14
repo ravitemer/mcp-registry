@@ -1,0 +1,52 @@
+id: central_bank_rates
+name: Central Bank Rates
+description: >-
+  Official exchange rates published by about 140 central banks and 68 tax and
+  customs authorities (ECB, Fed, Bank of England, HMRC, US Treasury and
+  others), each with the institution's own rate date, plus cross-bank
+  comparison and publication calendars. The latest table of every source
+  works without an API key.
+author: AllRatesToday
+url: https://github.com/AllRates-Today/central-bank-mcp
+license: MIT
+category: finance
+tags:
+  - exchange-rates
+  - central-bank
+  - currency
+  - tax
+  - accounting
+  - finance
+installations:
+  - name: NPX
+    description: Run locally. The key is optional; without it the latest official tables still work.
+    config: |-
+      {
+        "command": "npx",
+        "args": ["-y", "@allratestoday/central-bank-mcp"],
+        "env": {
+          "ALLRATES_API_KEY": "${ALLRATES_API_KEY}"
+        }
+      }
+    prerequisites:
+      - Node.js
+    parameters:
+      - name: AllRatesToday API Key
+        key: ALLRATES_API_KEY
+        description: Optional. Needed for comparisons, history and calendars.
+        placeholder: art_live_xxxxx
+        required: false
+    transports:
+      - stdio
+  - name: Remote (Streamable HTTP)
+    description: Hosted endpoint, nothing to install.
+    config: |-
+      {
+        "type": "streamable-http",
+        "url": "https://allratestoday.com/api/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+featured: false
+verified: false
