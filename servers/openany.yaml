@@ -1,0 +1,35 @@
+id: openany
+name: OpenAny
+description: >-
+  OpenAny is the B2A (Business-to-Agent) Gateway that connects AI agents to
+  models, data APIs, and tools, with one key and one shared balance. Pay per
+  use, no subscriptions.
+author: openany
+url: https://github.com/siopenany/openany-mcp
+category: development
+tags:
+  - api-gateway
+  - seo
+  - lead-generation
+  - social-media
+  - crypto-prices
+installations:
+  - name: Remote
+    description: Streamable HTTP remote at https://mcp.openany.si/
+    config: |-
+      {
+        "url": "https://mcp.openany.si/",
+        "headers": {
+          "Authorization": "Bearer ${OPENANY_API_KEY}"
+        }
+      }
+    prerequisites:
+      - OpenAny API key (pay per use)
+    parameters:
+      - name: OpenAny API Key
+        key: OPENANY_API_KEY
+        placeholder: your_openany_api_key
+    transports:
+      - streamable-http
+featured: false
+verified: false
