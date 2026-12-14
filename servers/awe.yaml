@@ -1,0 +1,32 @@
+id: awe
+name: awe
+description: >-
+  Personal assistant MCP with memory, calendar, mail, files, reminders, and
+  browser errands on your computer. Hosted Streamable HTTP endpoint with OAuth.
+author: awehq
+url: https://github.com/awehq/awe-mcp
+license: MIT
+category: productivity
+tags:
+  - personal-assistant
+  - memory
+  - calendar
+  - mail
+  - files
+  - browser
+  - oauth
+  - remote
+installations:
+  - name: Remote
+    description: Hosted Streamable HTTP with OAuth
+    config: |-
+      {
+        "url": "https://mcp.awe.run/mcp"
+      }
+    prerequisites:
+      - awe account
+      - MCP client with OAuth support
+    transports:
+      - streamable-http
+featured: false
+verified: false
