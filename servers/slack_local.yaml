@@ -1,0 +1,51 @@
+id: slack_local
+name: Slack MCP (Local / Self-Hosted)
+description: >-
+  Popular open-source Slack MCP server supporting stdio and Streamable HTTP transports, DMs, group
+  threads, search, and stealth/OAuth tokens.
+author: korotovsky
+url: https://github.com/korotovsky/slack-mcp-server
+license: MIT
+category: communication
+tags:
+  - slack
+  - messaging
+  - self-hosted
+  - channels
+  - search
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run locally via NPX with a Slack OAuth token
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "slack-mcp-server@latest",
+          "--transport",
+          "stdio"
+        ],
+        "env": {
+          "SLACK_MCP_XOXP_TOKEN": "${SLACK_MCP_XOXP_TOKEN}"
+        }
+      }
+    prerequisites:
+      - Node.js
+      - Slack OAuth token
+    parameters:
+      - name: Slack OAuth User Token
+        key: SLACK_MCP_XOXP_TOKEN
+        placeholder: xoxp-your-slack-token
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: false
+featured: false
+verified: true
+sponsored: false

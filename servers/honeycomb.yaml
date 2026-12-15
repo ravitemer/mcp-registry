@@ -1,0 +1,32 @@
+id: honeycomb
+name: Honeycomb
+description: 'Query Honeycomb observability data: traces, events, metrics, SLOs, triggers, and boards.'
+author: Honeycomb
+url: https://docs.honeycomb.io
+homepage: https://www.honeycomb.io
+version: 1.0.0
+officialRegistryName: io.honeycomb/mcp
+category: monitoring-and-security
+tags:
+  - honeycomb
+  - observability
+  - tracing
+  - opentelemetry
+  - telemetry
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.honeycomb.io/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

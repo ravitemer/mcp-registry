@@ -1,0 +1,32 @@
+id: mintlify
+name: Mintlify Docs
+description: 'Search Mintlify''s own documentation: setup, the mint CLI, docs.json, components, and pricing.'
+author: Mintlify
+url: https://mintlify.com/docs
+homepage: https://mintlify.com
+icon: https://www.mintlify.com/favicon.svg
+version: 1.0.0
+officialRegistryName: com.mintlify/searchmcp
+category: research-and-docs
+tags:
+  - mintlify
+  - documentation
+  - docs
+  - search
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://www.mintlify.com/docs/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

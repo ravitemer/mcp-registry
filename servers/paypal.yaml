@@ -1,0 +1,41 @@
+id: paypal
+name: PayPal
+description: PayPal MCP server provides access to PayPal services and operations for AI assistants
+author: PayPal
+url: https://github.com/paypal/paypal-mcp-server
+homepage: https://developer.paypal.com
+version: 1.0.0
+officialRegistryName: com.paypal.mcp/mcp
+category: finance-and-payments
+tags:
+  - paypal
+  - payments
+  - invoices
+  - orders
+  - commerce
+installations:
+  - name: Remote
+    description: Connect to the hosted Streamable HTTP MCP server with API credentials
+    config: |-
+      {
+        "url": "https://mcp.paypal.com/mcp",
+        "headers": {
+          "Authorization": "${API_KEY}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: API Token
+        key: API_KEY
+        description: 'OAuth Bearer token for API authentication (format: Bearer <token>)'
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: custom-header
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

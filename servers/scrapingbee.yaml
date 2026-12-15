@@ -1,0 +1,45 @@
+id: scrapingbee
+name: ScrapingBee
+description: >-
+  Scrape any web page, search Google/Amazon/Walmart/YouTube and extract data via the ScrapingBee
+  API.
+author: ScrapingBee
+url: https://github.com/ScrapingBee/mcp-server
+homepage: https://www.scrapingbee.com
+version: 2.2.1
+officialRegistryName: com.scrapingbee/mcp
+category: search-and-web
+tags:
+  - scrapingbee
+  - web-scraping
+  - html
+  - extraction
+installations:
+  - name: Remote
+    description: Connect to the hosted Streamable HTTP MCP server with API credentials
+    config: |-
+      {
+        "url": "https://mcp.scrapingbee.com/mcp",
+        "headers": {
+          "Authorization": "${API_KEY}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: API Token
+        key: API_KEY
+        description: >-
+          Bearer <ScrapingBee API key>. Get the key from
+          https://app.scrapingbee.com/account/manage/api_key
+        placeholder: Bearer YOUR_SCRAPINGBEE_API_KEY
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: custom-header
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

@@ -1,0 +1,41 @@
+id: aws_cdk
+name: AWS CDK MCP (AWS Labs)
+description: >-
+  Official AWS Labs MCP server for AWS Cloud Development Kit (CDK) best practices, CDK Nag security
+  rules, and Solutions Constructs.
+author: AWS Labs
+url: https://github.com/awslabs/mcp/tree/main/src/cdk-mcp-server
+homepage: https://awslabs.github.io/mcp/
+license: Apache-2.0
+version: 1.0.15
+category: cloud-infrastructure
+tags:
+  - aws
+  - cdk
+  - iac
+  - cloudformation
+  - awslabs
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run AWS CDK MCP server via uvx
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "awslabs.cdk-mcp-server@latest"
+        ]
+      }
+    prerequisites:
+      - Python
+      - uv
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

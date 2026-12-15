@@ -1,0 +1,40 @@
+id: shopify_dev
+name: Shopify Dev
+description: >-
+  Official Shopify developer MCP server for searching Shopify API documentation, introspecting
+  GraphQL Admin/Storefront schemas, and validating queries.
+author: Shopify
+url: https://shopify.dev/docs/apps/build/devmcp
+homepage: https://shopify.dev
+version: 1.19.7
+category: finance-and-payments
+tags:
+  - shopify
+  - ecommerce
+  - graphql
+  - storefront
+  - docs
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run the official Shopify Dev MCP server via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@shopify/dev-mcp@latest"
+        ]
+      }
+    prerequisites:
+      - Node.js
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

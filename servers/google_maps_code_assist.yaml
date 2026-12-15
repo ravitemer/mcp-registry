@@ -1,0 +1,41 @@
+id: google_maps_code_assist
+name: Google Maps Code Assist
+description: >-
+  Official Google Maps Platform Code Assist MCP server providing up-to-date Google Maps SDK docs,
+  code samples, and integration guidance.
+author: Google
+url: https://github.com/googlemaps/platform-ai
+homepage: https://developers.google.com/maps
+license: Apache-2.0
+version: 0.2.1
+category: research-and-docs
+tags:
+  - google-maps
+  - maps
+  - geolocation
+  - docs
+  - google
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run Google Maps Platform Code Assist MCP via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@googlemaps/code-assist-mcp@latest"
+        ]
+      }
+    prerequisites:
+      - Node.js
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

@@ -1,0 +1,69 @@
+id: kubernetes
+name: Kubernetes
+description: A Model Context Protocol (MCP) server for Kubernetes and OpenShift
+author: Containers
+url: https://github.com/containers/kubernetes-mcp-server
+homepage: https://github.com/containers/kubernetes-mcp-server
+version: 0.1.0
+officialRegistryName: io.github.containers/kubernetes-mcp-server
+category: cloud-infrastructure
+tags:
+  - kubernetes
+  - k8s
+  - openshift
+  - containers
+  - devops
+installations:
+  - name: NPX
+    description: Run locally with NPX (kubernetes-mcp-server)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "kubernetes-mcp-server"
+        ]
+      }
+    prerequisites:
+      - Node.js
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+  - name: UVX
+    description: Run locally with uvx (kubernetes-mcp-server)
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "kubernetes-mcp-server"
+        ]
+      }
+    prerequisites:
+      - Python
+      - uv
+    transports:
+      - stdio
+    auth: none
+  - name: Docker
+    description: Run isolated in Docker (ghcr.io/containers/kubernetes-mcp-server:v0.1.0)
+    config: |-
+      {
+        "command": "docker",
+        "args": [
+          "run",
+          "-i",
+          "--rm",
+          "ghcr.io/containers/kubernetes-mcp-server:v0.1.0"
+        ]
+      }
+    prerequisites:
+      - Docker
+    transports:
+      - stdio
+    auth: none
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

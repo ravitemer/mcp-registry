@@ -1,0 +1,42 @@
+id: pagerduty
+name: PagerDuty
+description: 'PagerDuty''s official hosted MCP server: incidents, on-call, services, schedules and more.'
+author: PagerDuty
+url: https://developer.pagerduty.com
+homepage: https://www.pagerduty.com
+version: 1.0.0
+officialRegistryName: io.github.PagerDuty/pagerduty-mcp
+category: monitoring-and-security
+tags:
+  - pagerduty
+  - incidents
+  - on-call
+  - alerts
+  - sre
+installations:
+  - name: Remote (1)
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.pagerduty.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: Remote (2)
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.eu.pagerduty.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

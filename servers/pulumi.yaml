@@ -1,0 +1,43 @@
+id: pulumi
+name: Pulumi
+description: >-
+  Official Pulumi MCP server for querying cloud resource schemas, previewing infrastructure changes,
+  and running Pulumi IaC operations.
+author: Pulumi
+url: https://github.com/pulumi/mcp-server
+homepage: https://www.pulumi.com
+license: Apache-2.0
+version: 0.2.0
+category: cloud-infrastructure
+tags:
+  - pulumi
+  - iac
+  - cloud
+  - infrastructure
+  - devops
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run the official Pulumi MCP server locally via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@pulumi/mcp-server@latest",
+          "stdio"
+        ]
+      }
+    prerequisites:
+      - Node.js
+      - Pulumi CLI
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

@@ -1,0 +1,40 @@
+id: youtube_transcript
+name: YouTube Transcript
+description: >-
+  Lightweight MCP server that fetches timed transcripts and captions from YouTube videos for
+  summarization, research, and study.
+author: jkawamoto
+url: https://github.com/jkawamoto/mcp-youtube-transcript
+license: MIT
+version: 0.3.5
+category: research-and-docs
+tags:
+  - youtube
+  - transcripts
+  - video
+  - captions
+  - research
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run YouTube Transcript MCP via uvx
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "mcp-youtube-transcript"
+        ]
+      }
+    prerequisites:
+      - Python
+      - uv
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: false
+featured: false
+verified: true
+sponsored: false

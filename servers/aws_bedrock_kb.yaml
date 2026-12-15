@@ -1,0 +1,57 @@
+id: aws_bedrock_kb
+name: Amazon Bedrock Knowledge Bases (AWS Labs)
+description: >-
+  Official AWS Labs MCP server for querying and retrieving grounded enterprise knowledge from Amazon
+  Bedrock Knowledge Bases.
+author: AWS Labs
+url: https://github.com/awslabs/mcp/tree/main/src/bedrock-kb-retrieval-mcp-server
+homepage: https://awslabs.github.io/mcp/
+license: Apache-2.0
+version: 1.1.3
+category: ai-and-memory
+tags:
+  - aws
+  - bedrock
+  - rag
+  - knowledge-base
+  - awslabs
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run Amazon Bedrock KB Retrieval MCP server via uvx
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "awslabs.bedrock-kb-retrieval-mcp-server@latest"
+        ],
+        "env": {
+          "AWS_REGION": "${AWS_REGION}",
+          "AWS_PROFILE": "${AWS_PROFILE}"
+        }
+      }
+    prerequisites:
+      - Python
+      - uv
+      - AWS credentials
+    parameters:
+      - name: AWS Region
+        key: AWS_REGION
+        placeholder: us-east-1
+        required: false
+        secret: false
+      - name: AWS Profile
+        key: AWS_PROFILE
+        placeholder: default
+        required: false
+        secret: false
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

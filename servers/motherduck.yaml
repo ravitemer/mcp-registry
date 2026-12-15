@@ -1,0 +1,85 @@
+id: motherduck
+name: MotherDuck & DuckDB
+description: SQL analytics and data engineering for AI Assistants and IDEs
+author: MotherDuck
+url: https://github.com/motherduckdb/mcp-server-motherduck
+homepage: https://motherduck.com
+icon: >-
+  https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://motherduck.com&size=64
+version: 1.1.1
+officialRegistryName: io.github.motherduckdb/mcp-server-motherduck
+category: data-and-analytics
+tags:
+  - motherduck
+  - duckdb
+  - analytics
+  - sql
+  - olap
+installations:
+  - name: UVX
+    description: Run locally with uvx (mcp-server-motherduck)
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "mcp-server-motherduck"
+        ],
+        "env": {
+          "motherduck_token": "${MOTHERDUCK_TOKEN}",
+          "MOTHERDUCK_TOKEN": "${MOTHERDUCK_TOKEN}",
+          "HOME": "${HOME}",
+          "AWS_ACCESS_KEY_ID": "${AWS_ACCESS_KEY_ID}",
+          "AWS_SECRET_ACCESS_KEY": "${AWS_SECRET_ACCESS_KEY}",
+          "AWS_SESSION_TOKEN": "${AWS_SESSION_TOKEN}",
+          "AWS_DEFAULT_REGION": "${AWS_DEFAULT_REGION}",
+          "AWS_ENDPOINT": "${AWS_ENDPOINT}"
+        }
+      }
+    prerequisites:
+      - Python
+      - uv
+    parameters:
+      - name: Motherduck Token
+        key: MOTHERDUCK_TOKEN
+        description: Access token for MotherDuck connections (alternative to --motherduck-token)
+        required: true
+        secret: true
+      - name: Home
+        key: HOME
+        description: Used by DuckDB for extensions and config. Override with --home-dir if not set.
+        required: true
+        secret: false
+      - name: Aws Access Key Id
+        key: AWS_ACCESS_KEY_ID
+        description: AWS access key for S3 database connections
+        required: true
+        secret: true
+      - name: Aws Secret Access Key
+        key: AWS_SECRET_ACCESS_KEY
+        description: AWS secret access key for S3 database connections
+        required: true
+        secret: true
+      - name: Aws Session Token
+        key: AWS_SESSION_TOKEN
+        description: AWS session token for temporary credentials
+        required: true
+        secret: true
+      - name: Aws Default Region
+        key: AWS_DEFAULT_REGION
+        description: AWS region for S3 database connections
+        required: true
+        secret: false
+      - name: Aws Endpoint
+        key: AWS_ENDPOINT
+        description: AWS endpoint for S3 database connections
+        required: true
+        secret: false
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

@@ -131,16 +131,20 @@ function convertRemote(remote, index, totalRemotes) {
     }
   }
 
-  const label =
-    totalRemotes === 1
-      ? type === 'streamable-http'
-        ? 'Remote'
-        : 'Remote (SSE)'
-      : type === 'streamable-http'
-        ? index === 0
-          ? 'Remote'
-          : `Remote (${index + 1})`
-        : 'Remote (SSE)';
+  let label;
+  if (totalRemotes === 1) {
+    label = type === 'streamable-http' ? 'Remote' : 'Remote (SSE)';
+  } else {
+    try {
+      const u = new URL(remote.url.replace(/\{[^}]+\}/g, 'example'));
+      const hostPrefix = u.hostname.split('.')[0];
+      const pathHint = u.pathname.replace(/^\/+|\/+$/g, '').split('/').filter((p) => p && p !== 'mcp' && p !== 'v1' && p !== 'v2' && p !== 'sse').pop();
+      const hint = pathHint || (hostPrefix && hostPrefix !== 'mcp' && hostPrefix !== 'api' && hostPrefix !== 'www' ? hostPrefix : `${index + 1}`);
+      label = type === 'streamable-http' ? `Remote (${hint})` : `Remote SSE (${hint})`;
+    } catch {
+      label = type === 'streamable-http' ? `Remote (${index + 1})` : `Remote SSE (${index + 1})`;
+    }
+  }
 
   return {
     name: label,
@@ -194,29 +198,16 @@ function convertPackage(pkg) {
 
   const extraArgs = [];
   for (const arg of [...(pkg.packageArguments || [])]) {
-    if (arg.type === 'positional' && arg.isRequired) {
-      const key = toEnvKey(arg.valueHint || arg.name || 'ARG');
-      if (!usedKeys.has(key)) {
-        usedKeys.add(key);
-        params.push({
-          name: (arg.valueHint || arg.name || key).replace(/[_-]+/g, ' '),
-          key,
-          ...(arg.description ? { description: arg.description } : {}),
-          ...(arg.placeholder ? { placeholder: arg.placeholder } : {}),
-          required: true,
-          secret: Boolean(arg.isSecret ?? isLikelySecretKey(key)),
-        });
-      }
-      extraArgs.push(`\${${key}}`);
-    } else if (arg.type === 'named' && arg.isRequired && arg.name) {
-      const key = toEnvKey(arg.valueHint || arg.name);
-      if (arg.format === 'boolean') {
-        extraArgs.push(arg.name);
-      } else {
+    if (arg.type === 'positional') {
+      // Literal fixed subcommand/flag like "--mcp", "run", "stdio"
+      if (typeof arg.value === 'string' && !arg.value.includes('{')) {
+        extraArgs.push(arg.value);
+      } else if (arg.isRequired) {
+        const key = toEnvKey(arg.valueHint || arg.name || 'ARG');
         if (!usedKeys.has(key)) {
           usedKeys.add(key);
           params.push({
-            name: arg.name.replace(/^--+/, '').replace(/[-_]+/g, ' '),
+            name: (arg.valueHint || arg.name || key).replace(/[_-]+/g, ' '),
             key,
             ...(arg.description ? { description: arg.description } : {}),
             ...(arg.placeholder ? { placeholder: arg.placeholder } : {}),
@@ -224,8 +215,44 @@ function convertPackage(pkg) {
             secret: Boolean(arg.isSecret ?? isLikelySecretKey(key)),
           });
         }
-        extraArgs.push(arg.name, `\${${key}}`);
+        extraArgs.push(`\${${key}}`);
       }
+    } else if (arg.type === 'named' && arg.name) {
+      // Literal fixed named option like "-t stdio"
+      if (typeof arg.value === 'string' && !arg.value.includes('{')) {
+        extraArgs.push(arg.name, arg.value);
+      } else if (arg.isRequired) {
+        const key = toEnvKey(arg.valueHint || arg.name);
+        if (arg.format === 'boolean') {
+          extraArgs.push(arg.name);
+        } else {
+          if (!usedKeys.has(key)) {
+            usedKeys.add(key);
+            params.push({
+              name: arg.name.replace(/^--+/, '').replace(/[-_]+/g, ' '),
+              key,
+              ...(arg.description ? { description: arg.description } : {}),
+              ...(arg.placeholder ? { placeholder: arg.placeholder } : {}),
+              required: true,
+              secret: Boolean(arg.isSecret ?? isLikelySecretKey(key)),
+            });
+          }
+          extraArgs.push(arg.name, `\${${key}}`);
+        }
+      }
+    }
+  }
+  // Include fixed literal positional runtimeArguments (excluding "-y" which npx already adds)
+  for (const rArg of pkg.runtimeArguments || []) {
+    if (
+      rArg.type === 'positional' &&
+      typeof rArg.value === 'string' &&
+      !rArg.value.includes('{') &&
+      rArg.value !== '-y' &&
+      rArg.value !== '--yes' &&
+      !extraArgs.includes(rArg.value)
+    ) {
+      extraArgs.push(rArg.value);
     }
   }
 
@@ -311,9 +338,10 @@ export function convertOfficialToRegistryEntry(payload, overrides = {}) {
   const installations = [];
   const seenInstNames = new Set();
 
-  const remotes = (srv.remotes || []).filter((r) => r?.url && /^https?:\/\//i.test(r.url));
-  // Sort streamable-http before sse
-  remotes.sort((a, b) => (a.type === 'streamable-http' ? -1 : b.type === 'streamable-http' ? 1 : 0));
+  const allRemotes = (srv.remotes || []).filter((r) => r?.url && /^https?:\/\//i.test(r.url));
+  const streamableRemotes = allRemotes.filter((r) => r.type === 'streamable-http');
+  // Prefer Streamable HTTP; only include legacy SSE if no Streamable HTTP endpoints exist
+  const remotes = (streamableRemotes.length > 0 ? streamableRemotes : allRemotes).slice(0, overrides.maxRemotes || 6);
 
   remotes.forEach((remote, idx) => {
     const inst = convertRemote(remote, idx, remotes.length);

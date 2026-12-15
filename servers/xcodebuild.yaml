@@ -1,0 +1,46 @@
+id: xcodebuild
+name: XcodeBuildMCP
+description: >-
+  Comprehensive MCP server (maintained by Sentry) for building, testing, debugging, and running iOS,
+  macOS, watchOS, and visionOS apps with Xcode.
+author: Sentry
+url: https://github.com/getsentry/XcodeBuildMCP
+homepage: https://github.com/getsentry/XcodeBuildMCP
+license: MIT
+version: 2.7.0
+category: developer-tools
+tags:
+  - xcode
+  - ios
+  - macos
+  - swift
+  - mobile
+  - simulator
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run XcodeBuildMCP via NPX on macOS
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "xcodebuildmcp@latest"
+        ]
+      }
+    prerequisites:
+      - macOS
+      - Xcode
+      - Node.js
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+    platforms:
+      - macos
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

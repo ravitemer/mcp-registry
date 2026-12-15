@@ -1,0 +1,35 @@
+id: framer
+name: Framer
+description: >-
+  Official Framer MCP server enabling AI assistants to inspect site structures, manage CMS
+  collections, and edit Framer web projects.
+author: Framer
+url: https://www.framer.com/updates/mcp
+homepage: https://www.framer.com
+category: design-and-media
+tags:
+  - framer
+  - design
+  - websites
+  - cms
+  - prototyping
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to Framer hosted Streamable HTTP MCP server
+    config: |-
+      {
+        "url": "https://mcp.framer.com/mcp"
+      }
+    prerequisites:
+      - Framer account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

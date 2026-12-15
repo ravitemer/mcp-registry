@@ -1,0 +1,33 @@
+id: upstash
+name: Upstash
+description: 'Hosted Upstash MCP server: Redis, QStash, Workflow, Vector, Search, Box and Blob, with OAuth.'
+author: Upstash
+url: https://github.com/upstash/mcp-server
+homepage: https://upstash.com
+icon: https://upstash.com/logo/upstash-icon-white-bg.svg
+version: 0.1.0
+officialRegistryName: io.github.upstash/upstash-mcp-server
+category: databases
+tags:
+  - upstash
+  - redis
+  - serverless
+  - vector
+  - qstash
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.upstash.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

@@ -1,0 +1,32 @@
+id: railway
+name: Railway
+description: Develop, manage, and debug Railway projects, services, and deployments from within agents.
+author: Railway
+url: https://github.com/railwayapp/mono/tree/main/packages/backboard/src/handlers/http/routes/mcp
+homepage: https://railway.com
+version: 1.0.0
+officialRegistryName: com.railway/mcp
+category: cloud-infrastructure
+tags:
+  - railway
+  - hosting
+  - deployments
+  - paas
+  - cloud
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.railway.com/"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

@@ -1,0 +1,39 @@
+id: terraform
+name: Terraform (HashiCorp)
+description: Generate more accurate Terraform and automate workflows for HCP Terraform and Terraform Enterprise
+author: HashiCorp
+url: https://github.com/hashicorp/terraform-mcp-server
+homepage: https://developer.hashicorp.com/terraform
+version: 1.4.1
+officialRegistryName: io.github.hashicorp/terraform-mcp-server
+category: cloud-infrastructure
+tags:
+  - terraform
+  - hashicorp
+  - iac
+  - infrastructure
+  - devops
+installations:
+  - name: Docker
+    description: Run isolated in Docker (docker.io/hashicorp/terraform-mcp-server:1.4.1)
+    config: |-
+      {
+        "command": "docker",
+        "args": [
+          "run",
+          "-i",
+          "--rm",
+          "docker.io/hashicorp/terraform-mcp-server:1.4.1"
+        ]
+      }
+    prerequisites:
+      - Docker
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

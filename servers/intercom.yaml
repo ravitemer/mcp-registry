@@ -1,0 +1,46 @@
+id: intercom
+name: Intercom
+description: >-
+  Official Intercom MCP server for searching customer conversations, contacts, help center articles,
+  and support tickets.
+author: Intercom
+url: https://developers.intercom.com/docs/guides/mcp
+homepage: https://www.intercom.com
+category: communication
+tags:
+  - intercom
+  - support
+  - crm
+  - conversations
+  - helpdesk
+capabilities:
+  - tools
+installations:
+  - name: Remote (US - OAuth)
+    description: Connect to Intercom US hosted MCP server
+    config: |-
+      {
+        "url": "https://mcp.intercom.com/mcp"
+      }
+    prerequisites:
+      - Intercom workspace
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: Remote (EU - OAuth)
+    description: Connect to Intercom EU hosted MCP server
+    config: |-
+      {
+        "url": "https://mcp.eu.intercom.com/mcp"
+      }
+    prerequisites:
+      - Intercom EU workspace
+    transports:
+      - streamable-http
+    auth: oauth
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

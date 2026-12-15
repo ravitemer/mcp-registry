@@ -1,0 +1,53 @@
+id: hubspot
+name: HubSpot
+description: >-
+  Official HubSpot MCP server giving AI assistants secure access to CRM contacts, companies, deals,
+  engagements, and developer tooling.
+author: HubSpot
+url: https://developers.hubspot.com/mcp
+homepage: https://www.hubspot.com
+version: 0.4.0
+category: communication
+tags:
+  - hubspot
+  - crm
+  - sales
+  - marketing
+  - contacts
+  - deals
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to HubSpot official hosted MCP server using OAuth 2.1
+    config: |-
+      {
+        "url": "https://mcp.hubspot.com"
+      }
+    prerequisites:
+      - HubSpot account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: NPX (Developer MCP)
+    description: Run HubSpot developer CLI MCP server locally via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@hubspot/mcp-server"
+        ]
+      }
+    prerequisites:
+      - Node.js
+      - HubSpot CLI
+    transports:
+      - stdio
+    auth: none
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

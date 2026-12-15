@@ -1,0 +1,41 @@
+id: docker
+name: Docker MCP
+description: >-
+  Community MCP server for managing Docker containers, images, volumes, networks, and Docker Compose
+  stacks via natural language.
+author: ckreiling
+url: https://github.com/ckreiling/mcp-server-docker
+license: MIT
+version: 0.3.0
+category: cloud-infrastructure
+tags:
+  - docker
+  - containers
+  - devops
+  - compose
+  - images
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run Docker MCP server via uvx
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "mcp-server-docker"
+        ]
+      }
+    prerequisites:
+      - Python
+      - uv
+      - Docker
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: false
+featured: false
+verified: true
+sponsored: false

@@ -1,0 +1,46 @@
+id: docusign
+name: DocuSign
+description: >-
+  Official DocuSign MCP server for creating envelopes, sending agreements for signature, checking
+  signing status, and managing templates.
+author: DocuSign
+url: https://developers.docusign.com/docs/mcp-server/
+homepage: https://www.docusign.com
+category: research-and-docs
+tags:
+  - docusign
+  - esignature
+  - contracts
+  - agreements
+  - documents
+capabilities:
+  - tools
+installations:
+  - name: Remote (Production - OAuth)
+    description: Connect to DocuSign production Streamable HTTP MCP server
+    config: |-
+      {
+        "url": "https://mcp.docusign.com/mcp"
+      }
+    prerequisites:
+      - DocuSign account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: Remote (Demo Sandbox)
+    description: Connect to DocuSign developer demo environment
+    config: |-
+      {
+        "url": "https://mcp-d.docusign.com/mcp"
+      }
+    prerequisites:
+      - DocuSign developer sandbox account
+    transports:
+      - streamable-http
+    auth: oauth
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

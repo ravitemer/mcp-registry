@@ -1,0 +1,32 @@
+id: airtable
+name: Airtable
+description: Official Airtable MCP server — database and operations layer for agents.
+author: Airtable
+url: https://airtable.com
+homepage: https://airtable.com
+version: 0.1.0
+officialRegistryName: com.airtable/mcp
+category: productivity
+tags:
+  - airtable
+  - spreadsheet
+  - database
+  - tables
+  - no-code
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.airtable.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

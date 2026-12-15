@@ -1,0 +1,35 @@
+id: asana
+name: Asana
+description: >-
+  Official Asana MCP server for searching tasks, projects, and portfolios, updating work status, and
+  managing team workflows via OAuth.
+author: Asana
+url: https://developers.asana.com/docs/using-asanas-model-context-protocol-mcp-server
+homepage: https://asana.com
+category: productivity
+tags:
+  - asana
+  - tasks
+  - project-management
+  - workflows
+  - teams
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to Asana official Streamable HTTP MCP server
+    config: |-
+      {
+        "url": "https://mcp.asana.com/v2/mcp"
+      }
+    prerequisites:
+      - Asana account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

@@ -1,0 +1,135 @@
+id: cloudinary
+name: Cloudinary
+description: Upload, generate, organize, search, and transform images, videos, and files with AI-powered tools.
+author: Cloudinary
+url: https://github.com/cloudinary/asset-management-mcp
+homepage: https://cloudinary.com
+icon: https://cloudinary-res.cloudinary.com/image/upload/v1597183771/website/cloudinary_web_favicon.png
+version: 0.11.13
+officialRegistryName: com.cloudinary/asset-management-mcp
+category: design-and-media
+tags:
+  - cloudinary
+  - images
+  - video
+  - media
+  - dam
+  - cdn
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://asset-management.mcp.cloudinary.com/mcp",
+        "headers": {
+          "cloudinary-cloud-name": "${CLOUDINARY_CLOUD_NAME}",
+          "cloudinary-api-key": "${CLOUDINARY_API_KEY}",
+          "cloudinary-api-secret": "${CLOUDINARY_API_SECRET}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: cloudinary-cloud-name
+        key: CLOUDINARY_CLOUD_NAME
+        description: Your Cloudinary cloud name. Find it in your Cloudinary Dashboard.
+        required: true
+        secret: false
+      - name: cloudinary-api-key
+        key: CLOUDINARY_API_KEY
+        description: Your Cloudinary API key. Found in Dashboard > Settings > Access Keys.
+        required: true
+        secret: true
+      - name: cloudinary-api-secret
+        key: CLOUDINARY_API_SECRET
+        description: Your Cloudinary API secret. Found in Dashboard > Settings > Access Keys.
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: NPX
+    description: Run locally with NPX (@cloudinary/asset-management-mcp)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@cloudinary/asset-management-mcp"
+        ],
+        "env": {
+          "CLOUDINARY_CLOUD_NAME": "${CLOUDINARY_CLOUD_NAME}",
+          "CLOUDINARY_API_KEY": "${CLOUDINARY_API_KEY}",
+          "CLOUDINARY_API_SECRET": "${CLOUDINARY_API_SECRET}"
+        }
+      }
+    prerequisites:
+      - Node.js
+    parameters:
+      - name: Cloudinary Cloud Name
+        key: CLOUDINARY_CLOUD_NAME
+        description: Your Cloudinary cloud name. Find it in your Cloudinary Dashboard.
+        required: true
+        secret: false
+      - name: Cloudinary Api Key
+        key: CLOUDINARY_API_KEY
+        description: Your Cloudinary API key. Found in Dashboard > Settings > Access Keys.
+        required: true
+        secret: true
+      - name: Cloudinary Api Secret
+        key: CLOUDINARY_API_SECRET
+        description: Your Cloudinary API secret. Found in Dashboard > Settings > Access Keys.
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+  - name: Docker
+    description: Run isolated in Docker (docker.io/cloudinary/asset-management-mcp:0.11.13)
+    config: |-
+      {
+        "command": "docker",
+        "args": [
+          "run",
+          "-i",
+          "--rm",
+          "-e",
+          "CLOUDINARY_CLOUD_NAME",
+          "-e",
+          "CLOUDINARY_API_KEY",
+          "-e",
+          "CLOUDINARY_API_SECRET",
+          "docker.io/cloudinary/asset-management-mcp:0.11.13"
+        ],
+        "env": {
+          "CLOUDINARY_CLOUD_NAME": "${CLOUDINARY_CLOUD_NAME}",
+          "CLOUDINARY_API_KEY": "${CLOUDINARY_API_KEY}",
+          "CLOUDINARY_API_SECRET": "${CLOUDINARY_API_SECRET}"
+        }
+      }
+    prerequisites:
+      - Docker
+    parameters:
+      - name: Cloudinary Cloud Name
+        key: CLOUDINARY_CLOUD_NAME
+        description: Your Cloudinary cloud name. Find it in your Cloudinary Dashboard.
+        required: true
+        secret: false
+      - name: Cloudinary Api Key
+        key: CLOUDINARY_API_KEY
+        description: Your Cloudinary API key. Found in Dashboard > Settings > Access Keys.
+        required: true
+        secret: true
+      - name: Cloudinary Api Secret
+        key: CLOUDINARY_API_SECRET
+        description: Your Cloudinary API secret. Found in Dashboard > Settings > Access Keys.
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

@@ -1,0 +1,125 @@
+id: snowflake
+name: Snowflake
+description: MCP Server for Snowflake from Snowflake Labs
+author: Snowflake
+url: https://github.com/Snowflake-Labs/mcp
+homepage: https://www.snowflake.com
+version: 1.3.5
+officialRegistryName: io.github.Snowflake-Labs/mcp
+category: data-and-analytics
+tags:
+  - snowflake
+  - data-warehouse
+  - sql
+  - analytics
+  - cortex
+installations:
+  - name: UVX
+    description: Run locally with uvx (snowflake-labs-mcp)
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "snowflake-labs-mcp",
+          "--service-config-file",
+          "${SERVICE_CONFIG_FILE}"
+        ],
+        "env": {
+          "SNOWFLAKE_ACCOUNT": "${SNOWFLAKE_ACCOUNT}",
+          "SNOWFLAKE_HOST": "${SNOWFLAKE_HOST}",
+          "SNOWFLAKE_USER": "${SNOWFLAKE_USER}",
+          "SNOWFLAKE_PASSWORD": "${SNOWFLAKE_PASSWORD}",
+          "SNOWFLAKE_ROLE": "${SNOWFLAKE_ROLE}",
+          "SNOWFLAKE_WAREHOUSE": "${SNOWFLAKE_WAREHOUSE}",
+          "SNOWFLAKE_PASSCODE": "${SNOWFLAKE_PASSCODE}",
+          "SNOWFLAKE_PRIVATE_KEY": "${SNOWFLAKE_PRIVATE_KEY}",
+          "SNOWFLAKE_PRIVATE_KEY_FILE": "${SNOWFLAKE_PRIVATE_KEY_FILE}",
+          "SNOWFLAKE_PRIVATE_KEY_FILE_PWD": "${SNOWFLAKE_PRIVATE_KEY_FILE_PWD}",
+          "SNOWFLAKE_MCP_HOST": "${SNOWFLAKE_MCP_HOST}",
+          "SNOWFLAKE_MCP_PORT": "${SNOWFLAKE_MCP_PORT}",
+          "SNOWFLAKE_MCP_ENDPOINT": "${SNOWFLAKE_MCP_ENDPOINT}"
+        }
+      }
+    prerequisites:
+      - Python
+      - uv
+    parameters:
+      - name: Snowflake Account
+        key: SNOWFLAKE_ACCOUNT
+        description: Account identifier (e.g. xy12345.us-east-1)
+        required: true
+        secret: false
+      - name: Snowflake Host
+        key: SNOWFLAKE_HOST
+        description: Snowflake host URL
+        required: true
+        secret: false
+      - name: Snowflake User
+        key: SNOWFLAKE_USER
+        description: Username for authentication
+        required: true
+        secret: false
+      - name: Snowflake Password
+        key: SNOWFLAKE_PASSWORD
+        description: Password or programmatic access token
+        required: true
+        secret: true
+      - name: Snowflake Role
+        key: SNOWFLAKE_ROLE
+        description: Role to use for connection
+        required: true
+        secret: false
+      - name: Snowflake Warehouse
+        key: SNOWFLAKE_WAREHOUSE
+        description: Warehouse to use for queries
+        required: true
+        secret: false
+      - name: Snowflake Passcode
+        key: SNOWFLAKE_PASSCODE
+        description: MFA passcode for authentication
+        required: true
+        secret: false
+      - name: Snowflake Private Key
+        key: SNOWFLAKE_PRIVATE_KEY
+        description: Private key for key pair authentication
+        required: true
+        secret: true
+      - name: Snowflake Private Key File
+        key: SNOWFLAKE_PRIVATE_KEY_FILE
+        description: Path to private key file
+        required: true
+        secret: true
+      - name: Snowflake Private Key File Pwd
+        key: SNOWFLAKE_PRIVATE_KEY_FILE_PWD
+        description: Password for encrypted private key
+        required: true
+        secret: true
+      - name: Snowflake Mcp Host
+        key: SNOWFLAKE_MCP_HOST
+        description: 'Host address to bind the server to (default: 0.0.0.0)'
+        required: true
+        secret: false
+      - name: Snowflake Mcp Port
+        key: SNOWFLAKE_MCP_PORT
+        description: 'Port number for the server to listen on (default: 9000)'
+        required: true
+        secret: false
+      - name: Snowflake Mcp Endpoint
+        key: SNOWFLAKE_MCP_ENDPOINT
+        description: 'Endpoint path for the MCP server (default: /mcp)'
+        required: true
+        secret: false
+      - name: service config file
+        key: SERVICE_CONFIG_FILE
+        description: Path to service specification file
+        required: true
+        secret: false
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

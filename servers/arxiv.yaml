@@ -1,0 +1,50 @@
+id: arxiv
+name: arXiv Research
+description: >-
+  MCP server for searching arXiv preprints, downloading papers as clean Markdown, and analyzing
+  scientific literature across CS, physics, math, and biology.
+author: blazickjp
+url: https://github.com/blazickjp/arxiv-mcp-server
+license: Apache-2.0
+version: 0.8.2
+category: research-and-docs
+tags:
+  - arxiv
+  - papers
+  - research
+  - academic
+  - science
+  - preprints
+capabilities:
+  - tools
+  - prompts
+installations:
+  - name: UVX
+    description: Run arXiv MCP server via uvx
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "arxiv-mcp-server",
+          "--storage-path",
+          "${ARXIV_STORAGE_PATH}"
+        ]
+      }
+    prerequisites:
+      - Python
+      - uv
+    parameters:
+      - name: Paper Storage Directory
+        key: ARXIV_STORAGE_PATH
+        placeholder: /tmp/arxiv-papers
+        required: true
+        secret: false
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: false
+featured: false
+verified: true
+sponsored: false

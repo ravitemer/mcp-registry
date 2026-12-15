@@ -1,0 +1,46 @@
+id: mixpanel
+name: Mixpanel
+description: >-
+  Official Mixpanel MCP server for querying product analytics, funnels, retention reports, user
+  cohorts, and event definitions.
+author: Mixpanel
+url: https://docs.mixpanel.com/docs/features/mcp
+homepage: https://mixpanel.com
+category: data-and-analytics
+tags:
+  - mixpanel
+  - analytics
+  - funnels
+  - retention
+  - events
+capabilities:
+  - tools
+installations:
+  - name: Remote (US - OAuth)
+    description: Connect to Mixpanel US Streamable HTTP MCP server
+    config: |-
+      {
+        "url": "https://mcp.mixpanel.com/mcp"
+      }
+    prerequisites:
+      - Mixpanel account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: Remote (EU - OAuth)
+    description: Connect to Mixpanel EU Streamable HTTP MCP server
+    config: |-
+      {
+        "url": "https://mcp-eu.mixpanel.com/mcp"
+      }
+    prerequisites:
+      - Mixpanel EU account
+    transports:
+      - streamable-http
+    auth: oauth
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

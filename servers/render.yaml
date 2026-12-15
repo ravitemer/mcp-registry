@@ -1,0 +1,45 @@
+id: render
+name: Render
+description: >-
+  Official Render MCP server for deploying web services, inspecting logs and metrics, querying
+  Postgres databases, and managing cloud services.
+author: Render
+url: https://github.com/render-oss/render-mcp-server
+homepage: https://render.com/docs/mcp-server
+category: cloud-infrastructure
+tags:
+  - render
+  - hosting
+  - deployments
+  - paas
+  - logs
+  - cloud
+capabilities:
+  - tools
+installations:
+  - name: Remote
+    description: Connect to Render official hosted Streamable HTTP MCP server
+    config: |-
+      {
+        "url": "https://mcp.render.com/mcp",
+        "headers": {
+          "Authorization": "Bearer ${RENDER_API_KEY}"
+        }
+      }
+    prerequisites:
+      - Render API key
+    parameters:
+      - name: Render API Key
+        key: RENDER_API_KEY
+        placeholder: rnd_your_api_key
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: custom-header
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

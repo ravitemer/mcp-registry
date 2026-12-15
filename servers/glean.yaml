@@ -1,0 +1,47 @@
+id: glean
+name: Glean Enterprise Search
+description: Remote MCP Server that securely connects Glean Enterprise Knowledge with your IDE, LLM, or agents.
+author: Glean
+url: https://github.com/gleanwork/remote-mcp-server
+homepage: https://www.glean.com
+icon: https://developers.glean.com/img/glean-logo.svg
+version: 1.2.1
+officialRegistryName: com.glean/mcp
+category: search-and-web
+tags:
+  - glean
+  - enterprise-search
+  - knowledge
+  - workplace
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://${BASEURL}/mcp/${SERVER_NAME}"
+      }
+    prerequisites: []
+    parameters:
+      - name: BaseUrl
+        key: BASEURL
+        description: >-
+          The base URL of your Glean backend. This is the hostname used to access Glean APIs. It may
+          follow the standard pattern (e.g., 'acme-be.glean.com') or be customized for your
+          organization. Contact your Glean admin if unsure.
+        placeholder: acme-be.glean.com
+        required: true
+        secret: false
+      - name: Server Name
+        key: SERVER_NAME
+        description: The MCP server name
+        required: true
+        secret: false
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

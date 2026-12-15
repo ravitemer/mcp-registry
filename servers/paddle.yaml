@@ -1,0 +1,33 @@
+id: paddle
+name: Paddle
+description: 'Query and manage Paddle Billing: pricing, subscriptions, payments, revenue reports and webhooks.'
+author: Paddle
+url: https://github.com/PaddleHQ/paddle-remote-mcp-instructions
+homepage: https://developer.paddle.com
+icon: https://assets.paddle.com/assets/logo/paddle-logo-square-black-on-yellow.png
+version: 0.1.2
+officialRegistryName: com.paddle/mcp
+category: finance-and-payments
+tags:
+  - paddle
+  - payments
+  - billing
+  - subscriptions
+  - saas
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.paddle.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

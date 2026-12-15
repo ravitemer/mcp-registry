@@ -1,0 +1,50 @@
+id: pinecone
+name: Pinecone
+description: >-
+  Official Pinecone MCP server for managing vector indexes, upserting records, performing semantic
+  search, and searching Pinecone documentation.
+author: Pinecone
+url: https://github.com/pinecone-io/pinecone-mcp
+homepage: https://www.pinecone.io
+version: 0.4.0
+category: databases
+tags:
+  - pinecone
+  - vector-database
+  - embeddings
+  - rag
+  - search
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run the official Pinecone MCP server via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@pinecone-database/mcp"
+        ],
+        "env": {
+          "PINECONE_API_KEY": "${PINECONE_API_KEY}"
+        }
+      }
+    prerequisites:
+      - Node.js
+      - Pinecone API key
+    parameters:
+      - name: Pinecone API Key
+        key: PINECONE_API_KEY
+        placeholder: pcsk_your_api_key
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

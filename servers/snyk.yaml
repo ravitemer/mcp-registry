@@ -1,0 +1,41 @@
+id: snyk
+name: Snyk Security
+description: Easily find and fix security issues in your applications leveraging Snyk platform capabilities.
+author: Snyk
+url: https://github.com/snyk/studio-mcp
+homepage: https://snyk.io
+version: 1.1304.2
+officialRegistryName: io.snyk/mcp
+category: monitoring-and-security
+tags:
+  - snyk
+  - security
+  - vulnerabilities
+  - sast
+  - sca
+  - devsecops
+installations:
+  - name: NPX
+    description: Run locally with NPX (snyk)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "snyk",
+          "mcp",
+          "-t",
+          "stdio"
+        ]
+      }
+    prerequisites:
+      - Node.js
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

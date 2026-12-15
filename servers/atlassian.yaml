@@ -1,0 +1,44 @@
+id: atlassian
+name: Atlassian (Jira & Confluence)
+description: Connect to Atlassian Jira, Confluence, Loom, and more to search, create, and manage your work.
+author: Atlassian
+url: https://github.com/atlassian/atlassian-mcp-server
+homepage: >-
+  https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
+version: 2.0.0
+officialRegistryName: com.atlassian/atlassian-mcp-server
+category: productivity
+tags:
+  - atlassian
+  - jira
+  - confluence
+  - rovo
+  - issues
+  - wiki
+installations:
+  - name: Remote (1)
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.atlassian.com/v2/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: Remote (authv2)
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.atlassian.com/v1/mcp/authv2"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

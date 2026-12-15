@@ -1,0 +1,32 @@
+id: vercel
+name: Vercel
+description: An MCP server for Vercel
+author: Vercel
+url: https://github.com/vercel/vercel-mcp-overview
+homepage: https://vercel.com/docs/mcp
+version: 0.0.3
+officialRegistryName: com.vercel/vercel-mcp
+category: cloud-infrastructure
+tags:
+  - vercel
+  - hosting
+  - deployments
+  - nextjs
+  - serverless
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.vercel.com"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

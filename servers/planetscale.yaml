@@ -1,0 +1,32 @@
+id: planetscale
+name: PlanetScale
+description: Connect to PlanetScale databases, branches, schema, query insights, and execute SQL.
+author: PlanetScale
+url: https://planetscale.com/docs/mcp
+homepage: https://planetscale.com/docs/mcp
+version: 0.1.0
+officialRegistryName: com.planetscale/mcp
+category: databases
+tags:
+  - planetscale
+  - mysql
+  - vitess
+  - postgres
+  - database
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.pscale.dev/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

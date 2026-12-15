@@ -1,0 +1,63 @@
+id: qdrant
+name: Qdrant Vector DB
+description: >-
+  Official Qdrant MCP server acting as a semantic memory layer for storing and retrieving documents
+  and code snippets using Qdrant vector search.
+author: Qdrant
+url: https://github.com/qdrant/mcp-server-qdrant
+homepage: https://qdrant.tech
+license: Apache-2.0
+version: 0.8.1
+category: databases
+tags:
+  - qdrant
+  - vector-database
+  - semantic-search
+  - memory
+  - rag
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run the official Qdrant MCP server via uvx
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "mcp-server-qdrant"
+        ],
+        "env": {
+          "QDRANT_URL": "${QDRANT_URL}",
+          "QDRANT_API_KEY": "${QDRANT_API_KEY}",
+          "COLLECTION_NAME": "${COLLECTION_NAME}"
+        }
+      }
+    prerequisites:
+      - Python
+      - uv
+      - Qdrant instance
+    parameters:
+      - name: Qdrant URL
+        key: QDRANT_URL
+        placeholder: http://localhost:6333
+        required: true
+        secret: false
+      - name: Qdrant API Key
+        key: QDRANT_API_KEY
+        placeholder: your_qdrant_api_key
+        required: false
+        secret: true
+      - name: Collection Name
+        key: COLLECTION_NAME
+        placeholder: default
+        required: true
+        secret: false
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

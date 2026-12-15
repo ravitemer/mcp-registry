@@ -1,0 +1,42 @@
+id: netlify
+name: Netlify
+description: >-
+  Official Netlify MCP server for creating and deploying sites, managing environment variables,
+  inspecting build logs, and configuring edge functions.
+author: Netlify
+url: https://github.com/netlify/netlify-mcp
+homepage: https://docs.netlify.com/welcome/build-with-ai/netlify-mcp-server/
+license: MIT
+version: 1.23.0
+category: cloud-infrastructure
+tags:
+  - netlify
+  - hosting
+  - jamstack
+  - deployments
+  - edge-functions
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run the official Netlify MCP server via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@netlify/mcp"
+        ]
+      }
+    prerequisites:
+      - Node.js
+      - Netlify account
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

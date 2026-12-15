@@ -1,0 +1,72 @@
+id: aws_postgres
+name: Amazon Aurora PostgreSQL (AWS Labs)
+description: >-
+  Official AWS Labs MCP server for running SQL queries and inspecting schemas on Amazon Aurora
+  PostgreSQL via RDS Data API.
+author: AWS Labs
+url: https://github.com/awslabs/mcp/tree/main/src/postgres-mcp-server
+homepage: https://awslabs.github.io/mcp/
+license: Apache-2.0
+version: 1.2.6
+category: databases
+tags:
+  - aws
+  - aurora
+  - postgres
+  - rds
+  - sql
+  - awslabs
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run Amazon Aurora PostgreSQL MCP server via uvx
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "awslabs.postgres-mcp-server@latest",
+          "--resource_arn",
+          "${AWS_AURORA_CLUSTER_ARN}",
+          "--secret_arn",
+          "${AWS_SECRETS_ARN}",
+          "--database",
+          "${DB_NAME}",
+          "--region",
+          "${AWS_REGION}"
+        ]
+      }
+    prerequisites:
+      - Python
+      - uv
+      - AWS credentials
+    parameters:
+      - name: Aurora Cluster ARN
+        key: AWS_AURORA_CLUSTER_ARN
+        placeholder: arn:aws:rds:us-east-1:123456:cluster:my-cluster
+        required: true
+        secret: false
+      - name: Secrets Manager ARN
+        key: AWS_SECRETS_ARN
+        placeholder: arn:aws:secretsmanager:us-east-1:123456:secret:my-secret
+        required: true
+        secret: true
+      - name: Database Name
+        key: DB_NAME
+        placeholder: postgres
+        required: true
+        secret: false
+      - name: AWS Region
+        key: AWS_REGION
+        placeholder: us-east-1
+        required: true
+        secret: false
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

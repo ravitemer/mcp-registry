@@ -1,0 +1,57 @@
+id: aws_dynamodb
+name: Amazon DynamoDB (AWS Labs)
+description: >-
+  Official AWS Labs MCP server for DynamoDB data modeling, table inspection, querying, and NoSQL
+  schema design guidance.
+author: AWS Labs
+url: https://github.com/awslabs/mcp/tree/main/src/dynamodb-mcp-server
+homepage: https://awslabs.github.io/mcp/
+license: Apache-2.0
+version: 2.1.12
+category: databases
+tags:
+  - aws
+  - dynamodb
+  - nosql
+  - database
+  - awslabs
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run Amazon DynamoDB MCP server via uvx
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "awslabs.dynamodb-mcp-server@latest"
+        ],
+        "env": {
+          "AWS_REGION": "${AWS_REGION}",
+          "AWS_PROFILE": "${AWS_PROFILE}"
+        }
+      }
+    prerequisites:
+      - Python
+      - uv
+      - AWS credentials
+    parameters:
+      - name: AWS Region
+        key: AWS_REGION
+        placeholder: us-east-1
+        required: false
+        secret: false
+      - name: AWS Profile
+        key: AWS_PROFILE
+        placeholder: default
+        required: false
+        secret: false
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

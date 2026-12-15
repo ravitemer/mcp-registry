@@ -1,0 +1,33 @@
+id: exa
+name: Exa Search
+description: Official Exa MCP for web search, content fetching, and multi-step research.
+author: Exa
+url: https://github.com/exa-labs/exa-mcp-server
+homepage: https://exa.ai
+icon: https://exa.ai/images/logo/exa-logomark-blue.svg
+version: 3.5.1
+officialRegistryName: ai.exa/exa
+category: search-and-web
+tags:
+  - exa
+  - web-search
+  - semantic-search
+  - research
+  - code-search
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.exa.ai/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

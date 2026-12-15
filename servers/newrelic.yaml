@@ -1,0 +1,41 @@
+id: newrelic
+name: New Relic
+description: Access New Relic observability data through MCP - query metrics, logs, traces, entities, and more
+author: New Relic
+url: https://docs.newrelic.com
+homepage: https://newrelic.com
+version: 0.1.0
+officialRegistryName: com.newrelic/mcp-server
+category: monitoring-and-security
+tags:
+  - newrelic
+  - apm
+  - observability
+  - monitoring
+  - logs
+installations:
+  - name: Remote
+    description: Connect to the hosted Streamable HTTP MCP server with API credentials
+    config: |-
+      {
+        "url": "https://mcp.newrelic.com/mcp",
+        "headers": {
+          "api-key": "${API_KEY}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: api-key
+        key: API_KEY
+        description: New Relic API Key (User Key starting with NRAK-)
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: custom-header
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

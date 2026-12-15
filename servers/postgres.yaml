@@ -48,6 +48,7 @@ status: archived
 deprecationNotice: >-
   Archived in modelcontextprotocol/servers-archived. Use Postgres MCP Pro (postgres_mcp) or DBHub
   (dbhub) for actively maintained PostgreSQL support.
+replacedBy: postgres_mcp
 official: false
 featured: false
 verified: false

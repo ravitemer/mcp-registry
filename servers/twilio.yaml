@@ -1,0 +1,59 @@
+id: twilio
+name: Twilio
+description: >-
+  Official Twilio MCP server exposing Twilio messaging, voice, Verify, Lookup, and communications
+  APIs to AI agents.
+author: Twilio
+url: https://github.com/twilio-labs/mcp
+homepage: https://www.twilio.com
+license: MIT
+version: 0.7.0
+category: communication
+tags:
+  - twilio
+  - sms
+  - voice
+  - messaging
+  - communications
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run the official Twilio MCP server via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@twilio-alpha/mcp",
+          "${TWILIO_ACCOUNT_SID}/${TWILIO_API_KEY}:${TWILIO_API_SECRET}"
+        ]
+      }
+    prerequisites:
+      - Node.js
+      - Twilio account
+    parameters:
+      - name: Twilio Account SID
+        key: TWILIO_ACCOUNT_SID
+        placeholder: ACxxxxxxxxxxxxxxxx
+        required: true
+        secret: false
+      - name: Twilio API Key SID
+        key: TWILIO_API_KEY
+        placeholder: SKxxxxxxxxxxxxxxxx
+        required: true
+        secret: true
+      - name: Twilio API Secret
+        key: TWILIO_API_SECRET
+        placeholder: your_twilio_api_secret
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

@@ -1,0 +1,36 @@
+id: datadog
+name: Datadog
+description: >-
+  Official Datadog MCP server for querying metrics, logs, APM traces, monitors, incidents, and
+  dashboards across your infrastructure.
+author: Datadog
+url: https://docs.datadoghq.com/bits_ai/mcp_server/
+homepage: https://www.datadoghq.com
+category: monitoring-and-security
+tags:
+  - datadog
+  - observability
+  - metrics
+  - logs
+  - apm
+  - monitors
+capabilities:
+  - tools
+installations:
+  - name: Remote (US1 - OAuth)
+    description: Connect to Datadog official US1 Streamable HTTP MCP endpoint
+    config: |-
+      {
+        "url": "https://mcp.datadoghq.com/v1/mcp"
+      }
+    prerequisites:
+      - Datadog account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

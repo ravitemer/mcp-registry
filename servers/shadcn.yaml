@@ -1,0 +1,42 @@
+id: shadcn
+name: shadcn/ui
+description: >-
+  Official shadcn/ui MCP server for browsing, searching, and installing UI components and blocks
+  from shadcn/ui and custom registries.
+author: shadcn
+url: https://github.com/shadcn-ui/ui
+homepage: https://ui.shadcn.com/docs/mcp
+license: MIT
+version: 4.24.1
+category: design-and-media
+tags:
+  - shadcn
+  - react
+  - tailwind
+  - ui-components
+  - frontend
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run the official shadcn/ui MCP server via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "shadcn@latest",
+          "mcp"
+        ]
+      }
+    prerequisites:
+      - Node.js
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

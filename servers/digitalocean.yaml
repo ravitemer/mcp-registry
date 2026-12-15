@@ -1,0 +1,32 @@
+id: digitalocean
+name: DigitalOcean
+description: Build, deploy, manage, and troubleshoot applications and infrastructure on DigitalOcean.
+author: DigitalOcean
+url: https://github.com/digitalocean-labs/mcp-digitalocean
+homepage: https://www.digitalocean.com
+version: 0.1.1
+officialRegistryName: com.digitalocean/mcp
+category: cloud-infrastructure
+tags:
+  - digitalocean
+  - cloud
+  - droplets
+  - app-platform
+  - hosting
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.digitalocean.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

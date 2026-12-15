@@ -1,0 +1,63 @@
+id: dbt
+name: dbt (Data Build Tool)
+description: >-
+  Official dbt Labs MCP server exposing dbt CLI commands, semantic layer metrics, lineage discovery,
+  and SQL model inspection.
+author: dbt Labs
+url: https://github.com/dbt-labs/dbt-mcp
+homepage: https://www.getdbt.com
+license: Apache-2.0
+version: 2.10.4
+category: data-and-analytics
+tags:
+  - dbt
+  - data-engineering
+  - sql
+  - analytics
+  - lineage
+  - semantic-layer
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run the official dbt MCP server locally via uvx
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "dbt-mcp"
+        ],
+        "env": {
+          "DBT_HOST": "${DBT_HOST}",
+          "DBT_TOKEN": "${DBT_TOKEN}",
+          "DBT_PROD_ENV_ID": "${DBT_PROD_ENV_ID}"
+        }
+      }
+    prerequisites:
+      - Python
+      - uv
+    parameters:
+      - name: dbt Host
+        key: DBT_HOST
+        placeholder: cloud.getdbt.com
+        required: false
+        secret: false
+      - name: dbt Service Token
+        key: DBT_TOKEN
+        placeholder: dbtc_your_token
+        required: false
+        secret: true
+      - name: Production Environment ID
+        key: DBT_PROD_ENV_ID
+        placeholder: '12345'
+        required: false
+        secret: false
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

@@ -1,0 +1,41 @@
+id: circleci
+name: CircleCI
+description: 'CircleCI''s MCP server: inspect projects, runs, workflows, jobs, logs, tests, and artifacts.'
+author: CircleCI
+url: https://circleci.com/docs/
+homepage: https://circleci.com
+version: 1.0.0
+officialRegistryName: com.circleci/mcp
+category: developer-tools
+tags:
+  - circleci
+  - ci-cd
+  - pipelines
+  - builds
+  - devops
+installations:
+  - name: Remote
+    description: Connect to the hosted Streamable HTTP MCP server with API credentials
+    config: |-
+      {
+        "url": "https://mcp.circleci.com/v1/mcp",
+        "headers": {
+          "Authorization": "${API_KEY}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: API Token
+        key: API_KEY
+        description: OAuth 2.0 Bearer token
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: custom-header
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

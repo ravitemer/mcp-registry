@@ -1,0 +1,41 @@
+id: aws_terraform
+name: AWS Terraform MCP (AWS Labs)
+description: >-
+  Official AWS Labs MCP server for AWS Terraform workflows, AWS/AWSCC provider docs, Checkov
+  security scans, and module guidance.
+author: AWS Labs
+url: https://github.com/awslabs/mcp/tree/main/src/terraform-mcp-server
+homepage: https://awslabs.github.io/mcp/
+license: Apache-2.0
+version: 1.0.18
+category: cloud-infrastructure
+tags:
+  - aws
+  - terraform
+  - iac
+  - security
+  - awslabs
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run AWS Terraform MCP server via uvx
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "awslabs.terraform-mcp-server@latest"
+        ]
+      }
+    prerequisites:
+      - Python
+      - uv
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

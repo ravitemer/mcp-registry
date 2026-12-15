@@ -1,0 +1,37 @@
+id: sourcegraph
+name: Sourcegraph
+description: Sourcegraph code search, semantic search, go-to-definition, find-references, and diff search.
+author: Sourcegraph
+url: https://github.com/sourcegraph-community/mcpregistry
+homepage: https://sourcegraph.com
+version: 0.1.0
+officialRegistryName: io.github.sourcegraph/mcp
+category: developer-tools
+tags:
+  - sourcegraph
+  - code-search
+  - repositories
+  - cross-repo
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://${SOURCEGRAPH_HOSTNAME}/.api/mcp"
+      }
+    prerequisites: []
+    parameters:
+      - name: Sourcegraph Hostname
+        key: SOURCEGRAPH_HOSTNAME
+        description: Hostname of your Sourcegraph instance (e.g., sourcegraph.mycompany.com)
+        required: true
+        secret: false
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

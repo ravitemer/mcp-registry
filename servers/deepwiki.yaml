@@ -1,0 +1,35 @@
+id: deepwiki
+name: DeepWiki (Devin)
+description: >-
+  Official DeepWiki MCP server by Cognition/Devin providing free, up-to-date architectural
+  documentation and Q&A for any public GitHub repository.
+author: Cognition
+url: https://docs.devin.ai/work-with-devin/deepwiki-mcp
+homepage: https://deepwiki.com
+category: research-and-docs
+tags:
+  - deepwiki
+  - github
+  - documentation
+  - architecture
+  - codebase
+  - wiki
+capabilities:
+  - tools
+installations:
+  - name: Remote (Free / No Auth)
+    description: Connect directly to DeepWiki public Streamable HTTP MCP server with zero setup
+    config: |-
+      {
+        "url": "https://mcp.deepwiki.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

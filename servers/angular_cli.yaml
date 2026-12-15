@@ -1,0 +1,42 @@
+id: angular_cli
+name: Angular CLI
+description: >-
+  Official Angular CLI MCP server providing workspace inspection, up-to-date Angular documentation
+  search, and best-practice guidance.
+author: Google Angular
+url: https://github.com/angular/angular-cli
+homepage: https://angular.dev/ai/mcp
+license: MIT
+version: 22.3.1
+category: developer-tools
+tags:
+  - angular
+  - frontend
+  - typescript
+  - cli
+  - docs
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run Angular CLI built-in MCP server via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@angular/cli",
+          "mcp"
+        ]
+      }
+    prerequisites:
+      - Node.js
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

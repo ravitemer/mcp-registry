@@ -1,0 +1,40 @@
+id: serena
+name: Serena Coding Agent
+description: A powerful toolkit for coding, providing semantic retrieval and editing capabilities.
+author: Oraios
+url: https://github.com/oraios/serena
+homepage: https://github.com/oraios/serena
+version: 1.5.3
+officialRegistryName: io.github.oraios/serena
+category: developer-tools
+tags:
+  - serena
+  - lsp
+  - semantic-code
+  - refactoring
+  - ide
+  - symbols
+installations:
+  - name: UVX
+    description: Run locally with uvx (serena-agent)
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "serena-agent",
+          "start-mcp-server",
+          "--project-from-cwd"
+        ]
+      }
+    prerequisites:
+      - Python
+      - uv
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

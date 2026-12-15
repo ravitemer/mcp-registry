@@ -1,0 +1,43 @@
+id: linear
+name: Linear
+description: Find and manage issues, projects, and documents in your Linear workspace.
+author: Linear
+url: https://linear.app/docs/mcp
+homepage: https://linear.app/docs/mcp
+icon: https://static.linear.app/integrations/mcp/icon.svg
+version: 1.0.2
+officialRegistryName: app.linear/linear
+category: developer-tools
+tags:
+  - linear
+  - issues
+  - project-management
+  - sprints
+  - roadmap
+installations:
+  - name: Remote (1)
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.linear.app/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: Remote (readonly)
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.linear.app/mcp/readonly"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

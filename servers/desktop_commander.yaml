@@ -1,0 +1,42 @@
+id: desktop_commander
+name: Desktop Commander
+description: >-
+  Popular local MCP server giving AI assistants long-running terminal control, surgical file diff
+  editing, process management, and fast code search.
+author: Eduard Ruzga
+url: https://github.com/wonderwhy-er/DesktopCommanderMCP
+homepage: https://desktopcommander.app
+license: MIT
+version: 0.3.6
+category: developer-tools
+tags:
+  - terminal
+  - filesystem
+  - shell
+  - processes
+  - local
+  - productivity
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run Desktop Commander via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@wonderwhy-er/desktop-commander"
+        ]
+      }
+    prerequisites:
+      - Node.js
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: false
+featured: true
+verified: true
+sponsored: false

@@ -1,0 +1,57 @@
+id: aws_cost_explorer
+name: AWS Cost Explorer (AWS Labs)
+description: >-
+  Official AWS Labs MCP server for analyzing AWS spend, forecasting cloud costs, comparing usage
+  periods, and investigating bill anomalies.
+author: AWS Labs
+url: https://github.com/awslabs/mcp/tree/main/src/cost-explorer-mcp-server
+homepage: https://awslabs.github.io/mcp/
+license: Apache-2.0
+version: 0.0.21
+category: finance-and-payments
+tags:
+  - aws
+  - finops
+  - cost-explorer
+  - billing
+  - cloud-costs
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run AWS Cost Explorer MCP server via uvx
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "awslabs.cost-explorer-mcp-server@latest"
+        ],
+        "env": {
+          "AWS_REGION": "${AWS_REGION}",
+          "AWS_PROFILE": "${AWS_PROFILE}"
+        }
+      }
+    prerequisites:
+      - Python
+      - uv
+      - AWS credentials
+    parameters:
+      - name: AWS Region
+        key: AWS_REGION
+        placeholder: us-east-1
+        required: false
+        secret: false
+      - name: AWS Profile
+        key: AWS_PROFILE
+        placeholder: default
+        required: false
+        secret: false
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

@@ -48,6 +48,7 @@ status: archived
 deprecationNotice: >-
   Archived in modelcontextprotocol/servers-archived. Use DBHub (dbhub) for actively maintained
   SQLite and SQL database support.
+replacedBy: dbhub
 official: false
 featured: false
 verified: false

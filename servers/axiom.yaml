@@ -1,0 +1,34 @@
+id: axiom
+name: Axiom
+description: >-
+  List datasets, schemas, run APL queries, and use prompts for exploration, anomalies, and
+  monitoring.
+author: Axiom
+url: https://github.com/axiomhq/mcp/tree/main/apps/mcp
+homepage: https://axiom.co
+version: 1.0.0
+officialRegistryName: co.axiom/mcp
+category: monitoring-and-security
+tags:
+  - axiom
+  - logs
+  - observability
+  - apl
+  - analytics
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.axiom.co/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

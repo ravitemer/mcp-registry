@@ -1,0 +1,144 @@
+id: dbhub
+name: DBHub
+description: Token-efficient MCP server for PostgreSQL, MySQL, MariaDB, SQL Server, Oracle, ClickHouse, SQLite
+author: Bytebase
+url: https://github.com/bytebase/dbhub
+homepage: https://dbhub.ai
+version: 2.2.0
+officialRegistryName: io.github.bytebase/dbhub
+category: databases
+tags:
+  - database
+  - postgres
+  - mysql
+  - sqlite
+  - sql-server
+  - mariadb
+  - sql
+installations:
+  - name: NPX
+    description: Run locally with NPX (@bytebase/dbhub)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@bytebase/dbhub"
+        ],
+        "env": {
+          "DSN": "${DSN}",
+          "DB_TYPE": "${DB_TYPE}",
+          "DB_HOST": "${DB_HOST}",
+          "DB_PORT": "${DB_PORT}",
+          "DB_USER": "${DB_USER}",
+          "DB_PASSWORD": "${DB_PASSWORD}",
+          "DB_NAME": "${DB_NAME}",
+          "TRANSPORT": "${TRANSPORT}",
+          "PORT": "${PORT}",
+          "ID": "${ID}",
+          "SSH_HOST": "${SSH_HOST}",
+          "SSH_PORT": "${SSH_PORT}",
+          "SSH_USER": "${SSH_USER}",
+          "SSH_PASSWORD": "${SSH_PASSWORD}",
+          "SSH_KEY": "${SSH_KEY}",
+          "SSH_PASSPHRASE": "${SSH_PASSPHRASE}",
+          "SSH_AUTH_SOCK": "${SSH_AUTH_SOCK}"
+        }
+      }
+    prerequisites:
+      - Node.js
+    parameters:
+      - name: Dsn
+        key: DSN
+        description: Database connection string (e.g., postgres://user:pass@host:5432/db)
+        required: true
+        secret: true
+      - name: Db Type
+        key: DB_TYPE
+        description: 'Database type: postgres, mysql, mariadb, sqlserver, oracle, clickhouse, sqlite'
+        required: true
+        secret: false
+      - name: Db Host
+        key: DB_HOST
+        description: Database hostname
+        required: true
+        secret: false
+      - name: Db Port
+        key: DB_PORT
+        description: Database port
+        required: true
+        secret: false
+      - name: Db User
+        key: DB_USER
+        description: Database username
+        required: true
+        secret: false
+      - name: Db Password
+        key: DB_PASSWORD
+        description: Database password
+        required: true
+        secret: true
+      - name: Db Name
+        key: DB_NAME
+        description: Database name or SQLite file path
+        required: true
+        secret: false
+      - name: Transport
+        key: TRANSPORT
+        description: 'Transport mode: stdio or http'
+        required: true
+        secret: false
+      - name: Port
+        key: PORT
+        description: 'HTTP server port (default: 8080)'
+        required: true
+        secret: false
+      - name: Id
+        key: ID
+        description: Instance identifier for tool names
+        required: true
+        secret: false
+      - name: Ssh Host
+        key: SSH_HOST
+        description: SSH server hostname
+        required: true
+        secret: false
+      - name: Ssh Port
+        key: SSH_PORT
+        description: 'SSH server port (default: 22)'
+        required: true
+        secret: false
+      - name: Ssh User
+        key: SSH_USER
+        description: SSH username
+        required: true
+        secret: false
+      - name: Ssh Password
+        key: SSH_PASSWORD
+        description: SSH password
+        required: true
+        secret: true
+      - name: Ssh Key
+        key: SSH_KEY
+        description: Path to SSH private key
+        required: true
+        secret: true
+      - name: Ssh Passphrase
+        key: SSH_PASSPHRASE
+        description: SSH key passphrase
+        required: true
+        secret: true
+      - name: Ssh Auth Sock
+        key: SSH_AUTH_SOCK
+        description: Path to SSH agent socket
+        required: true
+        secret: false
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

@@ -1,0 +1,32 @@
+id: workos
+name: WorkOS
+description: 'Manage your WorkOS workspace in plain language: orgs, users, SSO, Directory Sync, and AuthKit.'
+author: WorkOS
+url: https://github.com/workos/skills/tree/main/mcp
+homepage: https://workos.com
+version: 1.0.0
+officialRegistryName: com.workos/mcp
+category: monitoring-and-security
+tags:
+  - workos
+  - sso
+  - enterprise-auth
+  - directory-sync
+  - authkit
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.workos.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

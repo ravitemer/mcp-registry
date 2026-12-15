@@ -1,0 +1,76 @@
+id: brightdata
+name: Bright Data
+description: Bright Data's Web MCP server enabling AI agents to search, extract & navigate the web
+author: Bright Data
+url: https://github.com/brightdata/brightdata-mcp
+homepage: https://brightdata.com
+version: 5.1.0
+officialRegistryName: io.github.brightdata/brightdata-mcp
+category: search-and-web
+tags:
+  - brightdata
+  - web-scraping
+  - search
+  - browser
+  - data-extraction
+installations:
+  - name: NPX
+    description: Run locally with NPX (@brightdata/mcp)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@brightdata/mcp"
+        ],
+        "env": {
+          "API_TOKEN": "${API_TOKEN}",
+          "BROWSER_ZONE": "${BROWSER_ZONE}",
+          "GROUPS": "${GROUPS}",
+          "TOOLS": "${TOOLS}",
+          "BASE_TIMEOUT": "${BASE_TIMEOUT}",
+          "BASE_MAX_RETRIES": "${BASE_MAX_RETRIES}"
+        }
+      }
+    prerequisites:
+      - Node.js
+    parameters:
+      - name: Api Token
+        key: API_TOKEN
+        description: Your API key for Bright Data
+        required: true
+        secret: true
+      - name: Browser Zone
+        key: BROWSER_ZONE
+        description: Your browser zone name
+        required: true
+        secret: false
+      - name: Groups
+        key: GROUPS
+        description: Comma-separated tool group IDs (e.g., 'ecommerce,browser')
+        required: true
+        secret: false
+      - name: Tools
+        key: TOOLS
+        description: Comma-separated tool names to enable
+        required: true
+        secret: false
+      - name: Base Timeout
+        key: BASE_TIMEOUT
+        description: Request timeout in seconds for base tools (search & scrape). No limit if unset
+        required: true
+        secret: false
+      - name: Base Max Retries
+        key: BASE_MAX_RETRIES
+        description: 'Max retries for base tools on transient errors (0-3, default: 0)'
+        required: true
+        secret: false
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

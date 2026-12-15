@@ -1,0 +1,83 @@
+id: postgres_mcp
+name: Postgres MCP Pro
+description: >-
+  Actively maintained open-source PostgreSQL MCP server offering configurable read/write SQL
+  execution, index tuning, EXPLAIN plans, and database health checks.
+author: Crystal DBA
+url: https://github.com/crystaldba/postgres-mcp
+homepage: https://github.com/crystaldba/postgres-mcp
+license: Apache-2.0
+version: 0.3.0
+category: databases
+tags:
+  - postgres
+  - postgresql
+  - sql
+  - database
+  - index-tuning
+  - explain
+capabilities:
+  - tools
+installations:
+  - name: UVX (Restricted Read-Only)
+    description: Run Postgres MCP Pro safely in restricted read-only mode via uvx
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "postgres-mcp",
+          "--access-mode=restricted"
+        ],
+        "env": {
+          "DATABASE_URI": "${DATABASE_URI}"
+        }
+      }
+    prerequisites:
+      - Python
+      - uv
+      - PostgreSQL
+    parameters:
+      - name: PostgreSQL Connection URI
+        key: DATABASE_URI
+        placeholder: postgresql://user:password@localhost:5432/dbname
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+  - name: Docker
+    description: Run Postgres MCP Pro in Docker
+    config: |-
+      {
+        "command": "docker",
+        "args": [
+          "run",
+          "-i",
+          "--rm",
+          "-e",
+          "DATABASE_URI",
+          "crystaldba/postgres-mcp",
+          "--access-mode=restricted"
+        ],
+        "env": {
+          "DATABASE_URI": "${DATABASE_URI}"
+        }
+      }
+    prerequisites:
+      - Docker
+      - PostgreSQL
+    parameters:
+      - name: PostgreSQL Connection URI
+        key: DATABASE_URI
+        placeholder: postgresql://user:password@host.docker.internal:5432/dbname
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+status: active
+official: false
+featured: true
+verified: true
+sponsored: false

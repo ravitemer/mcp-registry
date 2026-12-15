@@ -1,0 +1,52 @@
+id: launchdarkly
+name: LaunchDarkly
+description: >-
+  Official LaunchDarkly MCP server for creating, toggling, auditing, and cleaning up feature flags
+  and targeting rules.
+author: LaunchDarkly
+url: https://github.com/launchdarkly/mcp-server
+homepage: https://launchdarkly.com
+version: 0.7.2
+category: developer-tools
+tags:
+  - launchdarkly
+  - feature-flags
+  - experiments
+  - releases
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run the official LaunchDarkly MCP server via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "--package",
+          "@launchdarkly/mcp-server",
+          "--",
+          "mcp",
+          "start",
+          "--api-key",
+          "${LD_API_KEY}"
+        ]
+      }
+    prerequisites:
+      - Node.js
+      - LaunchDarkly API Key
+    parameters:
+      - name: LaunchDarkly API Key
+        key: LD_API_KEY
+        placeholder: api-your-launchdarkly-key
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

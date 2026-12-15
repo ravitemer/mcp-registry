@@ -1,0 +1,40 @@
+id: aws_core
+name: AWS Core MCP (AWS Labs)
+description: >-
+  Official AWS Labs Core MCP server providing AWS architecture planning, prompt understanding, and
+  orchestration across AWS Labs MCP servers.
+author: AWS Labs
+url: https://github.com/awslabs/mcp/tree/main/src/core-mcp-server
+homepage: https://awslabs.github.io/mcp/
+license: Apache-2.0
+version: 1.0.27
+category: cloud-infrastructure
+tags:
+  - aws
+  - cloud
+  - architecture
+  - awslabs
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run AWS Core MCP server via uvx
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "awslabs.core-mcp-server@latest"
+        ]
+      }
+    prerequisites:
+      - Python
+      - uv
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

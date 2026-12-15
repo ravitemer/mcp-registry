@@ -1,0 +1,33 @@
+id: elevenlabs
+name: ElevenLabs
+description: Manage ElevenLabs voice agents and generate speech, music, sound effects, images, and video.
+author: ElevenLabs
+url: https://github.com/elevenlabs/plugin
+homepage: https://elevenlabs.io
+version: 1.0.0
+officialRegistryName: io.elevenlabs/mcp
+category: design-and-media
+tags:
+  - elevenlabs
+  - audio
+  - tts
+  - voice
+  - speech
+  - ai-audio
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://api.us.elevenlabs.io/v1/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

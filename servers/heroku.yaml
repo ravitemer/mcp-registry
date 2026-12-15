@@ -1,0 +1,51 @@
+id: heroku
+name: Heroku
+description: >-
+  Official Heroku Platform MCP server for managing apps, dynos, add-ons, Postgres databases,
+  releases, and logs.
+author: Heroku
+url: https://github.com/heroku/heroku-mcp-server
+homepage: https://devcenter.heroku.com/articles/heroku-mcp-server
+license: Apache-2.0
+version: 1.3.0
+category: cloud-infrastructure
+tags:
+  - heroku
+  - paas
+  - hosting
+  - deployments
+  - postgres
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run the official Heroku MCP server via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@heroku/mcp-server"
+        ],
+        "env": {
+          "HEROKU_API_KEY": "${HEROKU_API_KEY}"
+        }
+      }
+    prerequisites:
+      - Node.js
+      - Heroku CLI or API Key
+    parameters:
+      - name: Heroku API Key
+        key: HEROKU_API_KEY
+        placeholder: your_heroku_api_key
+        required: false
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

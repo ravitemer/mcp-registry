@@ -1,0 +1,42 @@
+id: prisma
+name: Prisma
+description: Manage Prisma Postgres and existing Prisma Compute apps. Requires sign-in; does not upload code.
+author: Prisma
+url: https://www.prisma.io/docs/postgres/integrations/mcp-server
+homepage: https://www.prisma.io/docs/postgres/integrations/mcp-server
+version: 1.1.0
+officialRegistryName: io.prisma/mcp
+category: databases
+tags:
+  - prisma
+  - orm
+  - postgres
+  - migrations
+  - database
+  - typescript
+installations:
+  - name: Remote
+    description: Connect to the hosted Streamable HTTP MCP server with API credentials
+    config: |-
+      {
+        "url": "https://mcp.prisma.io/mcp",
+        "headers": {
+          "Authorization": "${API_KEY}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: API Token
+        key: API_KEY
+        description: Optional. Clients with MCP OAuth sign in with a Prisma account at auth.prisma.io instead.
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: custom-header
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

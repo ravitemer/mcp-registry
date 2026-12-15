@@ -1,0 +1,49 @@
+id: neon
+name: Neon Postgres
+description: Official Neon MCP server for managing Neon projects and Lakebase Postgres databases.
+author: Neon
+url: https://github.com/neondatabase/mcp-server-neon
+homepage: https://neon.com/docs/ai/neon-mcp-server
+icon: https://neon.com/brand/neon-logomark-light-color.svg
+version: 2.0.0
+officialRegistryName: com.neon/mcp
+category: databases
+tags:
+  - neon
+  - postgres
+  - serverless
+  - database
+  - sql
+  - branching
+installations:
+  - name: Remote
+    description: Connect to the hosted Streamable HTTP MCP server with API credentials
+    config: |-
+      {
+        "url": "https://mcp.neon.tech/mcp",
+        "headers": {
+          "Authorization": "${API_KEY}",
+          "x-read-only": "${X_READ_ONLY}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: API Token
+        key: API_KEY
+        description: Optional Bearer token with a Neon API key.
+        required: true
+        secret: true
+      - name: x-read-only
+        key: X_READ_ONLY
+        description: Optional header to enable read-only mode for tool filtering.
+        required: true
+        secret: false
+    transports:
+      - streamable-http
+    auth: custom-header
+    recommended: true
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

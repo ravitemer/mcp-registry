@@ -1,0 +1,58 @@
+id: aws_cloudwatch
+name: Amazon CloudWatch (AWS Labs)
+description: >-
+  Official AWS Labs MCP server for querying CloudWatch metrics, Logs Insights, alarms, and
+  troubleshooting AWS production incidents.
+author: AWS Labs
+url: https://github.com/awslabs/mcp/tree/main/src/cloudwatch-mcp-server
+homepage: https://awslabs.github.io/mcp/
+license: Apache-2.0
+version: 0.3.2
+category: monitoring-and-security
+tags:
+  - aws
+  - cloudwatch
+  - logs
+  - metrics
+  - alarms
+  - awslabs
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run Amazon CloudWatch MCP server via uvx
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "awslabs.cloudwatch-mcp-server@latest"
+        ],
+        "env": {
+          "AWS_REGION": "${AWS_REGION}",
+          "AWS_PROFILE": "${AWS_PROFILE}"
+        }
+      }
+    prerequisites:
+      - Python
+      - uv
+      - AWS credentials
+    parameters:
+      - name: AWS Region
+        key: AWS_REGION
+        placeholder: us-east-1
+        required: false
+        secret: false
+      - name: AWS Profile
+        key: AWS_PROFILE
+        placeholder: default
+        required: false
+        secret: false
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

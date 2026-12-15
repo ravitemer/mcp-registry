@@ -1,0 +1,51 @@
+id: jina
+name: Jina AI Reader & Search
+description: >-
+  MCP server integrating Jina AI Reader, web search, and fact-checking to convert any URL or PDF
+  into clean LLM-ready Markdown.
+author: Jina AI / Community
+url: https://github.com/PsychArch/jina-mcp-tools
+homepage: https://jina.ai
+license: MIT
+version: 1.3.5
+category: search-and-web
+tags:
+  - jina
+  - reader
+  - markdown
+  - web-search
+  - scraping
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run Jina MCP tools via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "jina-mcp-tools"
+        ],
+        "env": {
+          "JINA_API_KEY": "${JINA_API_KEY}"
+        }
+      }
+    prerequisites:
+      - Node.js
+      - Jina API key
+    parameters:
+      - name: Jina API Key
+        key: JINA_API_KEY
+        placeholder: jina_your_api_key
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: false
+featured: false
+verified: true
+sponsored: false

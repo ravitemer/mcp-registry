@@ -1,0 +1,1016 @@
+id: mongodb
+name: MongoDB
+description: 'Official MongoDB MCP server: let AI agents search and manage databases and the Atlas data platform'
+author: MongoDB
+url: https://github.com/mongodb-js/mongodb-mcp-server
+homepage: https://www.mongodb.com/docs/mcp-server/
+version: 3.5.0
+officialRegistryName: io.github.mongodb-js/mongodb-mcp-server
+category: databases
+tags:
+  - mongodb
+  - nosql
+  - database
+  - atlas
+  - documents
+installations:
+  - name: NPX
+    description: Run locally with NPX (mongodb-mcp-server)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "mongodb-mcp-server"
+        ],
+        "env": {
+          "MDB_MCP_AGGREGATION_COUNT_MAX_TIME_MS_CAP": "${MDB_MCP_AGGREGATION_COUNT_MAX_TIME_MS_CAP}",
+          "MDB_MCP_AGGREGATION_COUNT_TIMEOUT_MS": "${MDB_MCP_AGGREGATION_COUNT_TIMEOUT_MS}",
+          "MDB_MCP_ALLOW_REQUEST_OVERRIDES": "${MDB_MCP_ALLOW_REQUEST_OVERRIDES}",
+          "MDB_MCP_API_CLIENT_ID": "${MDB_MCP_API_CLIENT_ID}",
+          "MDB_MCP_API_CLIENT_SECRET": "${MDB_MCP_API_CLIENT_SECRET}",
+          "MDB_MCP_ASSISTANT_BASE_URL": "${MDB_MCP_ASSISTANT_BASE_URL}",
+          "MDB_MCP_ATLAS_TEMPORARY_DATABASE_USER_LIFETIME_MS": "${MDB_MCP_ATLAS_TEMPORARY_DATABASE_USER_LIFETIME_MS}",
+          "MDB_MCP_CONFIRMATION_REQUIRED_TOOLS": "${MDB_MCP_CONFIRMATION_REQUIRED_TOOLS}",
+          "MDB_MCP_CONNECTION_CONNECT_TIMEOUT_MS": "${MDB_MCP_CONNECTION_CONNECT_TIMEOUT_MS}",
+          "MDB_MCP_CONNECTION_IDLE_TIMEOUT_MS": "${MDB_MCP_CONNECTION_IDLE_TIMEOUT_MS}",
+          "MDB_MCP_CONNECTION_SCOPE": "${MDB_MCP_CONNECTION_SCOPE}",
+          "MDB_MCP_CONNECTION_STRING": "${MDB_MCP_CONNECTION_STRING}",
+          "MDB_MCP_CONNECTION_STRINGS": "${MDB_MCP_CONNECTION_STRINGS}",
+          "MDB_MCP_DANGEROUS_HOST_BINDING": "${MDB_MCP_DANGEROUS_HOST_BINDING}",
+          "MDB_MCP_DISABLE_SERVER_SIDE_JS": "${MDB_MCP_DISABLE_SERVER_SIDE_JS}",
+          "MDB_MCP_DISABLE_UNTRUSTED_DATA_WARNING": "${MDB_MCP_DISABLE_UNTRUSTED_DATA_WARNING}",
+          "MDB_MCP_DISABLED_TOOLS": "${MDB_MCP_DISABLED_TOOLS}",
+          "MDB_MCP_DRY_RUN": "${MDB_MCP_DRY_RUN}",
+          "MDB_MCP_ELICITATION_TIMEOUT_MS": "${MDB_MCP_ELICITATION_TIMEOUT_MS}",
+          "MDB_MCP_EVICTION_IDLE_GRACE_M_S": "${MDB_MCP_EVICTION_IDLE_GRACE_M_S}",
+          "MDB_MCP_EXPORT_CLEANUP_INTERVAL_MS": "${MDB_MCP_EXPORT_CLEANUP_INTERVAL_MS}",
+          "MDB_MCP_EXPORT_TIMEOUT_MS": "${MDB_MCP_EXPORT_TIMEOUT_MS}",
+          "MDB_MCP_EXPORTS_PATH": "${MDB_MCP_EXPORTS_PATH}",
+          "MDB_MCP_EXTERNALLY_MANAGED_SESSIONS": "${MDB_MCP_EXTERNALLY_MANAGED_SESSIONS}",
+          "MDB_MCP_HEALTH_CHECK_HOST": "${MDB_MCP_HEALTH_CHECK_HOST}",
+          "MDB_MCP_HEALTH_CHECK_PORT": "${MDB_MCP_HEALTH_CHECK_PORT}",
+          "MDB_MCP_HTTP_BODY_LIMIT": "${MDB_MCP_HTTP_BODY_LIMIT}",
+          "MDB_MCP_HTTP_HEADERS": "${MDB_MCP_HTTP_HEADERS}",
+          "MDB_MCP_HTTP_HOST": "${MDB_MCP_HTTP_HOST}",
+          "MDB_MCP_HTTP_PORT": "${MDB_MCP_HTTP_PORT}",
+          "MDB_MCP_HTTP_RESPONSE_TYPE": "${MDB_MCP_HTTP_RESPONSE_TYPE}",
+          "MDB_MCP_IDLE_TIMEOUT_MS": "${MDB_MCP_IDLE_TIMEOUT_MS}",
+          "MDB_MCP_INDEX_CHECK": "${MDB_MCP_INDEX_CHECK}",
+          "MDB_MCP_LOG_PATH": "${MDB_MCP_LOG_PATH}",
+          "MDB_MCP_LOGGERS": "${MDB_MCP_LOGGERS}",
+          "MDB_MCP_MAX_ACTIVE_CONNECTIONS": "${MDB_MCP_MAX_ACTIVE_CONNECTIONS}",
+          "MDB_MCP_MAX_BYTES_PER_QUERY": "${MDB_MCP_MAX_BYTES_PER_QUERY}",
+          "MDB_MCP_MAX_DOCUMENTS_PER_QUERY": "${MDB_MCP_MAX_DOCUMENTS_PER_QUERY}",
+          "MDB_MCP_MAX_SESSIONS": "${MDB_MCP_MAX_SESSIONS}",
+          "MDB_MCP_MAX_TIME_M_S": "${MDB_MCP_MAX_TIME_M_S}",
+          "MDB_MCP_MCP_CLIENT_LOG_LEVEL": "${MDB_MCP_MCP_CLIENT_LOG_LEVEL}",
+          "MDB_MCP_MONITORING_SERVER_FEATURES": "${MDB_MCP_MONITORING_SERVER_FEATURES}",
+          "MDB_MCP_MONITORING_SERVER_HOST": "${MDB_MCP_MONITORING_SERVER_HOST}",
+          "MDB_MCP_MONITORING_SERVER_PORT": "${MDB_MCP_MONITORING_SERVER_PORT}",
+          "MDB_MCP_NOTIFICATION_TIMEOUT_MS": "${MDB_MCP_NOTIFICATION_TIMEOUT_MS}",
+          "MDB_MCP_PREVIEW_FEATURES": "${MDB_MCP_PREVIEW_FEATURES}",
+          "MDB_MCP_QUERY_COUNT_MAX_TIME_MS_CAP": "${MDB_MCP_QUERY_COUNT_MAX_TIME_MS_CAP}",
+          "MDB_MCP_QUERY_COUNT_TIMEOUT_MS": "${MDB_MCP_QUERY_COUNT_TIMEOUT_MS}",
+          "MDB_MCP_READ_ONLY": "${MDB_MCP_READ_ONLY}",
+          "MDB_MCP_TELEMETRY": "${MDB_MCP_TELEMETRY}",
+          "MDB_MCP_TIMEOUT_MS": "${MDB_MCP_TIMEOUT_MS}",
+          "MDB_MCP_TRANSPORT": "${MDB_MCP_TRANSPORT}",
+          "MDB_MCP_VOYAGE_API_KEY": "${MDB_MCP_VOYAGE_API_KEY}"
+        }
+      }
+    prerequisites:
+      - Node.js
+    parameters:
+      - name: Mdb Mcp Aggregation Count Max Time Ms Cap
+        key: MDB_MCP_AGGREGATION_COUNT_MAX_TIME_MS_CAP
+        description: Deprecated. Use `aggregationCountTimeoutMs` instead.
+        required: true
+        secret: false
+      - name: Mdb Mcp Aggregation Count Timeout Ms
+        key: MDB_MCP_AGGREGATION_COUNT_TIMEOUT_MS
+        description: >-
+          The maximum time in milliseconds for the count phase of aggregation operations. This is
+          used to limit the time spent counting documents when determining if results were capped.
+        required: true
+        secret: false
+      - name: Mdb Mcp Allow Request Overrides
+        key: MDB_MCP_ALLOW_REQUEST_OVERRIDES
+        description: >-
+          When set to true, allows configuration values to be overridden via request headers and
+          query parameters.
+        required: true
+        secret: false
+      - name: Mdb Mcp Api Client Id
+        key: MDB_MCP_API_CLIENT_ID
+        description: Atlas API client ID for authentication. Required for running Atlas tools.
+        required: true
+        secret: true
+      - name: Mdb Mcp Api Client Secret
+        key: MDB_MCP_API_CLIENT_SECRET
+        description: Atlas API client secret for authentication. Required for running Atlas tools.
+        required: true
+        secret: true
+      - name: Mdb Mcp Assistant Base Url
+        key: MDB_MCP_ASSISTANT_BASE_URL
+        description: Base URL for the MongoDB Assistant API.
+        required: true
+        secret: false
+      - name: Mdb Mcp Atlas Temporary Database User Lifetime Ms
+        key: MDB_MCP_ATLAS_TEMPORARY_DATABASE_USER_LIFETIME_MS
+        description: >-
+          Time in milliseconds that temporary database users created when connecting to MongoDB
+          Atlas clusters will remain active before being automatically deleted.
+        required: true
+        secret: false
+      - name: Mdb Mcp Confirmation Required Tools
+        key: MDB_MCP_CONFIRMATION_REQUIRED_TOOLS
+        description: >-
+          Comma separated values of tool names that require user confirmation before execution.
+          Requires the client to support elicitation.
+        required: true
+        secret: false
+      - name: Mdb Mcp Connection Connect Timeout Ms
+        key: MDB_MCP_CONNECTION_CONNECT_TIMEOUT_MS
+        description: >-
+          Milliseconds a MongoDB connection may stay in the 'connecting' state (e.g. an in-progress
+          OIDC flow) before it is closed. Bounds a dial that never settles so it cannot pin a
+          connection indefinitely. Kept separate from connectionIdleTimeoutMs so lowering the idle
+          timeout does not abort legitimate multi-minute auth flows. Set to 0 to disable; must not
+          be negative. App-level setting, enforced by the shared reaper, so it cannot be overridden
+          per request.
+        required: true
+        secret: false
+      - name: Mdb Mcp Connection Idle Timeout Ms
+        key: MDB_MCP_CONNECTION_IDLE_TIMEOUT_MS
+        description: >-
+          Milliseconds a MongoDB connection may stay unused (no tool call touching it) before it is
+          closed to release the underlying connection pool and its server-side state. Applied per
+          connection regardless of its connection scope; the preconfigured connection is excluded,
+          and the reaper runs on this cadence. Set to 0 to disable reaping; must not be negative.
+        required: true
+        secret: false
+      - name: Mdb Mcp Connection Scope
+        key: MDB_MCP_CONNECTION_SCOPE
+        description: >-
+          Visibility scope for MongoDB connections created at runtime. With 'session' (the default),
+          each MCP session only sees the connections it created (plus the shared 'preconfigured'
+          one) and they are closed when the session ends. With 'global', connections are shared
+          across all sessions and survive session rotation. Deprecated: the MCP protocol is moving
+          to sessionless, so this option will soon be removed and the connection scope will default
+          to 'global'. For shared-server use cases, use the Atlas-Managed MCP server or build an
+          authenticated library using the @mongodb-js/mcp-cli package. Note: on the sessionless
+          (2026-07-28) HTTP path, a request without an mcp-session-id falls back to the shared
+          ('global') scope so it can still persist connections across requests; the legacy
+          sessionful path always carries a server-issued session.
+        required: true
+        secret: false
+      - name: Mdb Mcp Connection String
+        key: MDB_MCP_CONNECTION_STRING
+        description: >-
+          MongoDB connection string for direct database connections, exposed under the connectionId
+          "preconfigured". Optional, if not set, you'll need to call the connect tool before
+          interacting with MongoDB data. Deprecated: prefer the "preconfigured" entry of
+          connectionStrings.
+        required: true
+        secret: true
+      - name: Mdb Mcp Connection Strings
+        key: MDB_MCP_CONNECTION_STRINGS
+        description: >-
+          MongoDB connection strings keyed by name, as a JSON object (e.g. {"preconfigured":
+          "mongodb://...", "analytics": "mongodb://..."}). Each name becomes a connectionId that the
+          MongoDB tools can use directly, so one server can reach several deployments. Connections
+          are opened on first use. Environment variable or config file only.
+        required: true
+        secret: true
+      - name: Mdb Mcp Dangerous Host Binding
+        key: MDB_MCP_DANGEROUS_HOST_BINDING
+        description: >-
+          When set to true, allows binding the HTTP server (and monitoring server) to a non-loopback
+          host such as 0.0.0.0, a LAN IP, or an empty host (all interfaces). Binding to a
+          non-loopback host exposes the server to the entire network and can allow unauthorized
+          access. Off by default: the server refuses to start on a non-loopback host unless this is
+          true.
+        required: true
+        secret: false
+      - name: Mdb Mcp Disable Server Side Js
+        key: MDB_MCP_DISABLE_SERVER_SIDE_JS
+        description: >-
+          When set to true, disallows the use of server-side JavaScript operators (such as $where,
+          $function, and $accumulator) in query filters and aggregation pipelines.
+        required: true
+        secret: false
+      - name: Mdb Mcp Disable Untrusted Data Warning
+        key: MDB_MCP_DISABLE_UNTRUSTED_DATA_WARNING
+        description: >-
+          When set to true, tool responses include potentially untrusted data (such as documents or
+          query results) as-is, without wrapping it in delimiters and a prompt-injection warning.
+        required: true
+        secret: false
+      - name: Mdb Mcp Disabled Tools
+        key: MDB_MCP_DISABLED_TOOLS
+        description: >-
+          Comma separated values of tool names, operation types, and/or categories of tools that
+          will be disabled.
+        required: true
+        secret: false
+      - name: Mdb Mcp Dry Run
+        key: MDB_MCP_DRY_RUN
+        description: >-
+          When true, runs the server in dry mode: dumps configuration and enabled tools, then exits
+          without starting the server.
+        required: true
+        secret: false
+      - name: Mdb Mcp Elicitation Timeout Ms
+        key: MDB_MCP_ELICITATION_TIMEOUT_MS
+        description: >-
+          Time in milliseconds the user has to respond to an elicitation request (such as a tool
+          confirmation prompt) before it fails.
+        required: true
+        secret: false
+      - name: Mdb Mcp Eviction Idle Grace M S
+        key: MDB_MCP_EVICTION_IDLE_GRACE_M_S
+        description: >-
+          How long a session must be idle before it becomes eligible for least-recently-used
+          eviction when the HTTP transport is at its maxSessions cap (only used when transport is
+          'http'). Swept back to idleTimeoutMs when larger.
+        required: true
+        secret: false
+      - name: Mdb Mcp Export Cleanup Interval Ms
+        key: MDB_MCP_EXPORT_CLEANUP_INTERVAL_MS
+        description: Time in milliseconds between export cleanup cycles that remove expired export files.
+        required: true
+        secret: false
+      - name: Mdb Mcp Export Timeout Ms
+        key: MDB_MCP_EXPORT_TIMEOUT_MS
+        description: Time in milliseconds after which an export is considered expired and eligible for cleanup.
+        required: true
+        secret: false
+      - name: Mdb Mcp Exports Path
+        key: MDB_MCP_EXPORTS_PATH
+        description: Folder to store exported data files.
+        required: true
+        secret: false
+      - name: Mdb Mcp Externally Managed Sessions
+        key: MDB_MCP_EXTERNALLY_MANAGED_SESSIONS
+        description: >-
+          When true, the 2025-era HTTP transport accepts a session ID supplied externally through
+          the 'mcp-session-id' header. When an external ID is supplied, the initialization request
+          is optional, and an implicitly re-initialized session restores the client's previously
+          negotiated capabilities from the session store.
+        required: true
+        secret: false
+      - name: Mdb Mcp Health Check Host
+        key: MDB_MCP_HEALTH_CHECK_HOST
+        description: >-
+          Deprecated. Use `monitoringServerHost` instead. Host address to bind the healthCheck HTTP
+          server to (only used when transport is 'http'). If provided, `healthCheckPort` must also
+          be set.
+        required: true
+        secret: false
+      - name: Mdb Mcp Health Check Port
+        key: MDB_MCP_HEALTH_CHECK_PORT
+        description: >-
+          Deprecated. Use `monitoringServerPort` instead. Port number for the healthCheck HTTP
+          server (only used when transport is 'http'). If provided, `healthCheckHost` must also be
+          set.
+        required: true
+        secret: false
+      - name: Mdb Mcp Http Body Limit
+        key: MDB_MCP_HTTP_BODY_LIMIT
+        description: >-
+          Maximum size of the HTTP request body in bytes (only used when transport is 'http'). This
+          value is passed as the optional limit parameter to the Express.js json() middleware.
+        required: true
+        secret: false
+      - name: Mdb Mcp Http Headers
+        key: MDB_MCP_HTTP_HEADERS
+        description: >-
+          Header that the HTTP server will validate when making requests (only used when transport
+          is 'http').
+        required: true
+        secret: false
+      - name: Mdb Mcp Http Host
+        key: MDB_MCP_HTTP_HOST
+        description: Host address to bind the HTTP server to (only used when transport is 'http').
+        required: true
+        secret: false
+      - name: Mdb Mcp Http Port
+        key: MDB_MCP_HTTP_PORT
+        description: >-
+          Port number for the HTTP server (only used when transport is 'http'). Use 0 for a random
+          port.
+        required: true
+        secret: false
+      - name: Mdb Mcp Http Response Type
+        key: MDB_MCP_HTTP_RESPONSE_TYPE
+        description: >-
+          The HTTP response type for tool responses: 'sse' for Server-Sent Events, 'json' for
+          standard JSON responses.
+        required: true
+        secret: false
+      - name: Mdb Mcp Idle Timeout Ms
+        key: MDB_MCP_IDLE_TIMEOUT_MS
+        description: Idle timeout for a client to disconnect (only applies to http transport).
+        required: true
+        secret: false
+      - name: Mdb Mcp Index Check
+        key: MDB_MCP_INDEX_CHECK
+        description: >-
+          When set to true, enforces that query operations must use an index, rejecting queries that
+          perform a collection scan.
+        required: true
+        secret: false
+      - name: Mdb Mcp Log Path
+        key: MDB_MCP_LOG_PATH
+        description: Folder to store logs.
+        required: true
+        secret: false
+      - name: Mdb Mcp Loggers
+        key: MDB_MCP_LOGGERS
+        description: Comma separated values of logger types.
+        required: true
+        secret: false
+      - name: Mdb Mcp Max Active Connections
+        key: MDB_MCP_MAX_ACTIVE_CONNECTIONS
+        description: >-
+          Maximum number of MongoDB connections a single scope (an MCP session by default, see
+          connectionScope) can hold open. When exceeded, the scope's least-recently-used connection
+          is closed and its connectionId revoked. The preconfigured connection does not count
+          towards the limit.
+        required: true
+        secret: false
+      - name: Mdb Mcp Max Bytes Per Query
+        key: MDB_MCP_MAX_BYTES_PER_QUERY
+        description: >-
+          The maximum size in bytes for results from a find or aggregate tool call. This serves as
+          an upper bound for the responseBytesLimit parameter in those tools.
+        required: true
+        secret: false
+      - name: Mdb Mcp Max Documents Per Query
+        key: MDB_MCP_MAX_DOCUMENTS_PER_QUERY
+        description: >-
+          The maximum number of documents that can be returned by a find or aggregate tool call. For
+          the find tool, the effective limit will be the smaller of this value and the tool's limit
+          parameter.
+        required: true
+        secret: false
+      - name: Mdb Mcp Max Sessions
+        key: MDB_MCP_MAX_SESSIONS
+        description: >-
+          Maximum number of concurrent sessions the HTTP transport will hold in memory (only used
+          when transport is 'http'). Each session holds a full server instance, transport, and
+          timers, so choose a value based on your deployment's available memory; the default is a
+          conservative safety net rather than a recommended production value.
+        required: true
+        secret: false
+      - name: Mdb Mcp Max Time M S
+        key: MDB_MCP_MAX_TIME_M_S
+        description: >-
+          Deprecated. Use `timeoutMs` instead. The maximum time in milliseconds that operations are
+          allowed to run on the MongoDB server.
+        required: true
+        secret: false
+      - name: Mdb Mcp Mcp Client Log Level
+        key: MDB_MCP_MCP_CLIENT_LOG_LEVEL
+        description: Minimum severity level for log messages forwarded to the MCP client.
+        required: true
+        secret: false
+      - name: Mdb Mcp Monitoring Server Features
+        key: MDB_MCP_MONITORING_SERVER_FEATURES
+        description: >-
+          Features to expose on the monitoring server: health-check, metrics, and process-metrics.
+          process-metrics exposes /metrics with Node.js process metrics (only used when transport is
+          'http' and monitoringServerHost/monitoringServerPort are set).
+        required: true
+        secret: false
+      - name: Mdb Mcp Monitoring Server Host
+        key: MDB_MCP_MONITORING_SERVER_HOST
+        description: >-
+          Host address to bind the monitoring HTTP server to (only used when transport is 'http').
+          If provided, `monitoringServerPort` must also be set.
+        required: true
+        secret: false
+      - name: Mdb Mcp Monitoring Server Port
+        key: MDB_MCP_MONITORING_SERVER_PORT
+        description: >-
+          Port number for the monitoring HTTP server (only used when transport is 'http'). If
+          provided, `monitoringServerHost` must also be set.
+        required: true
+        secret: false
+      - name: Mdb Mcp Notification Timeout Ms
+        key: MDB_MCP_NOTIFICATION_TIMEOUT_MS
+        description: >-
+          Notification timeout for a client to be aware of disconnect (only applies to http
+          transport).
+        required: true
+        secret: false
+      - name: Mdb Mcp Preview Features
+        key: MDB_MCP_PREVIEW_FEATURES
+        description: Comma separated values of preview features that are enabled.
+        required: true
+        secret: false
+      - name: Mdb Mcp Query Count Max Time Ms Cap
+        key: MDB_MCP_QUERY_COUNT_MAX_TIME_MS_CAP
+        description: Deprecated. Use `queryCountTimeoutMs` instead.
+        required: true
+        secret: false
+      - name: Mdb Mcp Query Count Timeout Ms
+        key: MDB_MCP_QUERY_COUNT_TIMEOUT_MS
+        description: >-
+          The maximum time in milliseconds for the count phase of find operations. This is used to
+          limit the time spent counting documents when determining if results were capped.
+        required: true
+        secret: false
+      - name: Mdb Mcp Read Only
+        key: MDB_MCP_READ_ONLY
+        description: >-
+          When set to true, only allows read, connect, and metadata operation types, disabling
+          create/update/delete operations.
+        required: true
+        secret: false
+      - name: Mdb Mcp Telemetry
+        key: MDB_MCP_TELEMETRY
+        description: When set to disabled, disables telemetry collection.
+        required: true
+        secret: false
+      - name: Mdb Mcp Timeout Ms
+        key: MDB_MCP_TIMEOUT_MS
+        description: >-
+          The maximum time in milliseconds that MongoDB operations are allowed to run, applied as
+          the driver's timeoutMS (client-side operation timeout, CSOT) on each connection. It bounds
+          the entire operation, including server selection and network round trips.
+        required: true
+        secret: false
+      - name: Mdb Mcp Transport
+        key: MDB_MCP_TRANSPORT
+        description: Either 'stdio' or 'http'.
+        required: true
+        secret: false
+      - name: Mdb Mcp Voyage Api Key
+        key: MDB_MCP_VOYAGE_API_KEY
+        description: >-
+          API key for Voyage AI embeddings service (required for creating Atlas Local deployments
+          with auto-embed vector search capabilities).
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+  - name: Docker
+    description: Run isolated in Docker (docker.io/mongodb/mongodb-mcp-server:3.5.0)
+    config: |-
+      {
+        "command": "docker",
+        "args": [
+          "run",
+          "-i",
+          "--rm",
+          "-e",
+          "MDB_MCP_AGGREGATION_COUNT_MAX_TIME_MS_CAP",
+          "-e",
+          "MDB_MCP_AGGREGATION_COUNT_TIMEOUT_MS",
+          "-e",
+          "MDB_MCP_ALLOW_REQUEST_OVERRIDES",
+          "-e",
+          "MDB_MCP_API_CLIENT_ID",
+          "-e",
+          "MDB_MCP_API_CLIENT_SECRET",
+          "-e",
+          "MDB_MCP_ASSISTANT_BASE_URL",
+          "-e",
+          "MDB_MCP_ATLAS_TEMPORARY_DATABASE_USER_LIFETIME_MS",
+          "-e",
+          "MDB_MCP_CONFIRMATION_REQUIRED_TOOLS",
+          "-e",
+          "MDB_MCP_CONNECTION_CONNECT_TIMEOUT_MS",
+          "-e",
+          "MDB_MCP_CONNECTION_IDLE_TIMEOUT_MS",
+          "-e",
+          "MDB_MCP_CONNECTION_SCOPE",
+          "-e",
+          "MDB_MCP_CONNECTION_STRING",
+          "-e",
+          "MDB_MCP_CONNECTION_STRINGS",
+          "-e",
+          "MDB_MCP_DANGEROUS_HOST_BINDING",
+          "-e",
+          "MDB_MCP_DISABLE_SERVER_SIDE_JS",
+          "-e",
+          "MDB_MCP_DISABLE_UNTRUSTED_DATA_WARNING",
+          "-e",
+          "MDB_MCP_DISABLED_TOOLS",
+          "-e",
+          "MDB_MCP_DRY_RUN",
+          "-e",
+          "MDB_MCP_ELICITATION_TIMEOUT_MS",
+          "-e",
+          "MDB_MCP_EVICTION_IDLE_GRACE_M_S",
+          "-e",
+          "MDB_MCP_EXPORT_CLEANUP_INTERVAL_MS",
+          "-e",
+          "MDB_MCP_EXPORT_TIMEOUT_MS",
+          "-e",
+          "MDB_MCP_EXPORTS_PATH",
+          "-e",
+          "MDB_MCP_EXTERNALLY_MANAGED_SESSIONS",
+          "-e",
+          "MDB_MCP_HEALTH_CHECK_HOST",
+          "-e",
+          "MDB_MCP_HEALTH_CHECK_PORT",
+          "-e",
+          "MDB_MCP_HTTP_BODY_LIMIT",
+          "-e",
+          "MDB_MCP_HTTP_HEADERS",
+          "-e",
+          "MDB_MCP_HTTP_HOST",
+          "-e",
+          "MDB_MCP_HTTP_PORT",
+          "-e",
+          "MDB_MCP_HTTP_RESPONSE_TYPE",
+          "-e",
+          "MDB_MCP_IDLE_TIMEOUT_MS",
+          "-e",
+          "MDB_MCP_INDEX_CHECK",
+          "-e",
+          "MDB_MCP_LOG_PATH",
+          "-e",
+          "MDB_MCP_LOGGERS",
+          "-e",
+          "MDB_MCP_MAX_ACTIVE_CONNECTIONS",
+          "-e",
+          "MDB_MCP_MAX_BYTES_PER_QUERY",
+          "-e",
+          "MDB_MCP_MAX_DOCUMENTS_PER_QUERY",
+          "-e",
+          "MDB_MCP_MAX_SESSIONS",
+          "-e",
+          "MDB_MCP_MAX_TIME_M_S",
+          "-e",
+          "MDB_MCP_MCP_CLIENT_LOG_LEVEL",
+          "-e",
+          "MDB_MCP_MONITORING_SERVER_FEATURES",
+          "-e",
+          "MDB_MCP_MONITORING_SERVER_HOST",
+          "-e",
+          "MDB_MCP_MONITORING_SERVER_PORT",
+          "-e",
+          "MDB_MCP_NOTIFICATION_TIMEOUT_MS",
+          "-e",
+          "MDB_MCP_PREVIEW_FEATURES",
+          "-e",
+          "MDB_MCP_QUERY_COUNT_MAX_TIME_MS_CAP",
+          "-e",
+          "MDB_MCP_QUERY_COUNT_TIMEOUT_MS",
+          "-e",
+          "MDB_MCP_READ_ONLY",
+          "-e",
+          "MDB_MCP_TELEMETRY",
+          "-e",
+          "MDB_MCP_TIMEOUT_MS",
+          "-e",
+          "MDB_MCP_TRANSPORT",
+          "-e",
+          "MDB_MCP_VOYAGE_API_KEY",
+          "docker.io/mongodb/mongodb-mcp-server:3.5.0"
+        ],
+        "env": {
+          "MDB_MCP_AGGREGATION_COUNT_MAX_TIME_MS_CAP": "${MDB_MCP_AGGREGATION_COUNT_MAX_TIME_MS_CAP}",
+          "MDB_MCP_AGGREGATION_COUNT_TIMEOUT_MS": "${MDB_MCP_AGGREGATION_COUNT_TIMEOUT_MS}",
+          "MDB_MCP_ALLOW_REQUEST_OVERRIDES": "${MDB_MCP_ALLOW_REQUEST_OVERRIDES}",
+          "MDB_MCP_API_CLIENT_ID": "${MDB_MCP_API_CLIENT_ID}",
+          "MDB_MCP_API_CLIENT_SECRET": "${MDB_MCP_API_CLIENT_SECRET}",
+          "MDB_MCP_ASSISTANT_BASE_URL": "${MDB_MCP_ASSISTANT_BASE_URL}",
+          "MDB_MCP_ATLAS_TEMPORARY_DATABASE_USER_LIFETIME_MS": "${MDB_MCP_ATLAS_TEMPORARY_DATABASE_USER_LIFETIME_MS}",
+          "MDB_MCP_CONFIRMATION_REQUIRED_TOOLS": "${MDB_MCP_CONFIRMATION_REQUIRED_TOOLS}",
+          "MDB_MCP_CONNECTION_CONNECT_TIMEOUT_MS": "${MDB_MCP_CONNECTION_CONNECT_TIMEOUT_MS}",
+          "MDB_MCP_CONNECTION_IDLE_TIMEOUT_MS": "${MDB_MCP_CONNECTION_IDLE_TIMEOUT_MS}",
+          "MDB_MCP_CONNECTION_SCOPE": "${MDB_MCP_CONNECTION_SCOPE}",
+          "MDB_MCP_CONNECTION_STRING": "${MDB_MCP_CONNECTION_STRING}",
+          "MDB_MCP_CONNECTION_STRINGS": "${MDB_MCP_CONNECTION_STRINGS}",
+          "MDB_MCP_DANGEROUS_HOST_BINDING": "${MDB_MCP_DANGEROUS_HOST_BINDING}",
+          "MDB_MCP_DISABLE_SERVER_SIDE_JS": "${MDB_MCP_DISABLE_SERVER_SIDE_JS}",
+          "MDB_MCP_DISABLE_UNTRUSTED_DATA_WARNING": "${MDB_MCP_DISABLE_UNTRUSTED_DATA_WARNING}",
+          "MDB_MCP_DISABLED_TOOLS": "${MDB_MCP_DISABLED_TOOLS}",
+          "MDB_MCP_DRY_RUN": "${MDB_MCP_DRY_RUN}",
+          "MDB_MCP_ELICITATION_TIMEOUT_MS": "${MDB_MCP_ELICITATION_TIMEOUT_MS}",
+          "MDB_MCP_EVICTION_IDLE_GRACE_M_S": "${MDB_MCP_EVICTION_IDLE_GRACE_M_S}",
+          "MDB_MCP_EXPORT_CLEANUP_INTERVAL_MS": "${MDB_MCP_EXPORT_CLEANUP_INTERVAL_MS}",
+          "MDB_MCP_EXPORT_TIMEOUT_MS": "${MDB_MCP_EXPORT_TIMEOUT_MS}",
+          "MDB_MCP_EXPORTS_PATH": "${MDB_MCP_EXPORTS_PATH}",
+          "MDB_MCP_EXTERNALLY_MANAGED_SESSIONS": "${MDB_MCP_EXTERNALLY_MANAGED_SESSIONS}",
+          "MDB_MCP_HEALTH_CHECK_HOST": "${MDB_MCP_HEALTH_CHECK_HOST}",
+          "MDB_MCP_HEALTH_CHECK_PORT": "${MDB_MCP_HEALTH_CHECK_PORT}",
+          "MDB_MCP_HTTP_BODY_LIMIT": "${MDB_MCP_HTTP_BODY_LIMIT}",
+          "MDB_MCP_HTTP_HEADERS": "${MDB_MCP_HTTP_HEADERS}",
+          "MDB_MCP_HTTP_HOST": "${MDB_MCP_HTTP_HOST}",
+          "MDB_MCP_HTTP_PORT": "${MDB_MCP_HTTP_PORT}",
+          "MDB_MCP_HTTP_RESPONSE_TYPE": "${MDB_MCP_HTTP_RESPONSE_TYPE}",
+          "MDB_MCP_IDLE_TIMEOUT_MS": "${MDB_MCP_IDLE_TIMEOUT_MS}",
+          "MDB_MCP_INDEX_CHECK": "${MDB_MCP_INDEX_CHECK}",
+          "MDB_MCP_LOG_PATH": "${MDB_MCP_LOG_PATH}",
+          "MDB_MCP_LOGGERS": "${MDB_MCP_LOGGERS}",
+          "MDB_MCP_MAX_ACTIVE_CONNECTIONS": "${MDB_MCP_MAX_ACTIVE_CONNECTIONS}",
+          "MDB_MCP_MAX_BYTES_PER_QUERY": "${MDB_MCP_MAX_BYTES_PER_QUERY}",
+          "MDB_MCP_MAX_DOCUMENTS_PER_QUERY": "${MDB_MCP_MAX_DOCUMENTS_PER_QUERY}",
+          "MDB_MCP_MAX_SESSIONS": "${MDB_MCP_MAX_SESSIONS}",
+          "MDB_MCP_MAX_TIME_M_S": "${MDB_MCP_MAX_TIME_M_S}",
+          "MDB_MCP_MCP_CLIENT_LOG_LEVEL": "${MDB_MCP_MCP_CLIENT_LOG_LEVEL}",
+          "MDB_MCP_MONITORING_SERVER_FEATURES": "${MDB_MCP_MONITORING_SERVER_FEATURES}",
+          "MDB_MCP_MONITORING_SERVER_HOST": "${MDB_MCP_MONITORING_SERVER_HOST}",
+          "MDB_MCP_MONITORING_SERVER_PORT": "${MDB_MCP_MONITORING_SERVER_PORT}",
+          "MDB_MCP_NOTIFICATION_TIMEOUT_MS": "${MDB_MCP_NOTIFICATION_TIMEOUT_MS}",
+          "MDB_MCP_PREVIEW_FEATURES": "${MDB_MCP_PREVIEW_FEATURES}",
+          "MDB_MCP_QUERY_COUNT_MAX_TIME_MS_CAP": "${MDB_MCP_QUERY_COUNT_MAX_TIME_MS_CAP}",
+          "MDB_MCP_QUERY_COUNT_TIMEOUT_MS": "${MDB_MCP_QUERY_COUNT_TIMEOUT_MS}",
+          "MDB_MCP_READ_ONLY": "${MDB_MCP_READ_ONLY}",
+          "MDB_MCP_TELEMETRY": "${MDB_MCP_TELEMETRY}",
+          "MDB_MCP_TIMEOUT_MS": "${MDB_MCP_TIMEOUT_MS}",
+          "MDB_MCP_TRANSPORT": "${MDB_MCP_TRANSPORT}",
+          "MDB_MCP_VOYAGE_API_KEY": "${MDB_MCP_VOYAGE_API_KEY}"
+        }
+      }
+    prerequisites:
+      - Docker
+    parameters:
+      - name: Mdb Mcp Aggregation Count Max Time Ms Cap
+        key: MDB_MCP_AGGREGATION_COUNT_MAX_TIME_MS_CAP
+        description: Deprecated. Use `aggregationCountTimeoutMs` instead.
+        required: true
+        secret: false
+      - name: Mdb Mcp Aggregation Count Timeout Ms
+        key: MDB_MCP_AGGREGATION_COUNT_TIMEOUT_MS
+        description: >-
+          The maximum time in milliseconds for the count phase of aggregation operations. This is
+          used to limit the time spent counting documents when determining if results were capped.
+        required: true
+        secret: false
+      - name: Mdb Mcp Allow Request Overrides
+        key: MDB_MCP_ALLOW_REQUEST_OVERRIDES
+        description: >-
+          When set to true, allows configuration values to be overridden via request headers and
+          query parameters.
+        required: true
+        secret: false
+      - name: Mdb Mcp Api Client Id
+        key: MDB_MCP_API_CLIENT_ID
+        description: Atlas API client ID for authentication. Required for running Atlas tools.
+        required: true
+        secret: true
+      - name: Mdb Mcp Api Client Secret
+        key: MDB_MCP_API_CLIENT_SECRET
+        description: Atlas API client secret for authentication. Required for running Atlas tools.
+        required: true
+        secret: true
+      - name: Mdb Mcp Assistant Base Url
+        key: MDB_MCP_ASSISTANT_BASE_URL
+        description: Base URL for the MongoDB Assistant API.
+        required: true
+        secret: false
+      - name: Mdb Mcp Atlas Temporary Database User Lifetime Ms
+        key: MDB_MCP_ATLAS_TEMPORARY_DATABASE_USER_LIFETIME_MS
+        description: >-
+          Time in milliseconds that temporary database users created when connecting to MongoDB
+          Atlas clusters will remain active before being automatically deleted.
+        required: true
+        secret: false
+      - name: Mdb Mcp Confirmation Required Tools
+        key: MDB_MCP_CONFIRMATION_REQUIRED_TOOLS
+        description: >-
+          Comma separated values of tool names that require user confirmation before execution.
+          Requires the client to support elicitation.
+        required: true
+        secret: false
+      - name: Mdb Mcp Connection Connect Timeout Ms
+        key: MDB_MCP_CONNECTION_CONNECT_TIMEOUT_MS
+        description: >-
+          Milliseconds a MongoDB connection may stay in the 'connecting' state (e.g. an in-progress
+          OIDC flow) before it is closed. Bounds a dial that never settles so it cannot pin a
+          connection indefinitely. Kept separate from connectionIdleTimeoutMs so lowering the idle
+          timeout does not abort legitimate multi-minute auth flows. Set to 0 to disable; must not
+          be negative. App-level setting, enforced by the shared reaper, so it cannot be overridden
+          per request.
+        required: true
+        secret: false
+      - name: Mdb Mcp Connection Idle Timeout Ms
+        key: MDB_MCP_CONNECTION_IDLE_TIMEOUT_MS
+        description: >-
+          Milliseconds a MongoDB connection may stay unused (no tool call touching it) before it is
+          closed to release the underlying connection pool and its server-side state. Applied per
+          connection regardless of its connection scope; the preconfigured connection is excluded,
+          and the reaper runs on this cadence. Set to 0 to disable reaping; must not be negative.
+        required: true
+        secret: false
+      - name: Mdb Mcp Connection Scope
+        key: MDB_MCP_CONNECTION_SCOPE
+        description: >-
+          Visibility scope for MongoDB connections created at runtime. With 'session' (the default),
+          each MCP session only sees the connections it created (plus the shared 'preconfigured'
+          one) and they are closed when the session ends. With 'global', connections are shared
+          across all sessions and survive session rotation. Deprecated: the MCP protocol is moving
+          to sessionless, so this option will soon be removed and the connection scope will default
+          to 'global'. For shared-server use cases, use the Atlas-Managed MCP server or build an
+          authenticated library using the @mongodb-js/mcp-cli package. Note: on the sessionless
+          (2026-07-28) HTTP path, a request without an mcp-session-id falls back to the shared
+          ('global') scope so it can still persist connections across requests; the legacy
+          sessionful path always carries a server-issued session.
+        required: true
+        secret: false
+      - name: Mdb Mcp Connection String
+        key: MDB_MCP_CONNECTION_STRING
+        description: >-
+          MongoDB connection string for direct database connections, exposed under the connectionId
+          "preconfigured". Optional, if not set, you'll need to call the connect tool before
+          interacting with MongoDB data. Deprecated: prefer the "preconfigured" entry of
+          connectionStrings.
+        required: true
+        secret: true
+      - name: Mdb Mcp Connection Strings
+        key: MDB_MCP_CONNECTION_STRINGS
+        description: >-
+          MongoDB connection strings keyed by name, as a JSON object (e.g. {"preconfigured":
+          "mongodb://...", "analytics": "mongodb://..."}). Each name becomes a connectionId that the
+          MongoDB tools can use directly, so one server can reach several deployments. Connections
+          are opened on first use. Environment variable or config file only.
+        required: true
+        secret: true
+      - name: Mdb Mcp Dangerous Host Binding
+        key: MDB_MCP_DANGEROUS_HOST_BINDING
+        description: >-
+          When set to true, allows binding the HTTP server (and monitoring server) to a non-loopback
+          host such as 0.0.0.0, a LAN IP, or an empty host (all interfaces). Binding to a
+          non-loopback host exposes the server to the entire network and can allow unauthorized
+          access. Off by default: the server refuses to start on a non-loopback host unless this is
+          true.
+        required: true
+        secret: false
+      - name: Mdb Mcp Disable Server Side Js
+        key: MDB_MCP_DISABLE_SERVER_SIDE_JS
+        description: >-
+          When set to true, disallows the use of server-side JavaScript operators (such as $where,
+          $function, and $accumulator) in query filters and aggregation pipelines.
+        required: true
+        secret: false
+      - name: Mdb Mcp Disable Untrusted Data Warning
+        key: MDB_MCP_DISABLE_UNTRUSTED_DATA_WARNING
+        description: >-
+          When set to true, tool responses include potentially untrusted data (such as documents or
+          query results) as-is, without wrapping it in delimiters and a prompt-injection warning.
+        required: true
+        secret: false
+      - name: Mdb Mcp Disabled Tools
+        key: MDB_MCP_DISABLED_TOOLS
+        description: >-
+          Comma separated values of tool names, operation types, and/or categories of tools that
+          will be disabled.
+        required: true
+        secret: false
+      - name: Mdb Mcp Dry Run
+        key: MDB_MCP_DRY_RUN
+        description: >-
+          When true, runs the server in dry mode: dumps configuration and enabled tools, then exits
+          without starting the server.
+        required: true
+        secret: false
+      - name: Mdb Mcp Elicitation Timeout Ms
+        key: MDB_MCP_ELICITATION_TIMEOUT_MS
+        description: >-
+          Time in milliseconds the user has to respond to an elicitation request (such as a tool
+          confirmation prompt) before it fails.
+        required: true
+        secret: false
+      - name: Mdb Mcp Eviction Idle Grace M S
+        key: MDB_MCP_EVICTION_IDLE_GRACE_M_S
+        description: >-
+          How long a session must be idle before it becomes eligible for least-recently-used
+          eviction when the HTTP transport is at its maxSessions cap (only used when transport is
+          'http'). Swept back to idleTimeoutMs when larger.
+        required: true
+        secret: false
+      - name: Mdb Mcp Export Cleanup Interval Ms
+        key: MDB_MCP_EXPORT_CLEANUP_INTERVAL_MS
+        description: Time in milliseconds between export cleanup cycles that remove expired export files.
+        required: true
+        secret: false
+      - name: Mdb Mcp Export Timeout Ms
+        key: MDB_MCP_EXPORT_TIMEOUT_MS
+        description: Time in milliseconds after which an export is considered expired and eligible for cleanup.
+        required: true
+        secret: false
+      - name: Mdb Mcp Exports Path
+        key: MDB_MCP_EXPORTS_PATH
+        description: Folder to store exported data files.
+        required: true
+        secret: false
+      - name: Mdb Mcp Externally Managed Sessions
+        key: MDB_MCP_EXTERNALLY_MANAGED_SESSIONS
+        description: >-
+          When true, the 2025-era HTTP transport accepts a session ID supplied externally through
+          the 'mcp-session-id' header. When an external ID is supplied, the initialization request
+          is optional, and an implicitly re-initialized session restores the client's previously
+          negotiated capabilities from the session store.
+        required: true
+        secret: false
+      - name: Mdb Mcp Health Check Host
+        key: MDB_MCP_HEALTH_CHECK_HOST
+        description: >-
+          Deprecated. Use `monitoringServerHost` instead. Host address to bind the healthCheck HTTP
+          server to (only used when transport is 'http'). If provided, `healthCheckPort` must also
+          be set.
+        required: true
+        secret: false
+      - name: Mdb Mcp Health Check Port
+        key: MDB_MCP_HEALTH_CHECK_PORT
+        description: >-
+          Deprecated. Use `monitoringServerPort` instead. Port number for the healthCheck HTTP
+          server (only used when transport is 'http'). If provided, `healthCheckHost` must also be
+          set.
+        required: true
+        secret: false
+      - name: Mdb Mcp Http Body Limit
+        key: MDB_MCP_HTTP_BODY_LIMIT
+        description: >-
+          Maximum size of the HTTP request body in bytes (only used when transport is 'http'). This
+          value is passed as the optional limit parameter to the Express.js json() middleware.
+        required: true
+        secret: false
+      - name: Mdb Mcp Http Headers
+        key: MDB_MCP_HTTP_HEADERS
+        description: >-
+          Header that the HTTP server will validate when making requests (only used when transport
+          is 'http').
+        required: true
+        secret: false
+      - name: Mdb Mcp Http Host
+        key: MDB_MCP_HTTP_HOST
+        description: Host address to bind the HTTP server to (only used when transport is 'http').
+        required: true
+        secret: false
+      - name: Mdb Mcp Http Port
+        key: MDB_MCP_HTTP_PORT
+        description: >-
+          Port number for the HTTP server (only used when transport is 'http'). Use 0 for a random
+          port.
+        required: true
+        secret: false
+      - name: Mdb Mcp Http Response Type
+        key: MDB_MCP_HTTP_RESPONSE_TYPE
+        description: >-
+          The HTTP response type for tool responses: 'sse' for Server-Sent Events, 'json' for
+          standard JSON responses.
+        required: true
+        secret: false
+      - name: Mdb Mcp Idle Timeout Ms
+        key: MDB_MCP_IDLE_TIMEOUT_MS
+        description: Idle timeout for a client to disconnect (only applies to http transport).
+        required: true
+        secret: false
+      - name: Mdb Mcp Index Check
+        key: MDB_MCP_INDEX_CHECK
+        description: >-
+          When set to true, enforces that query operations must use an index, rejecting queries that
+          perform a collection scan.
+        required: true
+        secret: false
+      - name: Mdb Mcp Log Path
+        key: MDB_MCP_LOG_PATH
+        description: Folder to store logs.
+        required: true
+        secret: false
+      - name: Mdb Mcp Loggers
+        key: MDB_MCP_LOGGERS
+        description: Comma separated values of logger types.
+        required: true
+        secret: false
+      - name: Mdb Mcp Max Active Connections
+        key: MDB_MCP_MAX_ACTIVE_CONNECTIONS
+        description: >-
+          Maximum number of MongoDB connections a single scope (an MCP session by default, see
+          connectionScope) can hold open. When exceeded, the scope's least-recently-used connection
+          is closed and its connectionId revoked. The preconfigured connection does not count
+          towards the limit.
+        required: true
+        secret: false
+      - name: Mdb Mcp Max Bytes Per Query
+        key: MDB_MCP_MAX_BYTES_PER_QUERY
+        description: >-
+          The maximum size in bytes for results from a find or aggregate tool call. This serves as
+          an upper bound for the responseBytesLimit parameter in those tools.
+        required: true
+        secret: false
+      - name: Mdb Mcp Max Documents Per Query
+        key: MDB_MCP_MAX_DOCUMENTS_PER_QUERY
+        description: >-
+          The maximum number of documents that can be returned by a find or aggregate tool call. For
+          the find tool, the effective limit will be the smaller of this value and the tool's limit
+          parameter.
+        required: true
+        secret: false
+      - name: Mdb Mcp Max Sessions
+        key: MDB_MCP_MAX_SESSIONS
+        description: >-
+          Maximum number of concurrent sessions the HTTP transport will hold in memory (only used
+          when transport is 'http'). Each session holds a full server instance, transport, and
+          timers, so choose a value based on your deployment's available memory; the default is a
+          conservative safety net rather than a recommended production value.
+        required: true
+        secret: false
+      - name: Mdb Mcp Max Time M S
+        key: MDB_MCP_MAX_TIME_M_S
+        description: >-
+          Deprecated. Use `timeoutMs` instead. The maximum time in milliseconds that operations are
+          allowed to run on the MongoDB server.
+        required: true
+        secret: false
+      - name: Mdb Mcp Mcp Client Log Level
+        key: MDB_MCP_MCP_CLIENT_LOG_LEVEL
+        description: Minimum severity level for log messages forwarded to the MCP client.
+        required: true
+        secret: false
+      - name: Mdb Mcp Monitoring Server Features
+        key: MDB_MCP_MONITORING_SERVER_FEATURES
+        description: >-
+          Features to expose on the monitoring server: health-check, metrics, and process-metrics.
+          process-metrics exposes /metrics with Node.js process metrics (only used when transport is
+          'http' and monitoringServerHost/monitoringServerPort are set).
+        required: true
+        secret: false
+      - name: Mdb Mcp Monitoring Server Host
+        key: MDB_MCP_MONITORING_SERVER_HOST
+        description: >-
+          Host address to bind the monitoring HTTP server to (only used when transport is 'http').
+          If provided, `monitoringServerPort` must also be set.
+        required: true
+        secret: false
+      - name: Mdb Mcp Monitoring Server Port
+        key: MDB_MCP_MONITORING_SERVER_PORT
+        description: >-
+          Port number for the monitoring HTTP server (only used when transport is 'http'). If
+          provided, `monitoringServerHost` must also be set.
+        required: true
+        secret: false
+      - name: Mdb Mcp Notification Timeout Ms
+        key: MDB_MCP_NOTIFICATION_TIMEOUT_MS
+        description: >-
+          Notification timeout for a client to be aware of disconnect (only applies to http
+          transport).
+        required: true
+        secret: false
+      - name: Mdb Mcp Preview Features
+        key: MDB_MCP_PREVIEW_FEATURES
+        description: Comma separated values of preview features that are enabled.
+        required: true
+        secret: false
+      - name: Mdb Mcp Query Count Max Time Ms Cap
+        key: MDB_MCP_QUERY_COUNT_MAX_TIME_MS_CAP
+        description: Deprecated. Use `queryCountTimeoutMs` instead.
+        required: true
+        secret: false
+      - name: Mdb Mcp Query Count Timeout Ms
+        key: MDB_MCP_QUERY_COUNT_TIMEOUT_MS
+        description: >-
+          The maximum time in milliseconds for the count phase of find operations. This is used to
+          limit the time spent counting documents when determining if results were capped.
+        required: true
+        secret: false
+      - name: Mdb Mcp Read Only
+        key: MDB_MCP_READ_ONLY
+        description: >-
+          When set to true, only allows read, connect, and metadata operation types, disabling
+          create/update/delete operations.
+        required: true
+        secret: false
+      - name: Mdb Mcp Telemetry
+        key: MDB_MCP_TELEMETRY
+        description: When set to disabled, disables telemetry collection.
+        required: true
+        secret: false
+      - name: Mdb Mcp Timeout Ms
+        key: MDB_MCP_TIMEOUT_MS
+        description: >-
+          The maximum time in milliseconds that MongoDB operations are allowed to run, applied as
+          the driver's timeoutMS (client-side operation timeout, CSOT) on each connection. It bounds
+          the entire operation, including server selection and network round trips.
+        required: true
+        secret: false
+      - name: Mdb Mcp Transport
+        key: MDB_MCP_TRANSPORT
+        description: Either 'stdio' or 'http'.
+        required: true
+        secret: false
+      - name: Mdb Mcp Voyage Api Key
+        key: MDB_MCP_VOYAGE_API_KEY
+        description: >-
+          API key for Voyage AI embeddings service (required for creating Atlas Local deployments
+          with auto-embed vector search capabilities).
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

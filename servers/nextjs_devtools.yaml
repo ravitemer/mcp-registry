@@ -1,0 +1,38 @@
+id: nextjs_devtools
+name: Next.js DevTools
+description: Next.js development tools MCP server with stdio transport
+author: Vercel
+url: https://github.com/vercel/next-devtools-mcp
+homepage: https://nextjs.org
+version: 0.3.6
+officialRegistryName: io.github.vercel/next-devtools-mcp
+category: developer-tools
+tags:
+  - nextjs
+  - react
+  - vercel
+  - devtools
+  - frontend
+  - debugging
+installations:
+  - name: NPX
+    description: Run locally with NPX (next-devtools-mcp)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "next-devtools-mcp"
+        ]
+      }
+    prerequisites:
+      - Node.js
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

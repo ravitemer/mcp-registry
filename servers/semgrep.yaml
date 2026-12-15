@@ -1,0 +1,50 @@
+id: semgrep
+name: Semgrep Security
+description: >-
+  Official Semgrep MCP server for running static security analysis (SAST), catching vulnerabilities
+  and secret leaks, and authoring custom Semgrep rules.
+author: Semgrep
+url: https://github.com/semgrep/mcp
+homepage: https://semgrep.dev
+license: MIT
+version: 0.9.0
+category: monitoring-and-security
+tags:
+  - semgrep
+  - security
+  - sast
+  - static-analysis
+  - code-scanning
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run the official Semgrep MCP server via uvx
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "semgrep-mcp"
+        ],
+        "env": {
+          "SEMGREP_APP_TOKEN": "${SEMGREP_APP_TOKEN}"
+        }
+      }
+    prerequisites:
+      - Python
+      - uv
+    parameters:
+      - name: Semgrep App Token
+        key: SEMGREP_APP_TOKEN
+        placeholder: optional_semgrep_token
+        required: false
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

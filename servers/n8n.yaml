@@ -1,0 +1,57 @@
+id: n8n
+name: n8n MCP
+description: >-
+  Comprehensive MCP server for designing, validating, debugging, and managing n8n workflow
+  automations with documentation for 500+ n8n nodes.
+author: Romuald Czlonkowski
+url: https://github.com/czlonkowski/n8n-mcp
+homepage: https://www.n8n-mcp.com
+license: MIT
+version: 2.107.0
+category: browser-automation
+tags:
+  - n8n
+  - workflows
+  - automation
+  - no-code
+  - integrations
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run n8n-mcp via NPX (optionally connected to your n8n instance)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "n8n-mcp"
+        ],
+        "env": {
+          "MCP_MODE": "stdio",
+          "N8N_API_URL": "${N8N_API_URL}",
+          "N8N_API_KEY": "${N8N_API_KEY}"
+        }
+      }
+    prerequisites:
+      - Node.js
+    parameters:
+      - name: n8n Instance URL
+        key: N8N_API_URL
+        placeholder: https://your-n8n-instance.com
+        required: false
+        secret: false
+      - name: n8n API Key
+        key: N8N_API_KEY
+        placeholder: your_n8n_api_key
+        required: false
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: false
+featured: true
+verified: true
+sponsored: false

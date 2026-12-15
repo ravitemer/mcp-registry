@@ -1,0 +1,41 @@
+id: monday
+name: monday.com
+description: MCP server for monday.com integration.
+author: monday.com
+url: https://github.com/mondaycom/mcp
+homepage: https://monday.com
+version: 0.0.1
+officialRegistryName: com.monday/monday.com
+category: productivity
+tags:
+  - monday
+  - project-management
+  - boards
+  - tasks
+  - workflows
+installations:
+  - name: Remote
+    description: Connect to the hosted Streamable HTTP MCP server with API credentials
+    config: |-
+      {
+        "url": "https://mcp.monday.com/mcp",
+        "headers": {
+          "Authorization": "${API_KEY}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: API Token
+        key: API_KEY
+        description: 'monday.com API token (format: ''Bearer your_token_here'' or just ''your_token_here'')'
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: custom-header
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

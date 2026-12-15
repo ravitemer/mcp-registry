@@ -1,0 +1,32 @@
+id: algolia
+name: Algolia
+description: Connect LLM tools to your Algolia account with user-scoped access for internal workflows.
+author: Algolia
+url: https://www.algolia.com/doc/
+homepage: https://www.algolia.com
+version: 1.67.0
+officialRegistryName: io.github.algolia/algolia-productivity
+category: search-and-web
+tags:
+  - algolia
+  - search
+  - indexing
+  - docsearch
+  - analytics
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.algolia.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

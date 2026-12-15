@@ -1,0 +1,51 @@
+id: chroma
+name: Chroma Vector DB
+description: >-
+  Official Chroma MCP server for creating collections, storing embeddings, and running semantic and
+  full-text retrieval against local or Chroma Cloud databases.
+author: Chroma
+url: https://github.com/chroma-core/chroma-mcp
+homepage: https://www.trychroma.com
+license: Apache-2.0
+version: 0.2.6
+category: databases
+tags:
+  - chroma
+  - chromadb
+  - vector-database
+  - embeddings
+  - rag
+capabilities:
+  - tools
+installations:
+  - name: UVX (Local Persistent)
+    description: Run Chroma MCP locally backed by a persistent directory
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "chroma-mcp",
+          "--client-type",
+          "persistent",
+          "--data-dir",
+          "${CHROMA_DATA_DIR}"
+        ]
+      }
+    prerequisites:
+      - Python
+      - uv
+    parameters:
+      - name: Data Directory
+        key: CHROMA_DATA_DIR
+        placeholder: /path/to/chroma-data
+        required: true
+        secret: false
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

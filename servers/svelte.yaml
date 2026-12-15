@@ -1,0 +1,51 @@
+id: svelte
+name: Svelte Docs & Autofixer
+description: >-
+  Official Svelte MCP server providing Svelte 5 & SvelteKit documentation lookup and automated code
+  validation/autofixing.
+author: Svelte
+url: https://github.com/sveltejs/ai-tools
+homepage: https://svelte.dev/docs/mcp
+license: MIT
+version: 0.1.31
+category: developer-tools
+tags:
+  - svelte
+  - sveltekit
+  - frontend
+  - docs
+  - linting
+capabilities:
+  - tools
+installations:
+  - name: Remote (Free)
+    description: Connect to the hosted Svelte MCP server
+    config: |-
+      {
+        "url": "https://mcp.svelte.dev/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: none
+    recommended: true
+  - name: NPX
+    description: Run Svelte MCP locally via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@sveltejs/mcp"
+        ]
+      }
+    prerequisites:
+      - Node.js
+    transports:
+      - stdio
+    auth: none
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

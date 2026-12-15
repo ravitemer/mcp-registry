@@ -1,0 +1,42 @@
+id: jetbrains
+name: JetBrains IDEs
+description: >-
+  Official JetBrains MCP proxy connecting AI clients to IntelliJ IDEA, WebStorm, PyCharm, GoLand,
+  and other JetBrains IDEs.
+author: JetBrains
+url: https://github.com/JetBrains/mcp-jetbrains
+homepage: https://www.jetbrains.com
+license: Apache-2.0
+version: 1.8.0
+category: developer-tools
+tags:
+  - jetbrains
+  - intellij
+  - pycharm
+  - webstorm
+  - ide
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run JetBrains MCP proxy via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@jetbrains/mcp-proxy"
+        ]
+      }
+    prerequisites:
+      - Node.js
+      - JetBrains IDE with MCP Server plugin
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

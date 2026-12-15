@@ -1,0 +1,32 @@
+id: zapier
+name: Zapier
+description: Automate workflows across 10,000+ apps. Run one-off actions or build automations with triggers.
+author: Zapier
+url: https://github.com/zapier/zapier-mcp
+homepage: https://zapier.com/mcp
+version: 1.0.2
+officialRegistryName: com.zapier/mcp
+category: browser-automation
+tags:
+  - zapier
+  - automation
+  - workflows
+  - integrations
+  - no-code
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.zapier.com/api/v1/connect"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

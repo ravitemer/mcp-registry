@@ -1,0 +1,42 @@
+id: amplitude
+name: Amplitude
+description: Search, access, and get insights on your Amplitude data
+author: Amplitude
+url: https://amplitude.com
+homepage: https://amplitude.com
+version: 1.0.0
+officialRegistryName: com.amplitude/mcp-server
+category: data-and-analytics
+tags:
+  - amplitude
+  - product-analytics
+  - events
+  - funnels
+  - metrics
+installations:
+  - name: Remote (1)
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.amplitude.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: Remote (2)
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.eu.amplitude.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

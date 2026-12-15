@@ -1,0 +1,43 @@
+id: everything
+name: MCP Everything (Reference)
+description: >-
+  Official MCP reference and test server exercising every protocol feature including tools,
+  resources, prompts, sampling, and logging.
+author: Model Context Protocol
+url: https://github.com/modelcontextprotocol/servers/tree/main/src/everything
+license: MIT
+version: 2.4.1
+category: developer-tools
+tags:
+  - reference
+  - testing
+  - mcp
+  - debugging
+  - protocol
+capabilities:
+  - tools
+  - resources
+  - prompts
+  - sampling
+installations:
+  - name: NPX
+    description: Run the official MCP Everything reference server with NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-everything"
+        ]
+      }
+    prerequisites:
+      - Node.js
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

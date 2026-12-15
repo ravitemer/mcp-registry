@@ -72,6 +72,7 @@ installations:
       - stdio
 status: archived
 deprecationNotice: Archived in modelcontextprotocol/servers-archived. Use official AWS Labs MCP servers instead.
+replacedBy: aws_bedrock_kb
 official: false
 featured: false
 verified: false

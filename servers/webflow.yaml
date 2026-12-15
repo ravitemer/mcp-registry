@@ -1,0 +1,32 @@
+id: webflow
+name: Webflow
+description: AI-powered design and management for Webflow Sites
+author: Webflow
+url: https://github.com/webflow/mcp-server
+homepage: https://developers.webflow.com
+version: 2.0.0
+officialRegistryName: com.webflow/mcp
+category: design-and-media
+tags:
+  - webflow
+  - cms
+  - websites
+  - design
+  - no-code
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.webflow.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

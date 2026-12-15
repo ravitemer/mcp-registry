@@ -1,0 +1,40 @@
+id: repomix
+name: Repomix
+description: >-
+  Pack local or remote codebases into AI-friendly files that LLMs and coding agents can read or
+  search
+author: Kazuki Yamada
+url: https://github.com/yamadashy/repomix
+homepage: https://repomix.com
+version: 1.19.0
+officialRegistryName: io.github.yamadashy/repomix
+category: developer-tools
+tags:
+  - repomix
+  - codebase
+  - context
+  - packing
+  - repository
+installations:
+  - name: NPX
+    description: Run locally with NPX (repomix)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "repomix",
+          "--mcp"
+        ]
+      }
+    prerequisites:
+      - Node.js
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

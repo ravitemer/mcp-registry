@@ -1,0 +1,32 @@
+id: resend
+name: Resend
+description: Send and receive emails, and manage contacts, broadcasts, templates, domains, and webhooks.
+author: Resend
+url: https://github.com/resend/resend-mcp
+homepage: https://resend.com
+icon: https://mcp.resend.com/icon.svg
+version: 1.2.4
+officialRegistryName: com.resend/mcp
+category: communication
+tags:
+  - resend
+  - email
+  - transactional-email
+  - notifications
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.resend.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

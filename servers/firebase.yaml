@@ -1,0 +1,39 @@
+id: firebase
+name: Firebase
+description: Gives AI development tools Firebase-specific capabilities and expertise.
+author: Google Firebase
+url: https://github.com/firebase/firebase-tools/tree/main/src/mcp
+homepage: https://firebase.google.com/docs/cli/mcp-server
+version: 0.3.0
+officialRegistryName: io.github.firebase/firebase-mcp
+category: cloud-infrastructure
+tags:
+  - firebase
+  - google
+  - firestore
+  - auth
+  - hosting
+  - crashlytics
+installations:
+  - name: NPX
+    description: Run locally with NPX (firebase-tools)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "firebase-tools",
+          "mcp"
+        ]
+      }
+    prerequisites:
+      - Node.js
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

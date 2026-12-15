@@ -1,0 +1,39 @@
+id: chrome_devtools
+name: Chrome DevTools
+description: MCP server for Chrome DevTools
+author: Google Chrome
+url: https://github.com/ChromeDevTools/chrome-devtools-mcp
+homepage: https://developer.chrome.com
+version: 1.16.0
+officialRegistryName: io.github.ChromeDevTools/chrome-devtools-mcp
+category: browser-automation
+tags:
+  - chrome
+  - devtools
+  - browser
+  - debugging
+  - performance
+  - network
+  - a11y
+installations:
+  - name: NPX
+    description: Run locally with NPX (chrome-devtools-mcp)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "chrome-devtools-mcp"
+        ]
+      }
+    prerequisites:
+      - Node.js
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

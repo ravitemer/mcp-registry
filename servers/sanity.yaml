@@ -1,0 +1,33 @@
+id: sanity
+name: Sanity CMS
+description: Gives AI agents direct access to your Sanity projects and guidance for working with them
+author: Sanity
+url: https://github.com/sanity-io/agent-toolkit
+homepage: https://www.sanity.io
+icon: https://mcp.sanity.io/icons/sanity-black.svg
+version: 2.49.0
+officialRegistryName: io.sanity.www/mcp
+category: design-and-media
+tags:
+  - sanity
+  - cms
+  - content
+  - groq
+  - headless-cms
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.sanity.io"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

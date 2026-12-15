@@ -1,0 +1,56 @@
+id: contentful
+name: Contentful
+description: >-
+  Official Contentful MCP server for managing content types, entries, assets, locales, and
+  environments in your Contentful spaces.
+author: Contentful
+url: https://github.com/contentful/contentful-mcp-server
+homepage: https://www.contentful.com
+license: MIT
+version: 1.24.11
+category: design-and-media
+tags:
+  - contentful
+  - cms
+  - headless-cms
+  - content
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run the official Contentful MCP server via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@contentful/mcp-server"
+        ],
+        "env": {
+          "CONTENTFUL_MANAGEMENT_ACCESS_TOKEN": "${CONTENTFUL_MANAGEMENT_ACCESS_TOKEN}",
+          "SPACE_ID": "${SPACE_ID}"
+        }
+      }
+    prerequisites:
+      - Node.js
+      - Contentful account
+    parameters:
+      - name: Management Access Token
+        key: CONTENTFUL_MANAGEMENT_ACCESS_TOKEN
+        placeholder: CFPAT-your-token
+        required: true
+        secret: true
+      - name: Space ID
+        key: SPACE_ID
+        placeholder: your_space_id
+        required: true
+        secret: false
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

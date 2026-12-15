@@ -1,0 +1,33 @@
+id: clerk
+name: Clerk
+description: Manage Clerk applications, users, and production domains, and get Clerk SDK code snippets.
+author: Clerk
+url: https://clerk.com/docs
+homepage: https://clerk.com
+icon: https://img.clerk.com/static/clerk.svg
+version: 1.0.0
+officialRegistryName: com.clerk/mcp
+category: monitoring-and-security
+tags:
+  - clerk
+  - authentication
+  - auth
+  - users
+  - identity
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.clerk.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

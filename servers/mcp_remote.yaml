@@ -1,0 +1,48 @@
+id: mcp_remote
+name: mcp-remote (Remote Bridge)
+description: >-
+  Essential bridge utility allowing stdio-only MCP clients to connect seamlessly to any remote
+  Streamable HTTP or SSE MCP server with OAuth.
+author: Glen Maddern
+url: https://github.com/geelen/mcp-remote
+license: MIT
+version: 0.18.3
+category: developer-tools
+tags:
+  - proxy
+  - bridge
+  - remote
+  - oauth
+  - streamable-http
+  - stdio
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Proxy any remote MCP URL as a local stdio MCP server
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "mcp-remote",
+          "${REMOTE_MCP_URL}"
+        ]
+      }
+    prerequisites:
+      - Node.js
+    parameters:
+      - name: Remote MCP Server URL
+        key: REMOTE_MCP_URL
+        placeholder: https://mcp.example.com/mcp
+        required: true
+        secret: false
+    transports:
+      - stdio
+    auth: oauth
+    recommended: true
+status: active
+official: false
+featured: false
+verified: true
+sponsored: false

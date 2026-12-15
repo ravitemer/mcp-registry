@@ -1,0 +1,104 @@
+id: postman
+name: Postman
+description: Give your AI agents trusted access to the full Postman platform.
+author: Postman
+url: https://github.com/postmanlabs/postman-mcp-server
+homepage: https://www.postman.com
+icon: https://raw.githubusercontent.com/postmanlabs/postman-mcp-server/main/icon.png
+version: 2.15.0
+officialRegistryName: com.postman/postman-mcp-server
+category: developer-tools
+tags:
+  - postman
+  - api
+  - testing
+  - collections
+  - rest
+installations:
+  - name: Remote (1)
+    description: Connect to the hosted Streamable HTTP MCP server with API credentials
+    config: |-
+      {
+        "url": "https://mcp.postman.com/mcp",
+        "headers": {
+          "Authorization": "${API_KEY}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: API Token
+        key: API_KEY
+        description: A Bearer token and a valid Postman API key for authentication.
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: custom-header
+    recommended: true
+  - name: Remote (minimal)
+    description: Connect to the hosted Streamable HTTP MCP server with API credentials
+    config: |-
+      {
+        "url": "https://mcp.postman.com/minimal",
+        "headers": {
+          "Authorization": "${API_KEY}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: API Token
+        key: API_KEY
+        description: A Bearer token and a valid Postman API key for authentication.
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: custom-header
+  - name: Remote (3)
+    description: Connect to the hosted Streamable HTTP MCP server with API credentials
+    config: |-
+      {
+        "url": "https://mcp.eu.postman.com/mcp",
+        "headers": {
+          "Authorization": "${API_KEY}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: API Token
+        key: API_KEY
+        description: A Bearer token and a valid Postman API key for authentication.
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: custom-header
+  - name: NPX
+    description: Run locally with NPX (@postman/postman-mcp-server)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@postman/postman-mcp-server"
+        ],
+        "env": {
+          "POSTMAN_API_KEY": "${POSTMAN_API_KEY}"
+        }
+      }
+    prerequisites:
+      - Node.js
+    parameters:
+      - name: Postman Api Key
+        key: POSTMAN_API_KEY
+        description: A valid Postman API key.
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

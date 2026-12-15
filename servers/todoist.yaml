@@ -1,0 +1,33 @@
+id: todoist
+name: Todoist
+description: Official Todoist MCP server. Manage tasks and projects. Hosted, no API key needed.
+author: Doist
+url: https://github.com/Doist/todoist-mcp
+homepage: https://todoist.com
+icon: https://app.todoist.com/apple-touch-icon.png
+version: 1.0.1
+officialRegistryName: net.todoist/mcp
+category: productivity
+tags:
+  - todoist
+  - tasks
+  - todo
+  - productivity
+  - gtd
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://ai.todoist.net/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

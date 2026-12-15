@@ -1,0 +1,138 @@
+id: cloudflare
+name: Cloudflare
+description: Cloudflare MCP servers
+author: Cloudflare
+url: https://github.com/cloudflare/mcp-server-cloudflare
+homepage: https://developers.cloudflare.com/agents/model-context-protocol/
+version: 1.0.0
+officialRegistryName: com.cloudflare.mcp/mcp
+category: cloud-infrastructure
+tags:
+  - cloudflare
+  - workers
+  - edge
+  - dns
+  - observability
+  - cdn
+installations:
+  - name: Remote (docs)
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://docs.mcp.cloudflare.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: Remote (observability)
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://observability.mcp.cloudflare.com/mcp",
+        "headers": {
+          "Authentication": "${AUTHENTICATION}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: Authentication
+        key: AUTHENTICATION
+        description: >-
+          Optional Cloudflare API key for authentication if not using OAuth. Can use User or Account
+          owned tokens as a Bearer token.
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: oauth
+  - name: Remote (bindings)
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://bindings.mcp.cloudflare.com/mcp",
+        "headers": {
+          "Authentication": "${AUTHENTICATION}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: Authentication
+        key: AUTHENTICATION
+        description: >-
+          Optional Cloudflare API key for authentication if not using OAuth. Can use User or Account
+          owned tokens as a Bearer token.
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: oauth
+  - name: Remote (builds)
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://builds.mcp.cloudflare.com/mcp",
+        "headers": {
+          "Authentication": "${AUTHENTICATION}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: Authentication
+        key: AUTHENTICATION
+        description: >-
+          Optional Cloudflare API key for authentication if not using OAuth. Can use User or Account
+          owned tokens as a Bearer token.
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: oauth
+  - name: Remote (radar)
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://radar.mcp.cloudflare.com/mcp",
+        "headers": {
+          "Authentication": "${AUTHENTICATION}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: Authentication
+        key: AUTHENTICATION
+        description: >-
+          Optional Cloudflare API key for authentication if not using OAuth. Can use User or Account
+          owned tokens as a Bearer token.
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: oauth
+  - name: Remote (containers)
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://containers.mcp.cloudflare.com/mcp",
+        "headers": {
+          "Authentication": "${AUTHENTICATION}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: Authentication
+        key: AUTHENTICATION
+        description: >-
+          Optional Cloudflare API key for authentication if not using OAuth. Can use User or Account
+          owned tokens as a Bearer token.
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: oauth
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

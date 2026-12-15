@@ -1,0 +1,56 @@
+id: obsidian
+name: Obsidian
+description: >-
+  MCP server for reading, searching, creating, and patching markdown notes in your Obsidian vault
+  via the Obsidian Local REST API plugin.
+author: Markus Pfundstein
+url: https://github.com/MarkusPfundstein/mcp-obsidian
+license: MIT
+version: 0.2.3
+category: productivity
+tags:
+  - obsidian
+  - notes
+  - markdown
+  - pkm
+  - knowledge-base
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Connect to Obsidian via the Local REST API plugin using uvx
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "mcp-obsidian"
+        ],
+        "env": {
+          "OBSIDIAN_API_KEY": "${OBSIDIAN_API_KEY}",
+          "OBSIDIAN_HOST": "${OBSIDIAN_HOST}"
+        }
+      }
+    prerequisites:
+      - Python
+      - uv
+      - Obsidian with Local REST API plugin
+    parameters:
+      - name: Obsidian REST API Key
+        key: OBSIDIAN_API_KEY
+        placeholder: your_obsidian_rest_api_key
+        required: true
+        secret: true
+      - name: Obsidian Host
+        key: OBSIDIAN_HOST
+        placeholder: 127.0.0.1
+        required: false
+        secret: false
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: false
+featured: false
+verified: true
+sponsored: false

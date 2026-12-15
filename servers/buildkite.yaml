@@ -1,0 +1,73 @@
+id: buildkite
+name: Buildkite
+description: MCP server exposing Buildkite API data (pipelines, builds, jobs, tests) to AI tooling and editors.
+author: Buildkite
+url: https://github.com/buildkite/buildkite-mcp-server
+homepage: https://buildkite.com
+version: 1.43.0
+officialRegistryName: io.github.buildkite/buildkite-mcp-server
+category: developer-tools
+tags:
+  - buildkite
+  - ci-cd
+  - pipelines
+  - builds
+  - devops
+installations:
+  - name: Remote (1)
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.buildkite.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: Remote (readonly)
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.buildkite.com/mcp/readonly"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+  - name: Docker
+    description: Run isolated in Docker (docker.io/buildkite/mcp-server:1.43.0)
+    config: |-
+      {
+        "command": "docker",
+        "args": [
+          "run",
+          "-i",
+          "--rm",
+          "-e",
+          "BUILDKITE_API_TOKEN",
+          "docker.io/buildkite/mcp-server:1.43.0",
+          "stdio"
+        ],
+        "env": {
+          "BUILDKITE_API_TOKEN": "${BUILDKITE_API_TOKEN}"
+        }
+      }
+    prerequisites:
+      - Docker
+    parameters:
+      - name: Buildkite Api Token
+        key: BUILDKITE_API_TOKEN
+        description: >-
+          Buildkite API token for authentication. Get one from
+          https://buildkite.com/user/api-access-tokens
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

@@ -1,0 +1,45 @@
+id: azure
+name: Microsoft Azure
+description: >-
+  Official Microsoft Azure MCP server providing natural-language access to Azure Storage, Cosmos DB,
+  AKS, Monitor, Key Vault, App Service, and CLI workflows.
+author: Microsoft
+url: https://github.com/microsoft/mcp
+homepage: https://learn.microsoft.com/azure/developer/azure-mcp-server/
+license: MIT
+version: 3.0.3
+category: cloud-infrastructure
+tags:
+  - azure
+  - microsoft
+  - cloud
+  - devops
+  - storage
+  - aks
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run the official Azure MCP server locally via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@azure/mcp@latest",
+          "server",
+          "start"
+        ]
+      }
+    prerequisites:
+      - Node.js
+      - Azure CLI (az login)
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

@@ -1,0 +1,58 @@
+id: elasticsearch
+name: Elasticsearch
+description: >-
+  Official Elasticsearch MCP server for listing indices, inspecting mappings, executing ES|QL and
+  Query DSL searches, and exploring cluster data.
+author: Elastic
+url: https://github.com/elastic/mcp-server-elasticsearch
+homepage: https://www.elastic.co
+license: Apache-2.0
+version: 0.3.1
+category: databases
+tags:
+  - elasticsearch
+  - elastic
+  - search
+  - esql
+  - logs
+  - database
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run the official Elasticsearch MCP server via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@elastic/mcp-server-elasticsearch"
+        ],
+        "env": {
+          "ES_URL": "${ES_URL}",
+          "ES_API_KEY": "${ES_API_KEY}"
+        }
+      }
+    prerequisites:
+      - Node.js
+      - Elasticsearch cluster
+    parameters:
+      - name: Elasticsearch URL
+        key: ES_URL
+        placeholder: https://your-cluster.es.cloud.es.io
+        required: true
+        secret: false
+      - name: Elasticsearch API Key
+        key: ES_API_KEY
+        placeholder: your_es_api_key
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

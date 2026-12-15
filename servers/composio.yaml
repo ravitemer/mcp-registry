@@ -1,0 +1,33 @@
+id: composio
+name: Composio
+description: Connect AI agents to 1000+ apps with managed authentication and tool-calling.
+author: Composio
+url: https://github.com/ComposioHQ/GHMCP
+homepage: https://composio.dev
+icon: https://brand.composio.dev/logos/Logomark-Black.svg
+version: 1.0.5
+officialRegistryName: io.github.ComposioHQ/composio
+category: browser-automation
+tags:
+  - composio
+  - integrations
+  - oauth
+  - tools
+  - automation
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://connect.composio.dev/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

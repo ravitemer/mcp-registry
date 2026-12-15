@@ -1,0 +1,33 @@
+id: huggingface
+name: Hugging Face
+description: Connect to Hugging Face Hub and thousands of Gradio AI Applications
+author: Hugging Face
+url: https://huggingface.co/mcp
+homepage: https://huggingface.co/mcp
+version: 0.2.33
+officialRegistryName: co.huggingface/hf-mcp-server
+category: ai-and-memory
+tags:
+  - huggingface
+  - models
+  - datasets
+  - spaces
+  - papers
+  - ml
+installations:
+  - name: Remote (huggingface)
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://huggingface.co/mcp?login"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

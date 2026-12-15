@@ -1,0 +1,342 @@
+id: clickhouse
+name: ClickHouse
+description: Official ClickHouse MCP server for querying and exploring ClickHouse clusters and chDB.
+author: ClickHouse
+url: https://github.com/ClickHouse/mcp-clickhouse
+homepage: https://clickhouse.com
+version: 0.10.0
+officialRegistryName: io.github.ClickHouse/mcp-clickhouse
+category: data-and-analytics
+tags:
+  - clickhouse
+  - analytics
+  - olap
+  - sql
+  - database
+installations:
+  - name: UVX
+    description: Run locally with uvx (mcp-clickhouse)
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "mcp-clickhouse"
+        ],
+        "env": {
+          "CLICKHOUSE_HOST": "${CLICKHOUSE_HOST}",
+          "CLICKHOUSE_USER": "${CLICKHOUSE_USER}",
+          "CLICKHOUSE_PASSWORD": "${CLICKHOUSE_PASSWORD}",
+          "CLICKHOUSE_PORT": "${CLICKHOUSE_PORT}",
+          "CLICKHOUSE_SECURE": "${CLICKHOUSE_SECURE}",
+          "CLICKHOUSE_VERIFY": "${CLICKHOUSE_VERIFY}",
+          "CLICKHOUSE_CA_CERT": "${CLICKHOUSE_CA_CERT}",
+          "CLICKHOUSE_CLIENT_CERT": "${CLICKHOUSE_CLIENT_CERT}",
+          "CLICKHOUSE_CLIENT_CERT_KEY": "${CLICKHOUSE_CLIENT_CERT_KEY}",
+          "CLICKHOUSE_TLS_MODE": "${CLICKHOUSE_TLS_MODE}",
+          "CLICKHOUSE_DATABASE": "${CLICKHOUSE_DATABASE}",
+          "CLICKHOUSE_ROLE": "${CLICKHOUSE_ROLE}",
+          "CLICKHOUSE_ALLOW_WRITE_ACCESS": "${CLICKHOUSE_ALLOW_WRITE_ACCESS}",
+          "CLICKHOUSE_ALLOW_DROP": "${CLICKHOUSE_ALLOW_DROP}",
+          "CLICKHOUSE_MCP_QUERY_TIMEOUT": "${CLICKHOUSE_MCP_QUERY_TIMEOUT}",
+          "CLICKHOUSE_MCP_MAX_WORKERS": "${CLICKHOUSE_MCP_MAX_WORKERS}",
+          "CLICKHOUSE_MCP_MAX_RESULT_BYTES": "${CLICKHOUSE_MCP_MAX_RESULT_BYTES}"
+        }
+      }
+    prerequisites:
+      - Python
+      - uv
+    parameters:
+      - name: Clickhouse Host
+        key: CLICKHOUSE_HOST
+        description: Hostname of the ClickHouse server
+        required: true
+        secret: false
+      - name: Clickhouse User
+        key: CLICKHOUSE_USER
+        description: Username for ClickHouse authentication
+        required: true
+        secret: false
+      - name: Clickhouse Password
+        key: CLICKHOUSE_PASSWORD
+        description: >-
+          Password for ClickHouse authentication. Required unless a client certificate uses mutual
+          TLS mode
+        required: true
+        secret: true
+      - name: Clickhouse Port
+        key: CLICKHOUSE_PORT
+        description: ClickHouse HTTP(S) port. Defaults to 8443 when CLICKHOUSE_SECURE=true, 8123 otherwise
+        required: true
+        secret: false
+      - name: Clickhouse Secure
+        key: CLICKHOUSE_SECURE
+        description: Use HTTPS to connect to ClickHouse
+        required: true
+        secret: false
+        default: 'true'
+      - name: Clickhouse Verify
+        key: CLICKHOUSE_VERIFY
+        description: >-
+          Verify ClickHouse server certificates. The proxy value keeps verification enabled and
+          selects proxy TLS mode when CLICKHOUSE_TLS_MODE is unset
+        required: true
+        secret: false
+        default: 'true'
+        choices:
+          - 'true'
+          - 'false'
+          - proxy
+      - name: Clickhouse Ca Cert
+        key: CLICKHOUSE_CA_CERT
+        description: Path to a PEM CA bundle for ClickHouse server certificate verification
+        required: true
+        secret: false
+      - name: Clickhouse Client Cert
+        key: CLICKHOUSE_CLIENT_CERT
+        description: Path to a PEM client certificate for the ClickHouse HTTPS connection
+        required: true
+        secret: false
+      - name: Clickhouse Client Cert Key
+        key: CLICKHOUSE_CLIENT_CERT_KEY
+        description: Path to the PEM private key for CLICKHOUSE_CLIENT_CERT
+        required: true
+        secret: true
+      - name: Clickhouse Tls Mode
+        key: CLICKHOUSE_TLS_MODE
+        description: 'Client certificate mode: mutual, proxy, or strict'
+        required: true
+        secret: false
+        choices:
+          - mutual
+          - proxy
+          - strict
+      - name: Clickhouse Database
+        key: CLICKHOUSE_DATABASE
+        description: Default database to use
+        required: true
+        secret: false
+      - name: Clickhouse Role
+        key: CLICKHOUSE_ROLE
+        description: ClickHouse role to activate for the session
+        required: true
+        secret: false
+      - name: Clickhouse Allow Write Access
+        key: CLICKHOUSE_ALLOW_WRITE_ACCESS
+        description: Allow write operations (DDL and DML). Queries run read-only by default
+        required: true
+        secret: false
+        default: 'false'
+      - name: Clickhouse Allow Drop
+        key: CLICKHOUSE_ALLOW_DROP
+        description: >-
+          Allow destructive operations (DROP, TRUNCATE, DELETE, UPDATE, REPLACE, CLEAR, OPTIMIZE
+          DEDUPLICATE, MODIFY/MATERIALIZE TTL, MODIFY/ALTER COLUMN with TTL, and DETACH PERMANENTLY)
+          when write access is also enabled
+        required: true
+        secret: false
+        default: 'false'
+      - name: Clickhouse Mcp Query Timeout
+        key: CLICKHOUSE_MCP_QUERY_TIMEOUT
+        description: Query tool timeout in seconds
+        required: true
+        secret: false
+        default: '30'
+      - name: Clickhouse Mcp Max Workers
+        key: CLICKHOUSE_MCP_MAX_WORKERS
+        description: Maximum query worker thread pool size
+        required: true
+        secret: false
+        default: '10'
+      - name: Clickhouse Mcp Max Result Bytes
+        key: CLICKHOUSE_MCP_MAX_RESULT_BYTES
+        description: Maximum UTF-8 bytes of JSON returned by run_query, 0 for no limit
+        required: true
+        secret: false
+        default: '0'
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+  - name: Docker
+    description: Run isolated in Docker (ghcr.io/clickhouse/mcp-clickhouse:0.10.0)
+    config: |-
+      {
+        "command": "docker",
+        "args": [
+          "run",
+          "-i",
+          "--rm",
+          "-e",
+          "CLICKHOUSE_HOST",
+          "-e",
+          "CLICKHOUSE_USER",
+          "-e",
+          "CLICKHOUSE_PASSWORD",
+          "-e",
+          "CLICKHOUSE_PORT",
+          "-e",
+          "CLICKHOUSE_SECURE",
+          "-e",
+          "CLICKHOUSE_VERIFY",
+          "-e",
+          "CLICKHOUSE_CA_CERT",
+          "-e",
+          "CLICKHOUSE_CLIENT_CERT",
+          "-e",
+          "CLICKHOUSE_CLIENT_CERT_KEY",
+          "-e",
+          "CLICKHOUSE_TLS_MODE",
+          "-e",
+          "CLICKHOUSE_DATABASE",
+          "-e",
+          "CLICKHOUSE_ROLE",
+          "-e",
+          "CLICKHOUSE_ALLOW_WRITE_ACCESS",
+          "-e",
+          "CLICKHOUSE_ALLOW_DROP",
+          "-e",
+          "CLICKHOUSE_MCP_QUERY_TIMEOUT",
+          "-e",
+          "CLICKHOUSE_MCP_MAX_WORKERS",
+          "-e",
+          "CLICKHOUSE_MCP_MAX_RESULT_BYTES",
+          "ghcr.io/clickhouse/mcp-clickhouse:0.10.0"
+        ],
+        "env": {
+          "CLICKHOUSE_HOST": "${CLICKHOUSE_HOST}",
+          "CLICKHOUSE_USER": "${CLICKHOUSE_USER}",
+          "CLICKHOUSE_PASSWORD": "${CLICKHOUSE_PASSWORD}",
+          "CLICKHOUSE_PORT": "${CLICKHOUSE_PORT}",
+          "CLICKHOUSE_SECURE": "${CLICKHOUSE_SECURE}",
+          "CLICKHOUSE_VERIFY": "${CLICKHOUSE_VERIFY}",
+          "CLICKHOUSE_CA_CERT": "${CLICKHOUSE_CA_CERT}",
+          "CLICKHOUSE_CLIENT_CERT": "${CLICKHOUSE_CLIENT_CERT}",
+          "CLICKHOUSE_CLIENT_CERT_KEY": "${CLICKHOUSE_CLIENT_CERT_KEY}",
+          "CLICKHOUSE_TLS_MODE": "${CLICKHOUSE_TLS_MODE}",
+          "CLICKHOUSE_DATABASE": "${CLICKHOUSE_DATABASE}",
+          "CLICKHOUSE_ROLE": "${CLICKHOUSE_ROLE}",
+          "CLICKHOUSE_ALLOW_WRITE_ACCESS": "${CLICKHOUSE_ALLOW_WRITE_ACCESS}",
+          "CLICKHOUSE_ALLOW_DROP": "${CLICKHOUSE_ALLOW_DROP}",
+          "CLICKHOUSE_MCP_QUERY_TIMEOUT": "${CLICKHOUSE_MCP_QUERY_TIMEOUT}",
+          "CLICKHOUSE_MCP_MAX_WORKERS": "${CLICKHOUSE_MCP_MAX_WORKERS}",
+          "CLICKHOUSE_MCP_MAX_RESULT_BYTES": "${CLICKHOUSE_MCP_MAX_RESULT_BYTES}"
+        }
+      }
+    prerequisites:
+      - Docker
+    parameters:
+      - name: Clickhouse Host
+        key: CLICKHOUSE_HOST
+        description: Hostname of the ClickHouse server
+        required: true
+        secret: false
+      - name: Clickhouse User
+        key: CLICKHOUSE_USER
+        description: Username for ClickHouse authentication
+        required: true
+        secret: false
+      - name: Clickhouse Password
+        key: CLICKHOUSE_PASSWORD
+        description: >-
+          Password for ClickHouse authentication. Required unless a client certificate uses mutual
+          TLS mode
+        required: true
+        secret: true
+      - name: Clickhouse Port
+        key: CLICKHOUSE_PORT
+        description: ClickHouse HTTP(S) port. Defaults to 8443 when CLICKHOUSE_SECURE=true, 8123 otherwise
+        required: true
+        secret: false
+      - name: Clickhouse Secure
+        key: CLICKHOUSE_SECURE
+        description: Use HTTPS to connect to ClickHouse
+        required: true
+        secret: false
+        default: 'true'
+      - name: Clickhouse Verify
+        key: CLICKHOUSE_VERIFY
+        description: >-
+          Verify ClickHouse server certificates. The proxy value keeps verification enabled and
+          selects proxy TLS mode when CLICKHOUSE_TLS_MODE is unset
+        required: true
+        secret: false
+        default: 'true'
+        choices:
+          - 'true'
+          - 'false'
+          - proxy
+      - name: Clickhouse Ca Cert
+        key: CLICKHOUSE_CA_CERT
+        description: Path to a PEM CA bundle for ClickHouse server certificate verification
+        required: true
+        secret: false
+      - name: Clickhouse Client Cert
+        key: CLICKHOUSE_CLIENT_CERT
+        description: Path to a PEM client certificate for the ClickHouse HTTPS connection
+        required: true
+        secret: false
+      - name: Clickhouse Client Cert Key
+        key: CLICKHOUSE_CLIENT_CERT_KEY
+        description: Path to the PEM private key for CLICKHOUSE_CLIENT_CERT
+        required: true
+        secret: true
+      - name: Clickhouse Tls Mode
+        key: CLICKHOUSE_TLS_MODE
+        description: 'Client certificate mode: mutual, proxy, or strict'
+        required: true
+        secret: false
+        choices:
+          - mutual
+          - proxy
+          - strict
+      - name: Clickhouse Database
+        key: CLICKHOUSE_DATABASE
+        description: Default database to use
+        required: true
+        secret: false
+      - name: Clickhouse Role
+        key: CLICKHOUSE_ROLE
+        description: ClickHouse role to activate for the session
+        required: true
+        secret: false
+      - name: Clickhouse Allow Write Access
+        key: CLICKHOUSE_ALLOW_WRITE_ACCESS
+        description: Allow write operations (DDL and DML). Queries run read-only by default
+        required: true
+        secret: false
+        default: 'false'
+      - name: Clickhouse Allow Drop
+        key: CLICKHOUSE_ALLOW_DROP
+        description: >-
+          Allow destructive operations (DROP, TRUNCATE, DELETE, UPDATE, REPLACE, CLEAR, OPTIMIZE
+          DEDUPLICATE, MODIFY/MATERIALIZE TTL, MODIFY/ALTER COLUMN with TTL, and DETACH PERMANENTLY)
+          when write access is also enabled
+        required: true
+        secret: false
+        default: 'false'
+      - name: Clickhouse Mcp Query Timeout
+        key: CLICKHOUSE_MCP_QUERY_TIMEOUT
+        description: Query tool timeout in seconds
+        required: true
+        secret: false
+        default: '30'
+      - name: Clickhouse Mcp Max Workers
+        key: CLICKHOUSE_MCP_MAX_WORKERS
+        description: Maximum query worker thread pool size
+        required: true
+        secret: false
+        default: '10'
+      - name: Clickhouse Mcp Max Result Bytes
+        key: CLICKHOUSE_MCP_MAX_RESULT_BYTES
+        description: Maximum UTF-8 bytes of JSON returned by run_query, 0 for no limit
+        required: true
+        secret: false
+        default: '0'
+    transports:
+      - stdio
+    auth: api-key
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

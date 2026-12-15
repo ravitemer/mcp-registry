@@ -1,0 +1,168 @@
+id: timescale_pg_aiguide
+name: Timescale pg-aiguide
+description: Comprehensive PostgreSQL documentation and best practices, including ecosystem tools
+author: Timescale
+url: https://github.com/timescale/pg-aiguide
+homepage: https://www.tigerdata.com
+version: 0.6.1
+officialRegistryName: io.github.timescale/pg-aiguide
+category: databases
+tags:
+  - timescale
+  - postgres
+  - postgresql
+  - timeseries
+  - docs
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.tigerdata.com/docs"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: NPX
+    description: Run locally with NPX (@tigerdata/pg-aiguide)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@tigerdata/pg-aiguide"
+        ],
+        "env": {
+          "OPENAI_API_KEY": "${OPENAI_API_KEY}",
+          "PGHOST": "${PGHOST}",
+          "PGPORT": "${PGPORT}",
+          "PGUSER": "${PGUSER}",
+          "PGPASSWORD": "${PGPASSWORD}",
+          "PGDATABASE": "${PGDATABASE}",
+          "DB_SCHEMA": "${DB_SCHEMA}"
+        }
+      }
+    prerequisites:
+      - Node.js
+    parameters:
+      - name: Openai Api Key
+        key: OPENAI_API_KEY
+        description: Your API key for text embeddings via OpenAI
+        required: true
+        secret: true
+      - name: Pghost
+        key: PGHOST
+        description: PostgreSQL host to connect to
+        required: true
+        secret: true
+      - name: Pgport
+        key: PGPORT
+        description: PostgreSQL port to connect to
+        required: true
+        secret: true
+      - name: Pguser
+        key: PGUSER
+        description: PostgreSQL user to connect as
+        required: true
+        secret: true
+      - name: Pgpassword
+        key: PGPASSWORD
+        description: PostgreSQL password to connect with
+        required: true
+        secret: true
+      - name: Pgdatabase
+        key: PGDATABASE
+        description: PostgreSQL database to connect to
+        required: true
+        secret: true
+      - name: Db Schema
+        key: DB_SCHEMA
+        description: PostgreSQL database schema to use
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+  - name: Docker
+    description: Run isolated in Docker (ghcr.io/timescale/pg-aiguide:0.6.1)
+    config: |-
+      {
+        "command": "docker",
+        "args": [
+          "run",
+          "-i",
+          "--rm",
+          "-e",
+          "OPENAI_API_KEY",
+          "-e",
+          "PGHOST",
+          "-e",
+          "PGPORT",
+          "-e",
+          "PGUSER",
+          "-e",
+          "PGPASSWORD",
+          "-e",
+          "PGDATABASE",
+          "-e",
+          "DB_SCHEMA",
+          "ghcr.io/timescale/pg-aiguide:0.6.1"
+        ],
+        "env": {
+          "OPENAI_API_KEY": "${OPENAI_API_KEY}",
+          "PGHOST": "${PGHOST}",
+          "PGPORT": "${PGPORT}",
+          "PGUSER": "${PGUSER}",
+          "PGPASSWORD": "${PGPASSWORD}",
+          "PGDATABASE": "${PGDATABASE}",
+          "DB_SCHEMA": "${DB_SCHEMA}"
+        }
+      }
+    prerequisites:
+      - Docker
+    parameters:
+      - name: Openai Api Key
+        key: OPENAI_API_KEY
+        description: Your API key for text embeddings via OpenAI
+        required: true
+        secret: true
+      - name: Pghost
+        key: PGHOST
+        description: PostgreSQL host to connect to
+        required: true
+        secret: true
+      - name: Pgport
+        key: PGPORT
+        description: PostgreSQL port to connect to
+        required: true
+        secret: true
+      - name: Pguser
+        key: PGUSER
+        description: PostgreSQL user to connect as
+        required: true
+        secret: true
+      - name: Pgpassword
+        key: PGPASSWORD
+        description: PostgreSQL password to connect with
+        required: true
+        secret: true
+      - name: Pgdatabase
+        key: PGDATABASE
+        description: PostgreSQL database to connect to
+        required: true
+        secret: true
+      - name: Db Schema
+        key: DB_SCHEMA
+        description: PostgreSQL database schema to use
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

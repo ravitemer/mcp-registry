@@ -1,0 +1,33 @@
+id: notion
+name: Notion
+description: 'Notion''s official MCP server: search, read, and update your Notion workspace from AI tools.'
+author: Notion
+url: https://developers.notion.com/docs/mcp
+homepage: https://developers.notion.com/docs/mcp
+version: 1.2.0
+officialRegistryName: com.notion/mcp
+category: productivity
+tags:
+  - notion
+  - notes
+  - wiki
+  - docs
+  - workspace
+  - knowledge-base
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.notion.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

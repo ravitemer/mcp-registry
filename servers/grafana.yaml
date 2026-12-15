@@ -1,0 +1,124 @@
+id: grafana
+name: Grafana
+description: An MCP server giving access to Grafana dashboards, data and more.
+author: Grafana Labs
+url: https://github.com/grafana/mcp-grafana
+homepage: https://grafana.com
+icon: https://raw.githubusercontent.com/grafana/mcp-grafana/main/assets/icon.png
+version: v2.7.0
+officialRegistryName: io.github.grafana/mcp-grafana
+category: monitoring-and-security
+tags:
+  - grafana
+  - observability
+  - prometheus
+  - loki
+  - dashboards
+  - alerts
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.grafana.com/mcp",
+        "headers": {
+          "X-Grafana-URL": "${X_GRAFANA_URL}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: X-Grafana-URL
+        key: X_GRAFANA_URL
+        description: URL of your Grafana Cloud instance
+        placeholder: https://<instance>.grafana.net
+        required: true
+        secret: false
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: Docker
+    description: Run isolated in Docker (docker.io/grafana/mcp-grafana:2.7.0)
+    config: |-
+      {
+        "command": "docker",
+        "args": [
+          "run",
+          "-i",
+          "--rm",
+          "-e",
+          "GRAFANA_URL",
+          "-e",
+          "GRAFANA_SERVICE_ACCOUNT_TOKEN",
+          "-e",
+          "GRAFANA_USERNAME",
+          "-e",
+          "GRAFANA_PASSWORD",
+          "-e",
+          "GRAFANA_ORG_ID",
+          "-e",
+          "GRAFANA_EXTRA_HEADERS",
+          "-e",
+          "GRAFANA_FORWARD_HEADERS",
+          "docker.io/grafana/mcp-grafana:2.7.0"
+        ],
+        "env": {
+          "GRAFANA_URL": "${GRAFANA_URL}",
+          "GRAFANA_SERVICE_ACCOUNT_TOKEN": "${GRAFANA_SERVICE_ACCOUNT_TOKEN}",
+          "GRAFANA_USERNAME": "${GRAFANA_USERNAME}",
+          "GRAFANA_PASSWORD": "${GRAFANA_PASSWORD}",
+          "GRAFANA_ORG_ID": "${GRAFANA_ORG_ID}",
+          "GRAFANA_EXTRA_HEADERS": "${GRAFANA_EXTRA_HEADERS}",
+          "GRAFANA_FORWARD_HEADERS": "${GRAFANA_FORWARD_HEADERS}"
+        }
+      }
+    prerequisites:
+      - Docker
+    parameters:
+      - name: Grafana Url
+        key: GRAFANA_URL
+        description: URL to your Grafana instance
+        required: true
+        secret: false
+      - name: Grafana Service Account Token
+        key: GRAFANA_SERVICE_ACCOUNT_TOKEN
+        description: Service account token used to authenticate with your Grafana instance
+        required: true
+        secret: true
+      - name: Grafana Username
+        key: GRAFANA_USERNAME
+        description: Username to authenticate with your Grafana instance
+        required: true
+        secret: false
+      - name: Grafana Password
+        key: GRAFANA_PASSWORD
+        description: Password to authenticate with your Grafana instance
+        required: true
+        secret: true
+      - name: Grafana Org Id
+        key: GRAFANA_ORG_ID
+        description: >-
+          Organization ID for multi-org support. Can also be set via X-Grafana-Org-Id header in
+          SSE/streamable HTTP transports.
+        required: true
+        secret: false
+      - name: Grafana Extra Headers
+        key: GRAFANA_EXTRA_HEADERS
+        description: JSON object of additional HTTP headers to send with all Grafana API requests
+        required: true
+        secret: false
+      - name: Grafana Forward Headers
+        key: GRAFANA_FORWARD_HEADERS
+        description: >-
+          Comma-separated list of HTTP header names to forward from the incoming request to Grafana
+          (SSE/streamable-http only). Example: Cookie,X-Session-Id
+        required: true
+        secret: false
+    transports:
+      - stdio
+    auth: api-key
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

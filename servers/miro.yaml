@@ -1,0 +1,32 @@
+id: miro
+name: Miro
+description: Official Miro MCP server - Supports context to code and creating diagrams, docs, and data tables.
+author: Miro
+url: https://github.com/miroapp/miro-ai
+homepage: https://miro.com
+version: 1.0.2
+officialRegistryName: io.github.miroapp/mcp-server
+category: productivity
+tags:
+  - miro
+  - whiteboard
+  - diagrams
+  - collaboration
+  - brainstorming
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.miro.com/"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

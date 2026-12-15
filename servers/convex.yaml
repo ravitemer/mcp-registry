@@ -1,0 +1,35 @@
+id: convex
+name: Convex
+description: >-
+  Official Convex MCP server for inspecting database tables, running functions, checking logs, and
+  managing reactive TypeScript backends.
+author: Convex
+url: https://docs.convex.dev/ai/convex-mcp-server
+homepage: https://www.convex.dev
+category: databases
+tags:
+  - convex
+  - database
+  - backend
+  - realtime
+  - typescript
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to Convex official hosted Streamable HTTP MCP server
+    config: |-
+      {
+        "url": "https://mcp.convex.dev/mcp"
+      }
+    prerequisites:
+      - Convex account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

@@ -1,0 +1,33 @@
+id: posthog
+name: PostHog
+description: Query analytics, manage feature flags and experiments, and investigate errors in PostHog.
+author: PostHog
+url: https://github.com/PostHog/posthog/tree/main/services/mcp
+homepage: https://posthog.com/docs/model-context-protocol
+icon: https://brand.posthog.com/logo/posthog-logomark-square.svg
+version: 1.0.0
+officialRegistryName: com.posthog/mcp
+category: data-and-analytics
+tags:
+  - posthog
+  - analytics
+  - feature-flags
+  - experiments
+  - product
+installations:
+  - name: Remote
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://mcp.posthog.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

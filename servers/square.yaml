@@ -1,0 +1,36 @@
+id: square
+name: Square
+description: >-
+  Official Square MCP server for managing payments, catalog items, orders, customers, inventory, and
+  bookings across the Square commerce platform.
+author: Square
+url: https://developer.squareup.com/docs/mcp
+homepage: https://squareup.com
+category: finance-and-payments
+tags:
+  - square
+  - payments
+  - pos
+  - commerce
+  - orders
+  - inventory
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to Square official hosted Streamable HTTP MCP server
+    config: |-
+      {
+        "url": "https://mcp.squareup.com/mcp"
+      }
+    prerequisites:
+      - Square account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

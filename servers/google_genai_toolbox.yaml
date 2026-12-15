@@ -1,0 +1,42 @@
+id: google_genai_toolbox
+name: MCP Toolbox for Databases (Google)
+description: MCP Toolbox for Databases enables your agent to connect to your database.
+author: Google
+url: https://github.com/googleapis/genai-toolbox
+homepage: https://googleapis.github.io/genai-toolbox/
+icon: https://github.com/googleapis/genai-toolbox/blob/main/.hugo/assets/icons/logo.svg
+version: 0.31.0
+officialRegistryName: io.github.googleapis/genai-toolbox
+category: databases
+tags:
+  - google
+  - databases
+  - bigquery
+  - postgres
+  - mysql
+  - spanner
+  - sql
+installations:
+  - name: Docker
+    description: Run isolated in Docker (us-central1-docker.pkg.dev/database-toolbox/toolbox/toolbox:0.31.0)
+    config: |-
+      {
+        "command": "docker",
+        "args": [
+          "run",
+          "-i",
+          "--rm",
+          "us-central1-docker.pkg.dev/database-toolbox/toolbox/toolbox:0.31.0"
+        ]
+      }
+    prerequisites:
+      - Docker
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: true
+verified: true
+sponsored: false

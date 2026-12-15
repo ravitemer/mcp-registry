@@ -1,0 +1,40 @@
+id: wikipedia
+name: Wikipedia
+description: >-
+  MCP server for searching Wikipedia articles, retrieving structured sections, summaries, links, and
+  multi-language encyclopedia context.
+author: Rudra Ravi
+url: https://github.com/rudra-ravi/wikipedia-mcp
+license: MIT
+version: 2.0.1
+category: research-and-docs
+tags:
+  - wikipedia
+  - encyclopedia
+  - knowledge
+  - research
+  - facts
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run Wikipedia MCP server via uvx
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "wikipedia-mcp"
+        ]
+      }
+    prerequisites:
+      - Python
+      - uv
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: false
+featured: false
+verified: true
+sponsored: false
