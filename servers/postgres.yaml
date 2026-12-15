@@ -6,7 +6,7 @@ description: >-
 author: modelcontextprotocol
 url: >-
   https://github.com/modelcontextprotocol/servers-archived/tree/main/src/postgres
-category: database-management
+category: databases
 tags:
   - postgresql
   - database-queries

@@ -5,7 +5,7 @@ description: >-
 author: VapiAI
 url: https://github.com/VapiAI/mcp-server
 license: MIT
-category: voice-agents
+category: other
 tags:
   - voice-agents
   - outbound-calls

@@ -6,7 +6,7 @@ description: >-
   API.
 author: modelcontextprotocol
 url: https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gitlab
-category: source-control
+category: developer-tools
 tags:
   - gitlab
   - git

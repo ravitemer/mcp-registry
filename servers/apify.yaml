@@ -6,7 +6,7 @@ description: >-
   media analysis, and more.
 author: apify
 url: https://github.com/apify/apify-mcp-server
-category: web-scraping
+category: search-and-web
 tags:
   - web-scraping
   - data-extraction

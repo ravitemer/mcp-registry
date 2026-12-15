@@ -6,7 +6,7 @@ description: >-
   handling through function calling.
 author: stripe
 url: https://github.com/stripe/ai
-category: payments
+category: finance-and-payments
 tags:
   - payments
   - billing

@@ -6,7 +6,7 @@ description: >-
   matching and formatting capabilities.
 author: modelcontextprotocol
 url: https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem
-category: development
+category: developer-tools
 tags:
   - filesystem
   - file-management

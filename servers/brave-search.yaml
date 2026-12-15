@@ -6,7 +6,7 @@ description: >-
 author: modelcontextprotocol
 url: >-
   https://github.com/modelcontextprotocol/servers-archived/tree/main/src/brave-search
-category: web-search
+category: search-and-web
 tags:
   - search-engine
   - local-search

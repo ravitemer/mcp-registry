@@ -4,6 +4,11 @@ on:
   push:
     branches:
       - main
+  schedule:
+    # Refresh stars, npm downloads, and rebuild GitHub Pages daily at 06:00 UTC
+    # (without polluting main branch with auto-commits)
+    - cron: '0 6 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -28,7 +33,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
           cache: 'npm'
 
       - name: Install dependencies
@@ -40,18 +45,31 @@ jobs:
       - name: Validate servers
         run: npm run validate
 
+      - name: Enrich metadata at deploy time (GitHub stars & npm downloads)
+        run: npm run enrich -- --output dist/enrichment.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        continue-on-error: true
+
       - name: Build registry
         run: npm run build
+        env:
+          ENRICHMENT_FILE: dist/enrichment.json
 
-      - name: Copy public files to dist
-        run: cp -r public/* dist/
+      - name: Copy public assets to dist
+        run: |
+          cp -r public/* dist/
+          # Keep freshly generated enrichment.json if present
+          if [ -f dist/enrichment.json ]; then
+            echo "Using fresh deploy-time enrichment.json"
+          fi
 
       - name: Display deployment info
         run: |
           echo "🚀 Deploying registry with the following stats:"
           echo "📊 Total servers: $(jq '.totalServers' dist/registry.json)"
-          echo "📂 Categories: $(jq -r '[.servers[].category] | unique | join(", ")' dist/registry.json)"
-          echo "⭐ Total stars: $(jq '[.servers[].stars // 0] | add' dist/registry.json)"
+          echo "🏛️ Official servers: $(jq '[.servers[] | select(.official == true)] | length' dist/registry.json)"
+          echo "📂 Active categories: $(jq -r '[.categories[] | select(.count > 0) | .id] | join(", ")' dist/registry.json)"
           echo "🕐 Generated at: $(date -d @$(jq '.generatedAt' dist/registry.json) '+%Y-%m-%d %H:%M:%S UTC')"
 
       - name: Setup GitHub Pages
@@ -71,4 +89,4 @@ jobs:
           echo "✅ Registry deployed successfully!"
           echo "🌐 Live at: ${{ steps.deployment.outputs.page_url }}"
           echo "📡 Registry endpoint: ${{ steps.deployment.outputs.page_url }}registry.json"
-
+          echo "📡 Subregistry endpoint: ${{ steps.deployment.outputs.page_url }}v0.1/servers.json"

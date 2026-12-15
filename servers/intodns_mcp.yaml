@@ -6,7 +6,7 @@ description: >-
 author: Cobytes
 url: https://github.com/RoscoNL/intodns-mcp-server
 license: MIT
-category: security
+category: monitoring-and-security
 tags:
   - dns
   - email-security

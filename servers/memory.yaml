@@ -6,7 +6,7 @@ description: >-
   entities, relations, and observations.
 author: modelcontextprotocol
 url: https://github.com/modelcontextprotocol/servers/tree/main/src/memory
-category: knowledge-graph
+category: ai-and-memory
 tags:
   - knowledge-graph
   - persistent-memory

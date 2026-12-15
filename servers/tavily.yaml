@@ -6,7 +6,7 @@ description: >-
   content extraction from web pages.
 author: tavily-ai
 url: https://github.com/tavily-ai/tavily-mcp
-category: web-search
+category: search-and-web
 tags:
   - web-search
   - data-extraction

@@ -6,7 +6,7 @@ description: >-
 author: modelcontextprotocol
 url: >-
   https://github.com/modelcontextprotocol/servers-archived/tree/main/src/aws-kb-retrieval-server
-category: knowledge-retrieval
+category: ai-and-memory
 tags:
   - aws
   - bedrock

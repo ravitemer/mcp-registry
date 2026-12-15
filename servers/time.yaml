@@ -5,7 +5,7 @@ description: >-
   with automatic system timezone detection and support for current time queries.
 author: modelcontextprotocol
 url: https://github.com/modelcontextprotocol/servers/tree/main/src/time
-category: datetime
+category: other
 tags:
   - timezone
   - time-conversion

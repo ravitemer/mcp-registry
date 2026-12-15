@@ -6,7 +6,7 @@ description: >-
   isolated environment.
 author: riza-io
 url: https://github.com/riza-io/riza-mcp
-category: code-interpreter
+category: developer-tools
 tags:
   - code-execution
   - sandbox

@@ -5,7 +5,7 @@ description: >-
 author: modelcontextprotocol
 url: https://github.com/modelcontextprotocol/servers/tree/main/src/fetch
 license: MIT
-category: web-scraping
+category: search-and-web
 tags:
   - web-fetching
   - html-to-markdown

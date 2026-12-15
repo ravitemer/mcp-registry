@@ -5,7 +5,7 @@ description: >-
 author: mendableai
 url: https://github.com/firecrawl/firecrawl-mcp-server
 license: MIT
-category: web-scraping
+category: search-and-web
 tags:
   - web-scraping
   - crawling

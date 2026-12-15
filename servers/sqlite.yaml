@@ -6,7 +6,7 @@ description: >-
   generation.
 author: modelcontextprotocol
 url: https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sqlite
-category: database-management
+category: databases
 tags:
   - sql
   - data-analysis

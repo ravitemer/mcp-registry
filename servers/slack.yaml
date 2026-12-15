@@ -6,7 +6,7 @@ description: >-
   management.
 author: modelcontextprotocol
 url: https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack
-category: Messaging
+category: communication
 tags:
   - slack
   - messaging

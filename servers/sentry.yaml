@@ -6,7 +6,7 @@ description: >-
   issues.
 author: modelcontextprotocol
 url: https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sentry
-category: development
+category: developer-tools
 tags:
   - error-tracking
   - debugging
