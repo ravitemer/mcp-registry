@@ -1,49 +1,65 @@
 id: stripe
 name: Stripe
 description: >-
-  Enables AI agents to interact with Stripe APIs, supporting operations like
-  customer management, payment processing, product creation, and invoice
-  handling through function calling.
-author: stripe
-url: https://github.com/stripe/ai
+  Official Stripe MCP server for managing customers, payment intents, invoices,
+  subscriptions, refunds, products, and searching Stripe documentation.
+author: Stripe
+url: https://github.com/stripe/agent-toolkit
+homepage: https://docs.stripe.com/mcp
+license: MIT
+version: 0.3.4
+officialRegistryName: com.stripe/mcp
 category: finance-and-payments
 tags:
+  - stripe
   - payments
   - billing
-  - invoicing
-  - stripe-api
-  - financial-services
+  - subscriptions
+  - invoices
+  - fintech
+capabilities:
+  - tools
 installations:
-  - name: NPX
+  - name: Remote (OAuth)
+    description: Connect directly to Stripe's official hosted Streamable HTTP MCP server with OAuth
     config: |-
       {
-        "command": "npx",
-        "args": ["-y", "@stripe/mcp", "--tools=all", "--api-key=${STRIPE_SECRET_KEY}"]
+        "url": "https://mcp.stripe.com"
       }
     prerequisites:
-      - Node.js
-    parameters:
-      - name: Stripe Secret Key
-        key: STRIPE_SECRET_KEY
-        placeholder: sk_test_your_stripe_secret_key
+      - Stripe account
     transports:
-      - stdio
-  - name: NPX with Environment Variable
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: NPX
+    description: Run Stripe's official MCP server locally via NPX with a restricted API key
     config: |-
       {
         "command": "npx",
-        "args": ["-y", "@stripe/mcp", "--tools=all"],
+        "args": [
+          "-y",
+          "@stripe/mcp",
+          "--tools=all"
+        ],
         "env": {
           "STRIPE_SECRET_KEY": "${STRIPE_SECRET_KEY}"
         }
       }
     prerequisites:
       - Node.js
+      - Stripe API key
     parameters:
       - name: Stripe Secret Key
         key: STRIPE_SECRET_KEY
-        placeholder: sk_test_your_stripe_secret_key
+        description: Restricted or secret key from your Stripe dashboard
+        placeholder: rk_test_your_stripe_key
+        required: true
+        secret: true
     transports:
       - stdio
-featured: false
+    auth: api-key
+status: active
+official: true
+featured: true
 verified: true

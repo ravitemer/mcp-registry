@@ -1,70 +1,35 @@
 id: slack
 name: Slack
 description: >-
-  Enables AI assistants to interact with Slack workspaces, providing tools for
-  messaging, channel management, reactions, user profiles, and thread
-  management.
-author: modelcontextprotocol
-url: https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack
+  Official Slack MCP server for searching messages and files, reading channels
+  and threads, sending messages, and managing Slack canvases securely with OAuth.
+author: Slack
+url: https://docs.slack.dev/ai/mcp-server/
+homepage: https://docs.slack.dev/ai/mcp-server/
 category: communication
 tags:
   - slack
   - messaging
-  - team-collaboration
-  - chat
-  - workspace-management
+  - team-chat
+  - collaboration
+  - channels
+  - workspace
+capabilities:
+  - tools
 installations:
-  - name: NPX
+  - name: Remote (OAuth)
+    description: Connect to Slack's official hosted Streamable HTTP MCP server using OAuth
     config: |-
       {
-        "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-slack"],
-        "env": {
-          "SLACK_BOT_TOKEN": "${SLACK_BOT_TOKEN}",
-          "SLACK_TEAM_ID": "${SLACK_TEAM_ID}",
-          "SLACK_CHANNEL_IDS": "${SLACK_CHANNEL_IDS}"
-        }
+        "url": "https://mcp.slack.com/mcp"
       }
     prerequisites:
-      - Node.js
-    parameters:
-      - name: Slack Bot Token
-        key: SLACK_BOT_TOKEN
-        placeholder: xoxb-your-bot-token
-      - name: Slack Team ID
-        key: SLACK_TEAM_ID
-        placeholder: T01234567
-      - name: Slack Channel IDs
-        key: SLACK_CHANNEL_IDS
-        placeholder: C01234567,C76543210
-        required: false
+      - Slack workspace
     transports:
-      - stdio
-  - name: Docker
-    config: |-
-      {
-        "command": "docker",
-        "args": ["run", "-i", "--rm", "-e", "SLACK_BOT_TOKEN", "-e", "SLACK_TEAM_ID", "-e", "SLACK_CHANNEL_IDS", "mcp/slack"],
-        "env": {
-          "SLACK_BOT_TOKEN": "${SLACK_BOT_TOKEN}",
-          "SLACK_TEAM_ID": "${SLACK_TEAM_ID}",
-          "SLACK_CHANNEL_IDS": "${SLACK_CHANNEL_IDS}"
-        }
-      }
-    prerequisites:
-      - Docker
-    parameters:
-      - name: Slack Bot Token
-        key: SLACK_BOT_TOKEN
-        placeholder: xoxb-your-bot-token
-      - name: Slack Team ID
-        key: SLACK_TEAM_ID
-        placeholder: T01234567
-      - name: Slack Channel IDs
-        key: SLACK_CHANNEL_IDS
-        placeholder: C01234567,C76543210
-        required: false
-    transports:
-      - stdio
-featured: false
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: true
 verified: true

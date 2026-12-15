@@ -1,10 +1,14 @@
 id: firecrawl
 name: Firecrawl MCP Server
 description: >-
-  Official Firecrawl MCP Server providing advanced web scraping, crawling, batch processing, and content extraction for LLM clients like Cursor and Claude.
+  Official Firecrawl MCP Server providing advanced web scraping, crawling, batch processing, and
+  content extraction for LLM clients like Cursor and Claude.
 author: mendableai
 url: https://github.com/firecrawl/firecrawl-mcp-server
+homepage: https://firecrawl.dev
 license: MIT
+version: 3.43.1
+officialRegistryName: io.github.firecrawl/firecrawl-mcp-server
 category: search-and-web
 tags:
   - web-scraping
@@ -14,6 +18,27 @@ tags:
   - search-api
   - javascript-rendering
 installations:
+  - name: Remote
+    description: Connect to Firecrawl hosted Streamable HTTP MCP server
+    config: |-
+      {
+        "url": "https://mcp.firecrawl.dev/v2/mcp",
+        "headers": {
+          "Authorization": "Bearer ${FIRECRAWL_API_KEY}"
+        }
+      }
+    prerequisites:
+      - Firecrawl API key
+    parameters:
+      - name: Firecrawl API Key
+        key: FIRECRAWL_API_KEY
+        placeholder: fc-your-api-key
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: custom-header
+    recommended: true
   - name: NPX
     description: Run the server using npx with your Firecrawl API key.
     config: |-
@@ -31,9 +56,10 @@ installations:
         key: FIRECRAWL_API_KEY
         description: Your Firecrawl API key from https://www.firecrawl.dev/app/api-keys
         placeholder: fc-xxxxxxxxxxxxxxxxxxxxxxxx
+        required: true
     transports:
       - stdio
-  - name: NPX (Self-hosted) 
+  - name: NPX (Self-hosted)
     description: Use a custom Firecrawl API endpoint for self-hosted deployments.
     config: |-
       {
@@ -52,6 +78,7 @@ installations:
         key: FIRECRAWL_API_URL
         description: Custom Firecrawl API endpoint for self-hosted instances
         placeholder: https://firecrawl.your-domain.com
+        required: true
       - name: Firecrawl API Key
         key: FIRECRAWL_API_KEY
         description: API key for your self-hosted Firecrawl instance (if required)
@@ -59,5 +86,8 @@ installations:
         required: false
     transports:
       - stdio
+status: active
+official: true
 featured: true
 verified: true
+sponsored: false

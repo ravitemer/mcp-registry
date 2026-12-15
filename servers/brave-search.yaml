@@ -1,52 +1,53 @@
 id: brave_search
 name: Brave Search
 description: >-
-  Integrates Brave Search API to provide comprehensive web and local search
-  capabilities with smart filtering, pagination, and automatic fallbacks.
-author: modelcontextprotocol
-url: >-
-  https://github.com/modelcontextprotocol/servers-archived/tree/main/src/brave-search
+  Official Brave Search MCP server providing privacy-first web, local, news,
+  image, and video search plus AI summarization via the Brave Search API.
+author: Brave
+url: https://github.com/brave/brave-search-mcp-server
+homepage: https://brave.com/search/api/
+license: MIT
+version: 2.2.0
+officialRegistryName: io.github.brave/brave-search-mcp-server
 category: search-and-web
 tags:
-  - search-engine
-  - local-search
+  - search
   - web-search
-  - brave-api
-  - content-discovery
+  - brave
+  - local-search
+  - news
+  - privacy
+capabilities:
+  - tools
 installations:
   - name: NPX
+    description: Run Brave's official MCP server locally with NPX
     config: |-
       {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-brave-search"],
+        "args": [
+          "-y",
+          "@brave/brave-search-mcp-server"
+        ],
         "env": {
           "BRAVE_API_KEY": "${BRAVE_API_KEY}"
         }
       }
     prerequisites:
       - Node.js
+      - Brave Search API key
     parameters:
-      - name: Brave API Key
+      - name: Brave Search API Key
         key: BRAVE_API_KEY
-        placeholder: your_brave_api_key_here
+        description: API key from Brave Search API dashboard
+        placeholder: BSA_your_api_key
+        required: true
+        secret: true
     transports:
       - stdio
-  - name: Docker
-    config: |-
-      {
-        "command": "docker",
-        "args": ["run", "-i", "--rm", "-e", "BRAVE_API_KEY", "mcp/brave-search"],
-        "env": {
-          "BRAVE_API_KEY": "${BRAVE_API_KEY}"
-        }
-      }
-    prerequisites:
-      - Docker
-    parameters:
-      - name: Brave API Key
-        key: BRAVE_API_KEY
-        placeholder: your_brave_api_key_here
-    transports:
-      - stdio
-featured: false
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: true
 verified: true

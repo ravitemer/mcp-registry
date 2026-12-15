@@ -1,8 +1,8 @@
 id: time
 name: Time
 description: >-
-  Provides time and timezone conversion capabilities using IANA timezone names,
-  with automatic system timezone detection and support for current time queries.
+  Provides time and timezone conversion capabilities using IANA timezone names, with automatic
+  system timezone detection and support for current time queries.
 author: modelcontextprotocol
 url: https://github.com/modelcontextprotocol/servers/tree/main/src/time
 category: other
@@ -23,6 +23,7 @@ installations:
       - Python and uv
     transports:
       - stdio
+    recommended: true
   - name: Python
     config: |-
       {
@@ -55,6 +56,7 @@ installations:
       - name: Local Timezone
         key: LOCAL_TIMEZONE
         placeholder: America/New_York
+        required: true
     transports:
       - stdio
   - name: Pip + Timezone
@@ -69,7 +71,11 @@ installations:
       - name: Local Timezone
         key: LOCAL_TIMEZONE
         placeholder: America/New_York
+        required: true
     transports:
       - stdio
+status: active
+official: true
 featured: false
 verified: true
+sponsored: false

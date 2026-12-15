@@ -1,9 +1,8 @@
 id: filesystem
 name: File System
 description: >-
-  Provides comprehensive filesystem operations including reading, writing,
-  moving files, directory management, and advanced file editing with pattern
-  matching and formatting capabilities.
+  Provides comprehensive filesystem operations including reading, writing, moving files, directory
+  management, and advanced file editing with pattern matching and formatting capabilities.
 author: modelcontextprotocol
 url: https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem
 category: developer-tools
@@ -26,8 +25,10 @@ installations:
       - name: Allowed Directory
         key: ALLOWED_DIRECTORY
         placeholder: /Users/username/Documents
+        required: true
     transports:
       - stdio
+    recommended: true
   - name: Docker
     config: |-
       {
@@ -40,7 +41,11 @@ installations:
       - name: Allowed Directory
         key: ALLOWED_DIRECTORY
         placeholder: /Users/username/Documents
+        required: true
     transports:
       - stdio
-featured: false
+status: active
+official: true
+featured: true
 verified: true
+sponsored: false

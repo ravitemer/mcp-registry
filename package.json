@@ -9,6 +9,9 @@
     "build": "node scripts/build.js",
     "validate": "node scripts/validate.js",
     "enrich": "node scripts/enrich.js",
+    "sync": "node scripts/sync-official.js sync",
+    "import": "node scripts/sync-official.js import",
+    "new-server": "node scripts/scaffold.js",
     "all": "npm run test && npm run validate && npm run build"
   },
   "keywords": [],

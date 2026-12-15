@@ -1,11 +1,13 @@
 id: github
 name: GitHub
 description: >-
-  GitHub's official MCP Server that provides seamless integration with GitHub
-  APIs, enabling advanced automation and interaction capabilities for developers
-  and tools.
+  GitHub's official MCP Server that provides seamless integration with GitHub APIs, enabling
+  advanced automation and interaction capabilities for developers and tools.
 author: github
 url: https://github.com/github/github-mcp-server
+homepage: https://github.com/github/github-mcp-server
+version: 2.3.0
+officialRegistryName: io.github.github/github-mcp-server
 category: developer-tools
 tags:
   - github
@@ -17,6 +19,18 @@ tags:
   - collaboration
   - api-integration
 installations:
+  - name: Remote (OAuth)
+    description: Connect to GitHub official hosted MCP server using OAuth (no PAT needed)
+    config: |-
+      {
+        "url": "https://api.githubcopilot.com/mcp/"
+      }
+    prerequisites:
+      - GitHub account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
   - name: Remote
     config: |-
       {
@@ -52,6 +66,7 @@ installations:
       - name: GitHub Personal Access Token
         key: GITHUB_PERSONAL_ACCESS_TOKEN
         placeholder: ghp_your_github_personal_access_token
+        required: true
       - name: GitHub Toolsets
         key: GITHUB_TOOLSETS
         placeholder: repos,issues,pull_requests,code_security
@@ -62,5 +77,8 @@ installations:
         required: false
     transports:
       - stdio
+status: active
+official: true
 featured: true
 verified: true
+sponsored: false

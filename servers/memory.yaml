@@ -1,9 +1,8 @@
 id: memory
 name: Knowledge Graph Memory
 description: >-
-  A persistent memory system using a local knowledge graph that enables AI
-  assistants to remember information about users across conversations through
-  entities, relations, and observations.
+  A persistent memory system using a local knowledge graph that enables AI assistants to remember
+  information about users across conversations through entities, relations, and observations.
 author: modelcontextprotocol
 url: https://github.com/modelcontextprotocol/servers/tree/main/src/memory
 category: ai-and-memory
@@ -24,6 +23,7 @@ installations:
       - Node.js
     transports:
       - stdio
+    recommended: true
   - name: Docker
     config: |-
       {
@@ -49,7 +49,11 @@ installations:
       - name: Memory File Path
         key: MEMORY_FILE_PATH
         placeholder: /path/to/custom/memory.json
+        required: true
     transports:
       - stdio
+status: active
+official: true
 featured: false
 verified: true
+sponsored: false

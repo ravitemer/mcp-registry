@@ -1,9 +1,8 @@
 id: sqlite
 name: SQLite
 description: >-
-  Provides database interaction and business intelligence capabilities through
-  SQLite, enabling SQL queries, data analysis, and automated business insight
-  generation.
+  Provides database interaction and business intelligence capabilities through SQLite, enabling SQL
+  queries, data analysis, and automated business insight generation.
 author: modelcontextprotocol
 url: https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sqlite
 category: databases
@@ -26,8 +25,10 @@ installations:
       - name: Database Path
         key: DB_PATH
         placeholder: /path/to/database.db
+        required: true
     transports:
       - stdio
+    recommended: true
   - name: Docker
     config: |-
       {
@@ -40,7 +41,14 @@ installations:
       - name: Database Path
         key: DB_PATH
         placeholder: /path/to/database.db
+        required: true
     transports:
       - stdio
+status: archived
+deprecationNotice: >-
+  Archived in modelcontextprotocol/servers-archived. Use DBHub (dbhub) for actively maintained
+  SQLite and SQL database support.
+official: false
 featured: false
-verified: true
+verified: false
+sponsored: false

@@ -1,11 +1,14 @@
 id: apify
 name: Apify Actors
 description: >-
-  Enables AI assistants to interact with Apify's web scraping and automation
-  actors, providing access to tools for data extraction, web searching, social
-  media analysis, and more.
+  Enables AI assistants to interact with Apify's web scraping and automation actors, providing
+  access to tools for data extraction, web searching, social media analysis, and more.
 author: apify
 url: https://github.com/apify/apify-mcp-server
+homepage: https://mcp.apify.com
+icon: https://mcp.apify.com/images/apify-icon.png
+version: 0.25.0
+officialRegistryName: com.apify/apify-mcp-server
 category: search-and-web
 tags:
   - web-scraping
@@ -14,6 +17,18 @@ tags:
   - actor-management
   - apify-platform
 installations:
+  - name: Remote (Streamable HTTP)
+    description: Connect to Apify hosted Streamable HTTP MCP server using OAuth
+    config: |-
+      {
+        "url": "https://mcp.apify.com/"
+      }
+    prerequisites:
+      - Apify account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
   - name: NPX
     config: |-
       {
@@ -29,6 +44,7 @@ installations:
       - name: Apify API Token
         key: APIFY_TOKEN
         placeholder: your_apify_api_token
+        required: true
     transports:
       - stdio
   - name: NPX + Actors
@@ -46,9 +62,11 @@ installations:
       - name: Apify API Token
         key: APIFY_TOKEN
         placeholder: your_apify_api_token
+        required: true
       - name: Actor List
         key: ACTOR_LIST
         placeholder: lukaskrivka/google-maps-with-contact-details,apify/instagram-scraper
+        required: true
     transports:
       - stdio
   - name: Remote
@@ -65,7 +83,11 @@ installations:
       - name: Apify API Token
         key: APIFY_TOKEN
         placeholder: your_apify_api_token
+        required: true
     transports:
       - sse
+status: active
+official: true
 featured: false
 verified: true
+sponsored: false

@@ -1,11 +1,13 @@
 id: browserbase
 name: Browserbase
 description: >-
-  Cloud browser automation server enabling LLMs to interact with web pages, take
-  screenshots, extract data, and execute JavaScript using Browserbase and
-  Puppeteer.
+  Cloud browser automation server enabling LLMs to interact with web pages, take screenshots,
+  extract data, and execute JavaScript using Browserbase and Puppeteer.
 author: browserbase
 url: https://github.com/browserbase/mcp-server-browserbase
+homepage: https://browserbase.com
+version: 2.1.1
+officialRegistryName: io.github.browserbase/mcp-server-browserbase
 category: browser-automation
 tags:
   - web-automation
@@ -30,11 +32,14 @@ installations:
       - name: Browserbase API Key
         key: BROWSERBASE_API_KEY
         placeholder: your_browserbase_api_key
+        required: true
       - name: Browserbase Project ID
         key: BROWSERBASE_PROJECT_ID
         placeholder: your_browserbase_project_id
+        required: true
     transports:
       - stdio
+    recommended: true
   - name: NPX + Proxies
     config: |-
       {
@@ -51,9 +56,11 @@ installations:
       - name: Browserbase API Key
         key: BROWSERBASE_API_KEY
         placeholder: your_browserbase_api_key
+        required: true
       - name: Browserbase Project ID
         key: BROWSERBASE_PROJECT_ID
         placeholder: your_browserbase_project_id
+        required: true
     transports:
       - stdio
   - name: NPX + Stealth
@@ -72,9 +79,11 @@ installations:
       - name: Browserbase API Key
         key: BROWSERBASE_API_KEY
         placeholder: your_browserbase_api_key
+        required: true
       - name: Browserbase Project ID
         key: BROWSERBASE_PROJECT_ID
         placeholder: your_browserbase_project_id
+        required: true
     transports:
       - stdio
   - name: NPX + Context
@@ -93,13 +102,19 @@ installations:
       - name: Browserbase API Key
         key: BROWSERBASE_API_KEY
         placeholder: your_browserbase_api_key
+        required: true
       - name: Browserbase Project ID
         key: BROWSERBASE_PROJECT_ID
         placeholder: your_browserbase_project_id
+        required: true
       - name: Browserbase Context ID
         key: BROWSERBASE_CONTEXT_ID
         placeholder: your_browserbase_context_id
+        required: true
     transports:
       - stdio
+status: active
+official: true
 featured: false
 verified: true
+sponsored: false

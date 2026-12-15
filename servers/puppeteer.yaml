@@ -1,12 +1,10 @@
 id: puppeteer
 name: Puppeteer
 description: >-
-  Provides browser automation capabilities using Puppeteer, enabling web page
-  interaction, screenshots, and JavaScript execution in a real browser
-  environment.
+  Provides browser automation capabilities using Puppeteer, enabling web page interaction,
+  screenshots, and JavaScript execution in a real browser environment.
 author: modelcontextprotocol
-url: >-
-  https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer
+url: https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer
 category: browser-automation
 tags:
   - web-automation
@@ -25,6 +23,7 @@ installations:
       - Node.js
     transports:
       - stdio
+    recommended: true
   - name: Docker
     config: |-
       {
@@ -35,5 +34,12 @@ installations:
       - Docker
     transports:
       - stdio
+status: archived
+deprecationNotice: >-
+  Archived in modelcontextprotocol/servers-archived. Use official Microsoft Playwright MCP or Chrome
+  DevTools MCP instead.
+replacedBy: playwright
+official: false
 featured: false
-verified: true
+verified: false
+sponsored: false

@@ -1,8 +1,8 @@
 id: esignatures
 name: eSignatures
 description: >-
-  Manages digital contract workflows including creation, sending, and template
-  management for electronic signatures through the eSignatures platform.
+  Manages digital contract workflows including creation, sending, and template management for
+  electronic signatures through the eSignatures platform.
 author: esignaturescom
 url: https://github.com/esignaturescom/mcp-server-esignatures
 category: research-and-docs
@@ -29,8 +29,10 @@ installations:
       - name: eSignatures Secret Token
         key: ESIGNATURES_SECRET_TOKEN
         placeholder: your_esignatures_api_secret_token
+        required: true
     transports:
       - stdio
+    recommended: true
   - name: UV Dev
     config: |-
       {
@@ -52,11 +54,15 @@ installations:
       - name: eSignatures Secret Token
         key: ESIGNATURES_SECRET_TOKEN
         placeholder: your_esignatures_api_secret_token
+        required: true
       - name: eSignatures Path
         key: ESIGNATURES_PATH
         placeholder: /path/to/mcp-server-esignatures
         required: false
     transports:
       - stdio
+status: active
+official: true
 featured: false
 verified: false
+sponsored: false

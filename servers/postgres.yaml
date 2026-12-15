@@ -1,11 +1,10 @@
 id: postgres
 name: PostgreSQL Reader
 description: >-
-  Provides read-only access to PostgreSQL databases, allowing LLMs to inspect
-  database schemas and execute read-only queries within protected transactions.
+  Provides read-only access to PostgreSQL databases, allowing LLMs to inspect database schemas and
+  execute read-only queries within protected transactions.
 author: modelcontextprotocol
-url: >-
-  https://github.com/modelcontextprotocol/servers-archived/tree/main/src/postgres
+url: https://github.com/modelcontextprotocol/servers-archived/tree/main/src/postgres
 category: databases
 tags:
   - postgresql
@@ -26,8 +25,10 @@ installations:
       - name: PostgreSQL URL
         key: POSTGRESQL_URL
         placeholder: postgresql://user:password@localhost:5432/mydb
+        required: true
     transports:
       - stdio
+    recommended: true
   - name: Docker
     config: |-
       {
@@ -40,7 +41,14 @@ installations:
       - name: PostgreSQL URL
         key: POSTGRESQL_URL
         placeholder: postgresql://user:password@localhost:5432/mydb
+        required: true
     transports:
       - stdio
+status: archived
+deprecationNotice: >-
+  Archived in modelcontextprotocol/servers-archived. Use Postgres MCP Pro (postgres_mcp) or DBHub
+  (dbhub) for actively maintained PostgreSQL support.
+official: false
 featured: false
-verified: true
+verified: false
+sponsored: false

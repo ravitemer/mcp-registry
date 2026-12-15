@@ -1,7 +1,8 @@
 id: aws_docs
 name: AWS Documentation MCP Server
 description: >-
-  Provides tools to access, search, and recommend AWS documentation, including markdown conversion and China region support.
+  Provides tools to access, search, and recommend AWS documentation, including markdown conversion
+  and China region support.
 author: awslabs
 url: https://github.com/awslabs/mcp/tree/main/src/aws-documentation-mcp-server
 license: Apache-2.0
@@ -34,8 +35,10 @@ installations:
         key: AWS_DOCUMENTATION_PARTITION
         description: Use 'aws' for global or 'aws-cn' for China region documentation
         placeholder: aws
+        required: true
     transports:
       - stdio
+    recommended: true
   - name: Docker
     config: |-
       {
@@ -63,7 +66,11 @@ installations:
         key: AWS_DOCUMENTATION_PARTITION
         description: Use 'aws' for global or 'aws-cn' for China region documentation
         placeholder: aws
+        required: true
     transports:
       - stdio
+status: active
+official: true
 featured: false
-verified: false
+verified: true
+sponsored: false

@@ -1,11 +1,10 @@
 id: aws_kb_retrieval_server
 name: AWS Knowledge Base
 description: >-
-  Retrieves information from AWS Knowledge Base using Bedrock Agent Runtime,
-  supporting RAG-based queries with customizable result counts.
+  Retrieves information from AWS Knowledge Base using Bedrock Agent Runtime, supporting RAG-based
+  queries with customizable result counts.
 author: modelcontextprotocol
-url: >-
-  https://github.com/modelcontextprotocol/servers-archived/tree/main/src/aws-kb-retrieval-server
+url: https://github.com/modelcontextprotocol/servers-archived/tree/main/src/aws-kb-retrieval-server
 category: ai-and-memory
 tags:
   - aws
@@ -31,14 +30,18 @@ installations:
       - name: AWS Access Key ID
         key: AWS_ACCESS_KEY_ID
         placeholder: your_aws_access_key_id
+        required: true
       - name: AWS Secret Access Key
         key: AWS_SECRET_ACCESS_KEY
         placeholder: your_aws_secret_access_key
+        required: true
       - name: AWS Region
         key: AWS_REGION
         placeholder: us-east-1
+        required: true
     transports:
       - stdio
+    recommended: true
   - name: Docker
     config: |-
       {
@@ -56,13 +59,20 @@ installations:
       - name: AWS Access Key ID
         key: AWS_ACCESS_KEY_ID
         placeholder: your_aws_access_key_id
+        required: true
       - name: AWS Secret Access Key
         key: AWS_SECRET_ACCESS_KEY
         placeholder: your_aws_secret_access_key
+        required: true
       - name: AWS Region
         key: AWS_REGION
         placeholder: us-east-1
+        required: true
     transports:
       - stdio
+status: archived
+deprecationNotice: Archived in modelcontextprotocol/servers-archived. Use official AWS Labs MCP servers instead.
+official: false
 featured: false
-verified: true
+verified: false
+sponsored: false

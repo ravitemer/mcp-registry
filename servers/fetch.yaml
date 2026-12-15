@@ -1,7 +1,8 @@
 id: fetch
 name: Fetch
 description: >-
-  Provides web content fetching capabilities for LLMs, retrieving and converting HTML pages to markdown for easier consumption
+  Provides web content fetching capabilities for LLMs, retrieving and converting HTML pages to
+  markdown for easier consumption
 author: modelcontextprotocol
 url: https://github.com/modelcontextprotocol/servers/tree/main/src/fetch
 license: MIT
@@ -24,6 +25,7 @@ installations:
       - uv
     transports:
       - stdio
+    recommended: true
   - name: Docker
     config: |-
       {
@@ -48,6 +50,7 @@ installations:
         key: PROXY_URL
         description: URL of the HTTP/HTTPS proxy to use for outgoing requests
         placeholder: http://localhost:8080
+        required: true
     transports:
       - stdio
   - name: UVX + Custom User-Agent
@@ -64,7 +67,11 @@ installations:
         key: USER_AGENT
         description: Custom user-agent string for outgoing requests
         placeholder: ModelContextProtocol/1.0 (Custom; +https://github.com/modelcontextprotocol/servers)
+        required: true
     transports:
       - stdio
+status: active
+official: true
 featured: true
 verified: true
+sponsored: false

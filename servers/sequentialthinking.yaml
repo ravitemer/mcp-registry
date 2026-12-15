@@ -1,11 +1,10 @@
 id: sequentialthinking
 name: Sequential Thinking
 description: >-
-  A structured problem-solving tool that enables step-by-step analysis, thought
-  revision, and branching logic for complex reasoning tasks.
+  A structured problem-solving tool that enables step-by-step analysis, thought revision, and
+  branching logic for complex reasoning tasks.
 author: modelcontextprotocol
-url: >-
-  https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking
+url: https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking
 category: developer-tools
 tags:
   - problem-solving
@@ -24,6 +23,7 @@ installations:
       - Node.js
     transports:
       - stdio
+    recommended: true
   - name: Docker
     config: |-
       {
@@ -34,5 +34,8 @@ installations:
       - Docker
     transports:
       - stdio
-featured: false
+status: active
+official: true
+featured: true
 verified: true
+sponsored: false

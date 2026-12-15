@@ -1,10 +1,9 @@
 id: commune_mcp
 name: Commune MCP
 description: >-
-  Email infrastructure for AI agents. Provision inboxes programmatically,
-  send and receive email, manage threads across concurrent conversations,
-  use custom sending domains, handle attachments, run structured extraction
-  on inbound mail, and send/receive SMS — all from a single MCP server.
+  Email infrastructure for AI agents. Provision inboxes programmatically, send and receive email,
+  manage threads across concurrent conversations, use custom sending domains, handle attachments,
+  run structured extraction on inbound mail, and send/receive SMS — all from a single MCP server.
 author: commune-sh
 url: https://github.com/commune-sh/commune-mcp
 category: communication
@@ -32,7 +31,12 @@ installations:
       - name: Commune API Key
         key: COMMUNE_API_KEY
         placeholder: comm_your_api_key_here
+        required: true
     transports:
       - stdio
+    recommended: true
+status: active
+official: true
 featured: false
 verified: false
+sponsored: false

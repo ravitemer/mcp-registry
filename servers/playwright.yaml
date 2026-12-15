@@ -1,12 +1,13 @@
 id: playwright
 name: Playwright MCP
 description: >-
-  Provides browser automation capabilities using Playwright for MCP clients,
-  enabling LLMs to interact with web pages via structured accessibility
-  snapshots or vision mode.
+  Provides browser automation capabilities using Playwright for MCP clients, enabling LLMs to
+  interact with web pages via structured accessibility snapshots or vision mode.
 author: microsoft
 url: https://github.com/microsoft/playwright-mcp
 license: Apache-2.0
+version: 0.0.86
+officialRegistryName: io.github.microsoft/playwright-mcp
 category: browser-automation
 tags:
   - playwright
@@ -14,7 +15,7 @@ tags:
   - vision
 installations:
   - name: NPX
-    description: Run the Playwright MCP server using npx 
+    description: Run the Playwright MCP server using npx
     config: |-
       {
         "command": "npx",
@@ -26,6 +27,7 @@ installations:
       - Node.js 18 or newer
     transports:
       - stdio
+    recommended: true
   - name: NPX (Vision Mode)
     description: Run the Playwright MCP server in vision mode (uses screenshots).
     config: |-
@@ -56,7 +58,8 @@ installations:
     parameters:
       - name: Port
         key: PORT
-        placeholder: "8931"
+        placeholder: '8931'
+        required: true
     transports:
       - stdio
       - sse
@@ -78,5 +81,8 @@ installations:
       - Docker
     transports:
       - stdio
+status: active
+official: true
 featured: true
 verified: true
+sponsored: false

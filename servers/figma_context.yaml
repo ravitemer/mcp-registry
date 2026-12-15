@@ -1,0 +1,48 @@
+id: figma_context
+name: Framelink Figma MCP
+description: >-
+  Popular community MCP server (Figma-Context-MCP) that extracts simplified
+  Figma layout and styling data via the Figma REST API for AI coding tools.
+author: GLips
+url: https://github.com/GLips/Figma-Context-MCP
+homepage: https://www.framelink.ai
+license: MIT
+category: design-and-media
+tags:
+  - figma
+  - design
+  - ui-ux
+  - code-generation
+  - frontend
+  - framelink
+installations:
+  - name: NPX
+    description: Run locally with NPX using a Figma Personal Access Token
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "figma-developer-mcp",
+          "--figma-api-key=${FIGMA_API_KEY}",
+          "--stdio"
+        ]
+      }
+    prerequisites:
+      - Node.js
+      - Figma API key
+    parameters:
+      - name: Figma API Key
+        key: FIGMA_API_KEY
+        description: Personal access token from Figma account settings
+        placeholder: figd_your_figma_api_key
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: false
+featured: false
+verified: true

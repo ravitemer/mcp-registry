@@ -1,81 +1,56 @@
 id: gitlab
 name: GitLab
 description: >-
-  Enables comprehensive GitLab project management including file operations,
-  issue tracking, merge requests, and repository management through the GitLab
-  API.
-author: modelcontextprotocol
-url: https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gitlab
+  Official GitLab MCP server enabling AI assistants to inspect repositories,
+  issues, merge requests, CI/CD pipelines, and project activity directly on
+  GitLab.
+author: GitLab
+url: https://gitlab.com/gitlab-org/gitlab
+homepage: https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/
+version: 0.0.1
+officialRegistryName: com.gitlab/mcp
 category: developer-tools
 tags:
   - gitlab
   - git
-  - repository-management
-  - collaboration
+  - devops
+  - merge-requests
   - ci-cd
+  - issues
+capabilities:
+  - tools
 installations:
-  - name: UVX
+  - name: Remote (OAuth)
+    description: Connect to GitLab's official hosted Streamable HTTP MCP endpoint via OAuth
     config: |-
       {
-        "command": "uvx",
-        "args": ["mcp-server-gitlab"],
-        "env": {
-          "GITLAB_PERSONAL_ACCESS_TOKEN": "${GITLAB_PERSONAL_ACCESS_TOKEN}",
-          "GITLAB_API_URL": "${GITLAB_API_URL}"
-        }
+        "url": "https://gitlab.com/api/v4/mcp"
       }
     prerequisites:
-      - Python and uv
-    parameters:
-      - name: GitLab Personal Access Token
-        key: GITLAB_PERSONAL_ACCESS_TOKEN
-        placeholder: your_gitlab_personal_access_token
-      - name: GitLab API URL
-        key: GITLAB_API_URL
-        placeholder: https://gitlab.com/api/v4
+      - GitLab account
     transports:
-      - stdio
-  - name: PIP
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: Self-Managed GitLab
+    description: Connect to a self-managed GitLab instance's MCP endpoint
     config: |-
       {
-        "command": "python",
-        "args": ["-m", "mcp_server_gitlab"],
-        "env": {
-          "GITLAB_PERSONAL_ACCESS_TOKEN": "${GITLAB_PERSONAL_ACCESS_TOKEN}",
-          "GITLAB_API_URL": "${GITLAB_API_URL}"
-        }
+        "url": "${GITLAB_BASE_URL}/api/v4/mcp"
       }
     prerequisites:
-      - Python
+      - Self-managed GitLab 18+ instance
     parameters:
-      - name: GitLab Personal Access Token
-        key: GITLAB_PERSONAL_ACCESS_TOKEN
-        placeholder: your_gitlab_personal_access_token
-      - name: GitLab API URL
-        key: GITLAB_API_URL
-        placeholder: https://gitlab.com/api/v4
+      - name: GitLab Instance Base URL
+        key: GITLAB_BASE_URL
+        description: Base URL of your self-managed GitLab server (without trailing slash)
+        placeholder: https://gitlab.company.com
+        required: true
+        secret: false
     transports:
-      - stdio
-  - name: Docker
-    config: |-
-      {
-        "command": "docker",
-        "args": ["run", "-i", "--rm", "mcp/gitlab"],
-        "env": {
-          "GITLAB_PERSONAL_ACCESS_TOKEN": "${GITLAB_PERSONAL_ACCESS_TOKEN}",
-          "GITLAB_API_URL": "${GITLAB_API_URL}"
-        }
-      }
-    prerequisites:
-      - Docker
-    parameters:
-      - name: GitLab Personal Access Token
-        key: GITLAB_PERSONAL_ACCESS_TOKEN
-        placeholder: your_gitlab_personal_access_token
-      - name: GitLab API URL
-        key: GITLAB_API_URL
-        placeholder: https://gitlab.com/api/v4
-    transports:
-      - stdio
+      - streamable-http
+    auth: oauth
+status: active
+official: true
 featured: false
 verified: true

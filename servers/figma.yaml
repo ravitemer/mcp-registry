@@ -1,57 +1,51 @@
 id: figma
-name: Framelink Figma MCP
+name: Figma
 description: >-
-  MCP server that provides Figma layout and styling information to AI coding agents like Cursor, enabling accurate design-to-code workflows.
-author: GLips
-url: https://github.com/GLips/Figma-Context-MCP
-license: MIT
+  Official Figma MCP server bringing live design context, variables, components,
+  Code Connect mappings, and design-to-code workflows directly into AI coding
+  assistants.
+author: Figma
+url: https://github.com/figma/mcp-server-guide
+homepage: https://developers.figma.com/docs/figma-mcp-server/
+version: 1.0.3
+officialRegistryName: com.figma.mcp/mcp
 category: design-and-media
 tags:
   - figma
-  - design-integration
-  - cursor
-  - ai-coding
-  - layout
+  - design
+  - ui
+  - ux
+  - design-systems
+  - design-to-code
+  - frontend
+capabilities:
+  - tools
+  - resources
 installations:
-  - name: NPX
-    description: Run using npx with your Figma API key
+  - name: Remote (OAuth)
+    description: Connect to Figma's hosted Streamable HTTP MCP server with OAuth login
     config: |-
       {
-        "command": "npx",
-        "args": ["-y", "figma-developer-mcp", "--figma-api-key=${FIGMA_API_KEY}", "--stdio"],
-        "env": {
-          "FIGMA_API_KEY": "${FIGMA_API_KEY}"
-        }
+        "url": "https://mcp.figma.com/mcp"
       }
     prerequisites:
-      - Node.js >= 18
-      - Figma account and API key
-    parameters:
-      - name: Figma API Key
-        key: FIGMA_API_KEY
-        description: Personal access token from your Figma account
-        placeholder: figd_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+      - Figma account
     transports:
-      - stdio
-  - name: NPX (Windows)
-    description: Run using Windows cmd with your Figma API key
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: Desktop Local Server
+    description: Connect to the local MCP server built into the Figma desktop app
     config: |-
       {
-        "command": "cmd",
-        "args": ["/c", "npx", "-y", "figma-developer-mcp", "--figma-api-key=${FIGMA_API_KEY}", "--stdio"],
-        "env": {
-          "FIGMA_API_KEY": "${FIGMA_API_KEY}"
-        }
+        "url": "http://127.0.0.1:3845/mcp"
       }
     prerequisites:
-      - Node.js >= 18
-      - Figma account and API key
-    parameters:
-      - name: Figma API Key
-        key: FIGMA_API_KEY
-        description: Personal access token from your Figma account
-        placeholder: figd_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+      - Figma desktop app (Dev Mode MCP server enabled)
     transports:
-      - stdio
-featured: false
-verified: false
+      - streamable-http
+    auth: none
+status: active
+official: true
+featured: true
+verified: true

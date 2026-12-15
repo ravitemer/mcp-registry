@@ -1,67 +1,62 @@
 id: sentry
 name: Sentry
 description: >-
-  Retrieves and analyzes error reports, stacktraces, and debugging information
-  from Sentry.io, enabling AI assistants to inspect and understand application
-  issues.
-author: modelcontextprotocol
-url: https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sentry
-category: developer-tools
+  Official Sentry MCP server for inspecting issues and stack traces, searching
+  events, analyzing release health, and invoking Seer AI root-cause analysis
+  directly from your editor.
+author: Sentry
+url: https://github.com/getsentry/sentry-mcp
+homepage: https://mcp.sentry.dev
+license: FSL-1.1-Apache-2.0
+version: 4.8.0
+category: monitoring-and-security
 tags:
+  - sentry
   - error-tracking
+  - monitoring
   - debugging
-  - stacktraces
-  - issue-monitoring
-  - application-monitoring
+  - observability
+  - stack-traces
+capabilities:
+  - tools
 installations:
-  - name: Remote
+  - name: Remote (OAuth)
+    description: Connect to Sentry's official hosted Streamable HTTP MCP server using OAuth
     config: |-
       {
-          "url": "https://mcp.sentry.dev/mcp"
+        "url": "https://mcp.sentry.dev/mcp"
       }
+    prerequisites:
+      - Sentry account
     transports:
       - streamable-http
-  - name: UVX
+    auth: oauth
+    recommended: true
+  - name: NPX (Stdio)
+    description: Run Sentry's official MCP server locally with an access token (supports self-hosted Sentry)
     config: |-
       {
-        "command": "uvx",
-        "args": ["mcp-server-sentry", "--auth-token", "${SENTRY_AUTH_TOKEN}"]
+        "command": "npx",
+        "args": [
+          "-y",
+          "@sentry/mcp-server@latest",
+          "--access-token=${SENTRY_ACCESS_TOKEN}"
+        ]
       }
     prerequisites:
-      - Python and uv
+      - Node.js
+      - Sentry User Auth Token
     parameters:
-      - name: Sentry Auth Token
-        key: SENTRY_AUTH_TOKEN
-        placeholder: your_sentry_auth_token_here
+      - name: Sentry Access Token
+        key: SENTRY_ACCESS_TOKEN
+        description: Sentry User Auth Token with org:read, project:read, issue:read scopes
+        placeholder: sntryu_your_token
+        required: true
+        secret: true
     transports:
       - stdio
-  - name: Docker
-    config: |-
-      {
-        "command": "docker",
-        "args": ["run", "-i", "--rm", "mcp/sentry", "--auth-token", "${SENTRY_AUTH_TOKEN}"]
-      }
-    prerequisites:
-      - Docker
-    parameters:
-      - name: Sentry Auth Token
-        key: SENTRY_AUTH_TOKEN
-        placeholder: your_sentry_auth_token_here
-    transports:
-      - stdio
-  - name: Python
-    config: |-
-      {
-        "command": "python",
-        "args": ["-m", "mcp_server_sentry", "--auth-token", "${SENTRY_AUTH_TOKEN}"]
-      }
-    prerequisites:
-      - Python
-    parameters:
-      - name: Sentry Auth Token
-        key: SENTRY_AUTH_TOKEN
-        placeholder: your_sentry_auth_token_here
-    transports:
-      - stdio
-featured: false
+    auth: api-key
+status: active
+official: true
+featured: true
 verified: true

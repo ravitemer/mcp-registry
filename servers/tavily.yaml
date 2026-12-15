@@ -1,11 +1,13 @@
 id: tavily
 name: Tavily
 description: >-
-  Enables real-time web search and data extraction capabilities through Tavily's
-  API, providing AI assistants with filtered search results and intelligent
-  content extraction from web pages.
+  Enables real-time web search and data extraction capabilities through Tavily's API, providing AI
+  assistants with filtered search results and intelligent content extraction from web pages.
 author: tavily-ai
 url: https://github.com/tavily-ai/tavily-mcp
+homepage: https://tavily.com
+version: 0.2.15
+officialRegistryName: io.github.tavily-ai/tavily-mcp
 category: search-and-web
 tags:
   - web-search
@@ -29,8 +31,10 @@ installations:
       - name: Tavily API Key
         key: TAVILY_API_KEY
         placeholder: your_tavily_api_key_here
+        required: true
     transports:
       - stdio
+    recommended: true
   - name: Docker
     config: |-
       {
@@ -46,7 +50,11 @@ installations:
       - name: Tavily API Key
         key: TAVILY_API_KEY
         placeholder: your_tavily_api_key_here
+        required: true
     transports:
       - stdio
+status: active
+official: true
 featured: false
 verified: true
+sponsored: false

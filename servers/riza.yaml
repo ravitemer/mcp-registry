@@ -1,9 +1,8 @@
 id: riza
 name: Riza
 description: >-
-  Provides a secure code interpreter for executing LLM-generated code, with
-  features for creating, saving, managing, and executing code tools in an
-  isolated environment.
+  Provides a secure code interpreter for executing LLM-generated code, with features for creating,
+  saving, managing, and executing code tools in an isolated environment.
 author: riza-io
 url: https://github.com/riza-io/riza-mcp
 category: developer-tools
@@ -29,7 +28,12 @@ installations:
       - name: Riza API Key
         key: RIZA_API_KEY
         placeholder: your_riza_api_key
+        required: true
     transports:
       - stdio
+    recommended: true
+status: active
+official: true
 featured: false
 verified: false
+sponsored: false
