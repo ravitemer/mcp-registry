@@ -1,0 +1,33 @@
+id: autotouch
+name: Autotouch AI
+description: >-
+  Remote Streamable HTTP MCP server with OAuth for Autotouch AI — research B2B
+  accounts, find contacts, build Research Tables, manage tasks, review buying
+  signals, and run multichannel sales sequences directly from your AI client.
+author: Autotouch-AI
+url: https://github.com/Autotouch-AI/autotouch-mcp
+license: MIT
+category: productivity
+tags:
+  - sales
+  - b2b
+  - crm
+  - outbound
+  - prospecting
+  - lead-enrichment
+  - sequences
+  - remote-mcp
+installations:
+  - name: Remote (Streamable HTTP)
+    description: Connect to the hosted Autotouch MCP server via Streamable HTTP with OAuth (no local install or API key needed).
+    config: |-
+      {
+        "type": "streamable-http",
+        "url": "https://app.autotouch.ai/api/connected-apps/mcp"
+      }
+    prerequisites:
+      - Autotouch AI account (https://www.autotouch.ai)
+    transports:
+      - streamable-http
+featured: false
+verified: false
