@@ -4,6 +4,7 @@ description: Hand Rush a task and get the result back. A cloud agent does the wo
 author: Phoenix Horizon, Inc.
 url: https://github.com/phnx-labs/rush-mcp
 homepage: https://getrush.ai/docs/concepts/mcp-server/
+icon: https://getrush.ai/brand/phoenix-logo.png
 license: MIT
 version: 1.2.3
 officialRegistryName: so.phoenix/rush
@@ -48,7 +49,7 @@ installations:
       - streamable-http
     auth: api-key
 status: active
-official: false
+official: true
 featured: false
-verified: false
+verified: true
 sponsored: false

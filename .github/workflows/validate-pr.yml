@@ -51,6 +51,7 @@ jobs:
         run: |
           node scripts/pr-summary.js ${{ steps.changed.outputs.files }} > pr-scorecard.md
           cat pr-scorecard.md
+          cat pr-scorecard.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Post or update PR scorecard comment
         if: steps.changed.outputs.files != '' && github.event.pull_request.head.repo.full_name == github.repository || (steps.changed.outputs.files != '' && github.event_name == 'pull_request')
