@@ -1,0 +1,39 @@
+id: seobyagents
+name: SeoByAgents
+description: 'Hosted keyword, SERP, backlink and AI-visibility research for agents; paid data credits required.'
+author: seobyagents
+url: https://github.com/seobyagents/seobyagents
+homepage: https://seobyagents.com/docs
+version: 0.1.0
+officialRegistryName: com.seobyagents/seobyagents
+category: data-and-analytics
+tags:
+  - seo
+  - ai-visibility
+installations:
+  - name: Remote
+    description: Connect to the hosted Streamable HTTP MCP server with API credentials
+    config: |-
+      {
+        "url": "https://seobyagents.com/mcp",
+        "headers": {
+          "Authorization": "Bearer ${API_KEY}"
+        }
+      }
+    prerequisites:
+      - Activated SeoByAgents account with sufficient credits for paid tools
+    parameters:
+      - name: API Token
+        key: API_KEY
+        description: Your SeoByAgents API key (sba_live_...). Get a key at https://seobyagents.com
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: custom-header
+    recommended: true
+status: active
+official: false
+featured: false
+verified: false
+sponsored: false
