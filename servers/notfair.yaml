@@ -1,0 +1,38 @@
+id: notfair
+name: NotFair Google Ads
+description: >-
+  Google Ads MCP server connecting AI agents to a Google Ads account to diagnose CPA, ROAS,
+  search-term waste, and quality scores, and execute approved optimizations with a human-approval
+  gate.
+author: nowork-studio
+url: https://github.com/nowork-studio/notfair-plugin
+homepage: https://notfair.co
+license: Proprietary
+category: data-and-analytics
+tags:
+  - google-ads
+  - advertising
+  - marketing
+  - ppc
+  - analytics
+  - roas
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Hosted Streamable HTTP MCP server with OAuth sign-in via notfair.co
+    config: |-
+      {
+        "url": "https://notfair.co/api/mcp/google_ads"
+      }
+    prerequisites:
+      - NotFair & Google Ads account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

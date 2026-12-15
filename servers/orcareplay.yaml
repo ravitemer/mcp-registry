@@ -1,0 +1,43 @@
+id: orcareplay
+name: OrcaReplay
+description: >-
+  Exposes locally recorded coding-agent runs to your agent via MCP — list, inspect, checkpoint,
+  graph, replay, and diff recorded traces to diagnose failures.
+author: Continuum AI
+url: https://github.com/Continuum-AI-Corp/OrcaReplay
+license: Apache-2.0
+version: 0.5.0
+category: developer-tools
+tags:
+  - record-replay
+  - trace
+  - debugging
+  - agent-runs
+  - forensics
+  - coding-agent
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run OrcaReplay MCP server via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "orcareplay",
+          "mcp"
+        ]
+      }
+    prerequisites:
+      - Node.js >= 20
+      - Recorded run in project .orca directory
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

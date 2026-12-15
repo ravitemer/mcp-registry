@@ -1,0 +1,43 @@
+id: moltskin_browser
+name: Moltskin Browser
+description: >-
+  Control isolated local Chromium profiles, inspect pages, and capture screenshots for web
+  application testing with separate sessions per profile.
+author: yushui2022
+url: https://github.com/yushui2022/Moltskin-Browser
+license: MIT
+version: 1.0.4
+category: browser-automation
+tags:
+  - chromium
+  - browser-automation
+  - testing
+  - profiles
+  - screenshots
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run Moltskin MCP server via uvx alongside the local Moltskin browser service
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "--from",
+          "moltskin",
+          "moltskin-mcp"
+        ]
+      }
+    prerequisites:
+      - Python >= 3.11
+      - uv
+      - Running Moltskin browser service
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: false
+featured: false
+verified: true
+sponsored: false

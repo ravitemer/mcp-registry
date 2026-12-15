@@ -1,0 +1,39 @@
+id: nika
+name: Nika
+description: >-
+  Read-only oracle for the Nika AI workflow engine: validate .nika.yaml workflow DAGs, get fix
+  guidance, browse schemas, and estimate token costs before running.
+author: supernovae-st
+url: https://github.com/nika-open/nika
+license: Apache-2.0
+category: developer-tools
+tags:
+  - workflow
+  - yaml
+  - validation
+  - cost-estimation
+  - rust
+  - dag
+capabilities:
+  - tools
+installations:
+  - name: Binary (Homebrew)
+    description: Run Nika read-only MCP oracle after installing the nika binary
+    config: |-
+      {
+        "command": "nika",
+        "args": [
+          "mcp"
+        ]
+      }
+    prerequisites:
+      - brew install supernovae-st/tap/nika
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

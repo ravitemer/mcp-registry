@@ -1,0 +1,41 @@
+id: agent_qa
+name: Agent QA
+description: >-
+  Source-available QA harness for natural-language web and mobile regression testing, exposed
+  through a local stdio MCP server.
+author: Vostride
+url: https://github.com/vostride/agent-qa
+license: FSL-1.1-ALv2
+version: 0.3.15
+category: browser-automation
+tags:
+  - testing
+  - qa
+  - regression-testing
+  - browser-automation
+  - mobile-testing
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run Agent QA MCP server locally via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "agent-qa@latest",
+          "mcp"
+        ]
+      }
+    prerequisites:
+      - Node.js >= 24
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

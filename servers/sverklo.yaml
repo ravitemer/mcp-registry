@@ -1,0 +1,40 @@
+id: sverklo
+name: Sverklo
+description: >-
+  Local-first code intelligence MCP server providing symbol graphs, blast-radius analysis, file
+  dependency graphs, code audits, and git-SHA bi-temporal memory.
+author: sverklo
+url: https://github.com/sverklo/sverklo
+license: MIT
+version: 0.29.5
+category: developer-tools
+tags:
+  - code-intelligence
+  - code-search
+  - symbol-graph
+  - blast-radius
+  - tree-sitter
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run Sverklo locally via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "sverklo"
+        ]
+      }
+    prerequisites:
+      - Node.js >= 20
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

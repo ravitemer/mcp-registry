@@ -1,0 +1,38 @@
+id: latitude
+name: Latitude
+description: >-
+  Open-source LLM observability and evaluation platform. Read and manage your Latitude workspace —
+  projects, traces, spans, issues, annotations, scores, datasets, and monitors — directly from your
+  AI agent.
+author: Latitude
+url: https://github.com/latitude-dev/latitude-llm
+homepage: https://latitude.so
+license: MIT
+category: monitoring-and-security
+tags:
+  - latitude
+  - observability
+  - llm
+  - tracing
+  - evaluation
+  - monitoring
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect directly to Latitude hosted Streamable HTTP MCP server via OAuth
+    config: |-
+      {
+        "url": "https://api.latitude.so/v1/mcp"
+      }
+    prerequisites:
+      - Latitude account (https://console.latitude.so)
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

@@ -1,0 +1,50 @@
+id: webrouter
+name: WebRouter
+description: >-
+  Search public web sources without an API key and extract clean Markdown from selected results
+  using the same local MCP server.
+author: Nimbleway
+url: https://github.com/Nimbleway/webrouter
+license: Apache-2.0
+version: 0.18.0
+category: search-and-web
+tags:
+  - web-search
+  - markdown
+  - extraction
+  - research
+  - no-api-key
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run WebRouter MCP locally via uvx with zero API key required
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "--from",
+          "webrouter",
+          "--with",
+          "mcp>=2.2,<3",
+          "--with",
+          "python-dotenv",
+          "web-router-mcp"
+        ],
+        "env": {
+          "WEB_ROUTER_MCP_TOOLS": "search,extract",
+          "WEB_ROUTER_MCP_LOAD_ENV": "off"
+        }
+      }
+    prerequisites:
+      - Python >= 3.11
+      - uv
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: true
+sponsored: false

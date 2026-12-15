@@ -1,0 +1,40 @@
+id: oh_my_android
+name: Oh My Android
+description: >-
+  Native macOS app for the Android Emulator with a built-in 18-tool MCP server to screenshot
+  emulators in dp, inspect UI trees, tap/type, read logcat, and query app databases.
+author: ateymoori
+url: https://github.com/ateymoori/oh-my-android
+license: MIT
+category: developer-tools
+tags:
+  - android
+  - android-emulator
+  - adb
+  - macos
+  - mobile
+  - testing
+capabilities:
+  - tools
+installations:
+  - name: Homebrew
+    description: Run ohmyandroid-mcp after installing Oh My Android via Homebrew Cask
+    config: |-
+      {
+        "command": "ohmyandroid-mcp"
+      }
+    prerequisites:
+      - macOS (Apple Silicon)
+      - brew install --cask ateymoori/tap/oh-my-android
+      - Android SDK
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+    platforms:
+      - macos
+status: active
+official: false
+featured: false
+verified: true
+sponsored: false
