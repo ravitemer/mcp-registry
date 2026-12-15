@@ -1,0 +1,54 @@
+id: rush
+name: Rush
+description: Hand Rush a task and get the result back. A cloud agent does the work and returns a pull request with checks for code, or a report, files or an answer. Tools start a run, wait for it, reply to it, stop it and read its result.
+author: Phoenix Horizon, Inc.
+url: https://github.com/phnx-labs/rush-mcp
+homepage: https://getrush.ai/docs/concepts/mcp-server/
+license: MIT
+version: 1.2.3
+officialRegistryName: so.phoenix/rush
+category: developer-tools
+tags:
+  - agents
+  - cloud
+  - pull-requests
+  - code-review
+  - automation
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the hosted Streamable HTTP MCP server and sign in to Rush in the browser
+    config: |-
+      {
+        "url": "https://api.phoenix.so/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: Remote (API key)
+    description: Connect to the hosted Streamable HTTP MCP server with a Rush API key from the console's Developers page
+    config: |-
+      {
+        "url": "https://api.phoenix.so/mcp",
+        "headers": {
+          "Authorization": "Bearer ${RUSH_API_KEY}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: Rush API key
+        key: RUSH_API_KEY
+        description: An API key (rk_live_...) from cloud.getrush.ai, Developers page
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: api-key
+status: active
+official: false
+featured: false
+verified: false
+sponsored: false
