@@ -4,7 +4,7 @@ description: >-
   Official AWS Labs MCP server for AWS Terraform workflows, AWS/AWSCC provider docs, Checkov
   security scans, and module guidance.
 author: AWS Labs
-url: https://github.com/awslabs/mcp/tree/main/src/terraform-mcp-server
+url: https://github.com/awslabs/mcp
 homepage: https://awslabs.github.io/mcp/
 license: Apache-2.0
 version: 1.0.18

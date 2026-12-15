@@ -69,23 +69,6 @@ installations:
         required: true
     transports:
       - stdio
-  - name: Remote
-    config: |-
-      {
-        "type": "sse",
-        "url": "https://actors-mcp-server.apify.actor/sse",
-        "env": {
-          "APIFY_TOKEN": "${APIFY_TOKEN}"
-        }
-      }
-    prerequisites: []
-    parameters:
-      - name: Apify API Token
-        key: APIFY_TOKEN
-        placeholder: your_apify_api_token
-        required: true
-    transports:
-      - sse
 status: active
 official: true
 featured: false

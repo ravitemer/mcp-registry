@@ -2,7 +2,7 @@ id: posthog
 name: PostHog
 description: Query analytics, manage feature flags and experiments, and investigate errors in PostHog.
 author: PostHog
-url: https://github.com/PostHog/posthog/tree/main/services/mcp
+url: https://github.com/PostHog/posthog
 homepage: https://posthog.com/docs/model-context-protocol
 icon: https://brand.posthog.com/logo/posthog-logomark-square.svg
 version: 1.0.0

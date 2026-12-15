@@ -1,0 +1,32 @@
+name: Report a Broken or Outdated Server
+description: Let us know if a server's install command, package, or remote URL is broken or archived.
+title: "[Broken Server]: "
+labels: ["bug", "broken-server"]
+body:
+  - type: input
+    id: server_id
+    attributes:
+      label: Server ID
+      description: The ID from servers/<id>.yaml
+      placeholder: e.g., sentry
+    validations:
+      required: true
+  - type: dropdown
+    id: problem_type
+    attributes:
+      label: What is wrong?
+      options:
+        - Package or command fails to start
+        - Remote URL is dead / changed
+        - Repository is archived or deprecated
+        - Official replacement now exists
+        - Wrong parameters or env variables
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details & suggested fix
+      placeholder: Paste any error message or link to the updated docs/package.
+    validations:
+      required: true

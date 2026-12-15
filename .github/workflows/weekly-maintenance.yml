@@ -1,0 +1,56 @@
+name: Weekly Upstream Sync & Health Check
+
+on:
+  schedule:
+    # Run every Monday at 07:00 UTC
+    - cron: '0 7 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync-and-check:
+    name: Sync Official Registry & Check Server Health
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Sync linked servers with Official MCP Registry
+        run: npm run sync -- --write
+
+      - name: Run tests, validation, and build
+        run: npm run all
+
+      - name: Run health checks across catalog
+        id: health
+        continue-on-error: true
+        run: |
+          npm run check-health | tee health-report.txt
+
+      - name: Open PR if official metadata updates were found
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: chore/weekly-official-sync
+          delete-branch: true
+          commit-message: "chore: sync server metadata from Official MCP Registry"
+          title: "chore: weekly Official MCP Registry sync"
+          body: |
+            Automated weekly sync with `https://registry.modelcontextprotocol.io/v0.1`.
+
+            - Updates `version`, missing `icon`, and missing `homepage` fields for linked servers.
+            - Curated descriptions, categories, tags, and `featured` flags are preserved untouched.
+
+            Review the diff and merge if everything looks good!
+          labels: automated,sync

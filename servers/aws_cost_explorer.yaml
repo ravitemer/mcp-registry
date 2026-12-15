@@ -4,7 +4,7 @@ description: >-
   Official AWS Labs MCP server for analyzing AWS spend, forecasting cloud costs, comparing usage
   periods, and investigating bill anomalies.
 author: AWS Labs
-url: https://github.com/awslabs/mcp/tree/main/src/cost-explorer-mcp-server
+url: https://github.com/awslabs/mcp
 homepage: https://awslabs.github.io/mcp/
 license: Apache-2.0
 version: 0.0.21

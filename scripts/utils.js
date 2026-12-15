@@ -97,7 +97,13 @@ export function extractNpmPackage(configStr) {
     const cfg = JSON.parse(configStr);
     if (!cfg.command || !Array.isArray(cfg.args)) return null;
     const cmd = cfg.command.toLowerCase();
-    if (cmd !== 'npx' && cmd !== 'npx.cmd' && cmd !== 'cmd') return null;
+    if (cmd === 'cmd' || cmd === 'cmd.exe') {
+      if (!cfg.args.some((a) => typeof a === 'string' && a.toLowerCase() === 'npx')) {
+        return null;
+      }
+    } else if (cmd !== 'npx' && cmd !== 'npx.cmd') {
+      return null;
+    }
     for (const arg of cfg.args) {
       if (typeof arg !== 'string') continue;
       if (arg === '/c' || arg === 'npx' || arg === '-y' || arg === '--yes' || arg === '-p' || arg === '--package') continue;

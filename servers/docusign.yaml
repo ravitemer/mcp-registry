@@ -4,7 +4,7 @@ description: >-
   Official DocuSign MCP server for creating envelopes, sending agreements for signature, checking
   signing status, and managing templates.
 author: DocuSign
-url: https://developers.docusign.com/docs/mcp-server/
+url: https://developers.docusign.com/
 homepage: https://www.docusign.com
 category: research-and-docs
 tags:

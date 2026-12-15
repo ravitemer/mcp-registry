@@ -4,7 +4,7 @@ description: >-
   Official Pulumi MCP server for querying cloud resource schemas, previewing infrastructure changes,
   and running Pulumi IaC operations.
 author: Pulumi
-url: https://github.com/pulumi/mcp-server
+url: https://github.com/pulumi/pulumi
 homepage: https://www.pulumi.com
 license: Apache-2.0
 version: 0.2.0

@@ -1,0 +1,32 @@
+name: Request an MCP Server
+description: Suggest an official or popular community MCP server to add to the registry.
+title: "[Server Request]: "
+labels: ["server-request"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Server Name
+      placeholder: e.g., Linear, Notion, DuckDB
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Repository or Documentation URL
+      placeholder: https://github.com/org/mcp-server
+    validations:
+      required: true
+  - type: input
+    id: official_registry
+    attributes:
+      label: Official MCP Registry Name (optional)
+      description: If listed on registry.modelcontextprotocol.io, paste its reverse-DNS name
+      placeholder: e.g., com.supabase/mcp
+  - type: textarea
+    id: details
+    attributes:
+      label: Why should this server be added?
+      description: Share installation details (NPX / UVX / Docker / Remote URL) and why it's useful.
+    validations:
+      required: true

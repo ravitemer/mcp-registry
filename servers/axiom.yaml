@@ -4,7 +4,7 @@ description: >-
   List datasets, schemas, run APL queries, and use prompts for exploration, anomalies, and
   monitoring.
 author: Axiom
-url: https://github.com/axiomhq/mcp/tree/main/apps/mcp
+url: https://github.com/axiomhq/axiom-mcp
 homepage: https://axiom.co
 version: 1.0.0
 officialRegistryName: co.axiom/mcp

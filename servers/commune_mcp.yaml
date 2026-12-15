@@ -5,7 +5,7 @@ description: >-
   manage threads across concurrent conversations, use custom sending domains, handle attachments,
   run structured extraction on inbound mail, and send/receive SMS — all from a single MCP server.
 author: commune-sh
-url: https://github.com/commune-sh/commune-mcp
+url: https://commune.sh
 category: communication
 tags:
   - email

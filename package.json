@@ -12,6 +12,8 @@
     "sync": "node scripts/sync-official.js sync",
     "import": "node scripts/sync-official.js import",
     "new-server": "node scripts/scaffold.js",
+    "check-health": "node scripts/check-health.js",
+    "smoke-test": "node scripts/smoke-test.js",
     "all": "npm run test && npm run validate && npm run build"
   },
   "keywords": [],

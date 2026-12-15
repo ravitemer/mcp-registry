@@ -4,7 +4,7 @@ description: >-
   Official AWS Labs MCP server for AWS Cloud Development Kit (CDK) best practices, CDK Nag security
   rules, and Solutions Constructs.
 author: AWS Labs
-url: https://github.com/awslabs/mcp/tree/main/src/cdk-mcp-server
+url: https://github.com/awslabs/mcp
 homepage: https://awslabs.github.io/mcp/
 license: Apache-2.0
 version: 1.0.15

@@ -4,7 +4,7 @@ description: >-
   Official AWS Labs Core MCP server providing AWS architecture planning, prompt understanding, and
   orchestration across AWS Labs MCP servers.
 author: AWS Labs
-url: https://github.com/awslabs/mcp/tree/main/src/core-mcp-server
+url: https://github.com/awslabs/mcp
 homepage: https://awslabs.github.io/mcp/
 license: Apache-2.0
 version: 1.0.27

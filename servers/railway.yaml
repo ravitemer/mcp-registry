@@ -2,7 +2,7 @@ id: railway
 name: Railway
 description: Develop, manage, and debug Railway projects, services, and deployments from within agents.
 author: Railway
-url: https://github.com/railwayapp/mono/tree/main/packages/backboard/src/handlers/http/routes/mcp
+url: https://docs.railway.com/
 homepage: https://railway.com
 version: 1.0.0
 officialRegistryName: com.railway/mcp

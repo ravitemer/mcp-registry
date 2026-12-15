@@ -4,7 +4,7 @@ description: >-
   Official Asana MCP server for searching tasks, projects, and portfolios, updating work status, and
   managing team workflows via OAuth.
 author: Asana
-url: https://developers.asana.com/docs/using-asanas-model-context-protocol-mcp-server
+url: https://developers.asana.com/docs/mcp-server
 homepage: https://asana.com
 category: productivity
 tags:
