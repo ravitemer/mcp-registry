@@ -9,14 +9,16 @@ Thank you for helping grow a **high-signal, curated, trustworthy** Model Context
 This registry is intentionally **curated** — we prioritize reliability and real developer/user value over raw server count. Before opening a PR, please check that your server meets these guidelines:
 
 ### What We Accept
-1. **Official first-party vendor servers** (hosted remote Streamable HTTP or official `npm` / `PyPI` / `OCI` packages published by the service owner — ideally published in the [Official MCP Registry](https://registry.modelcontextprotocol.io)).
+1. **Established official vendor servers** — First-party hosted Streamable HTTP endpoints or official `npm` / `PyPI` / `OCI` packages from widely used developer platforms and software services (ideally also DNS-verified in the [Official MCP Registry](https://registry.modelcontextprotocol.io)).
 2. **High-quality open-source community servers** that:
-   - Have a public, active source repository (e.g., GitHub) with clear documentation and a valid license.
-   - Install cleanly via a real published package (`npx`, `uvx`, `docker`) or a stable remote Streamable HTTP endpoint.
+   - Publish actual open-source server code (not just a thin docs/client repo pointing to a closed-source paid backend) under a clear open-source license.
+   - Install cleanly via a real published package (`npx`, `uvx`, `docker`, or Homebrew) or an open, free-to-use remote endpoint.
+   - Show real community traction and active maintenance (as a general rule of thumb, **25+ GitHub stars** or clear demand from `mcphub.nvim` / MCP users).
    - Provide genuine, distinct functionality not already superseded by an official vendor server.
 
 ### What We Decline
-- Promotional/SEO directories, affiliate wrappers, thin proxies, or unverified closed-source endpoints with no clear ownership or traction.
+- Brand-new or early-stage **closed-source / paid-credits SaaS** endpoints without established adoption — registering a domain on `registry.modelcontextprotocol.io` verifies ownership, not eligibility for this curated catalog.
+- Promotional/SEO directories, backlink/ad-buying services, lead-gen/affiliate wrappers, thin proxies, or automated AI PR-submission campaigns.
 - Duplicate wrappers of an existing official server unless they provide a meaningfully different capability (e.g., local self-hosted stdio mode when the vendor only offers cloud OAuth).
 - Submissions with hardcoded secrets, broken packages, or fake/placeholder URLs.
 
