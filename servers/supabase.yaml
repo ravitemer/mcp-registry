@@ -7,7 +7,6 @@ description: >-
 author: Supabase
 url: https://github.com/supabase/mcp/tree/main/packages/mcp-server-supabase
 homepage: https://supabase.com/mcp
-icon: https://supabase.com/favicon/favicon-196x196.png
 license: Apache-2.0
 version: 0.21.0
 officialRegistryName: com.supabase/mcp

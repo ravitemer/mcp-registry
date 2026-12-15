@@ -1,81 +1,533 @@
 {
-  "version": "1.0.0",
-  "lastUpdated": 1797295257,
+  "version": "1.1.0",
+  "lastUpdated": 1797357447,
   "servers": {
-    "filesystem": {
-      "stars": 92870,
-      "lastCommit": 1797152897,
-      "updatedAt": 1797295257
-    },
-    "github": {
-      "stars": 35276,
-      "lastCommit": 1797274204,
-      "updatedAt": 1797295257
-    },
-    "context7": {
-      "stars": 66419,
-      "lastCommit": 1797270119,
-      "updatedAt": 1797295257
-    },
-    "sequentialthinking": {
-      "stars": 92870,
-      "lastCommit": 1797152897,
-      "updatedAt": 1797295257
+    "angular_cli": {
+      "stars": 27021,
+      "lastCommit": 1797355339,
+      "repoArchived": false,
+      "license": "MIT",
+      "updatedAt": 1797357447,
+      "npmDownloads": 8294390
     },
     "apify": {
-      "stars": 20851,
+      "stars": 20975,
       "lastCommit": 1797254951,
-      "updatedAt": 1797295257
+      "updatedAt": 1797357447,
+      "repoArchived": false,
+      "license": "MIT",
+      "npmDownloads": 28035
+    },
+    "arxiv": {
+      "stars": 3342,
+      "lastCommit": 1797032927,
+      "repoArchived": false,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447
+    },
+    "atlassian": {
+      "stars": 1217,
+      "lastCommit": 1796168983,
+      "repoArchived": false,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447
+    },
+    "auth0": {
+      "stars": 126,
+      "lastCommit": 1797352585,
+      "repoArchived": false,
+      "license": "MIT",
+      "updatedAt": 1797357447,
+      "npmDownloads": 8935
+    },
+    "aws_api": {
+      "stars": 10032,
+      "lastCommit": 1797293186,
+      "repoArchived": false,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447
+    },
+    "aws_bedrock_kb": {
+      "stars": 10032,
+      "lastCommit": 1797293186,
+      "repoArchived": false,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447
+    },
+    "aws_cdk": {
+      "stars": 10032,
+      "lastCommit": 1797293186,
+      "repoArchived": false,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447
+    },
+    "aws_cloudwatch": {
+      "stars": 10032,
+      "lastCommit": 1797293186,
+      "repoArchived": false,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447
+    },
+    "aws_core": {
+      "stars": 10032,
+      "lastCommit": 1797293186,
+      "repoArchived": false,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447
+    },
+    "aws_cost_explorer": {
+      "stars": 10032,
+      "lastCommit": 1797293186,
+      "repoArchived": false,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447
+    },
+    "aws_docs": {
+      "stars": 10032,
+      "lastCommit": 1797293186,
+      "updatedAt": 1797357447,
+      "repoArchived": false,
+      "license": "Apache-2.0"
+    },
+    "aws_dynamodb": {
+      "stars": 10032,
+      "lastCommit": 1797293186,
+      "repoArchived": false,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447
+    },
+    "aws_eks": {
+      "stars": 10032,
+      "lastCommit": 1797293186,
+      "repoArchived": false,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447
     },
     "aws_kb_retrieval_server": {
       "stars": 305,
       "lastCommit": 1748455032,
-      "updatedAt": 1797295257
+      "updatedAt": 1797357447,
+      "repoArchived": true,
+      "license": "MIT",
+      "npmDownloads": 131
+    },
+    "aws_lambda": {
+      "stars": 10032,
+      "lastCommit": 1797293186,
+      "repoArchived": false,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447
+    },
+    "aws_postgres": {
+      "stars": 10032,
+      "lastCommit": 1797293186,
+      "repoArchived": false,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447
+    },
+    "aws_terraform": {
+      "stars": 10032,
+      "lastCommit": 1797293186,
+      "repoArchived": false,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447
+    },
+    "axiom": {
+      "stars": 60,
+      "lastCommit": 1763605627,
+      "repoArchived": true,
+      "license": "MIT",
+      "updatedAt": 1797357447
+    },
+    "azure": {
+      "stars": 3942,
+      "lastCommit": 1797355222,
+      "repoArchived": false,
+      "license": "MIT",
+      "updatedAt": 1797357447,
+      "npmDownloads": 269400
+    },
+    "bgpt": {
+      "stars": 43,
+      "lastCommit": 1783370179,
+      "updatedAt": 1785054311
+    },
+    "blender": {
+      "stars": 39224,
+      "lastCommit": 1797357011,
+      "updatedAt": 1797357447,
+      "repoArchived": false,
+      "license": "GPL-3.0"
     },
     "brave_search": {
-      "stars": 305,
-      "lastCommit": 1748455032,
-      "updatedAt": 1797295257
+      "stars": 1636,
+      "lastCommit": 1797301745,
+      "updatedAt": 1797357447,
+      "repoArchived": false,
+      "license": "MIT",
+      "npmDownloads": 33358
+    },
+    "brightdata": {
+      "stars": 2805,
+      "lastCommit": 1797314600,
+      "repoArchived": false,
+      "license": "MIT",
+      "updatedAt": 1797357447,
+      "npmDownloads": 18232
+    },
+    "browser_tools": {
+      "stars": 7347,
+      "lastCommit": 1793214379,
+      "updatedAt": 1797357447,
+      "repoArchived": false,
+      "license": "MIT",
+      "npmDownloads": 4746
     },
     "browserbase": {
       "stars": 3397,
       "lastCommit": 1784584094,
-      "updatedAt": 1797295257
+      "updatedAt": 1797357447,
+      "repoArchived": true,
+      "license": "Apache-2.0",
+      "npmDownloads": 1062
+    },
+    "buildkite": {
+      "stars": 57,
+      "lastCommit": 1797321470,
+      "repoArchived": false,
+      "license": "MIT",
+      "updatedAt": 1797357447
+    },
+    "chroma": {
+      "stars": 605,
+      "lastCommit": 1758140413,
+      "repoArchived": false,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447
+    },
+    "chrome_devtools": {
+      "stars": 63726,
+      "lastCommit": 1797352274,
+      "repoArchived": false,
+      "license": "BSD-3-Clause",
+      "updatedAt": 1797357447,
+      "npmDownloads": 3647838
+    },
+    "clickhouse": {
+      "stars": 931,
+      "lastCommit": 1797006530,
+      "repoArchived": false,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447
+    },
+    "cloudflare": {
+      "stars": 4539,
+      "lastCommit": 1792682476,
+      "repoArchived": false,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447
+    },
+    "cloudinary": {
+      "stars": 0,
+      "lastCommit": 1797186222,
+      "repoArchived": false,
+      "license": "MIT",
+      "updatedAt": 1797357447,
+      "npmDownloads": 2001
+    },
+    "composio": {
+      "stars": 4,
+      "lastCommit": 1783717957,
+      "repoArchived": false,
+      "updatedAt": 1797357447
+    },
+    "contentful": {
+      "stars": 63,
+      "lastCommit": 1797300554,
+      "repoArchived": false,
+      "license": "MIT",
+      "updatedAt": 1797357447,
+      "npmDownloads": 7761
+    },
+    "context7": {
+      "stars": 66456,
+      "lastCommit": 1797356511,
+      "updatedAt": 1797357447,
+      "repoArchived": false,
+      "license": "MIT",
+      "npmDownloads": 1206728
+    },
+    "dbhub": {
+      "stars": 4146,
+      "lastCommit": 1797344061,
+      "repoArchived": false,
+      "license": "MIT",
+      "updatedAt": 1797357447,
+      "npmDownloads": 773163
+    },
+    "dbt": {
+      "stars": 626,
+      "lastCommit": 1796843154,
+      "repoArchived": false,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447
+    },
+    "desktop_commander": {
+      "stars": 10617,
+      "lastCommit": 1797261160,
+      "repoArchived": false,
+      "license": "MIT",
+      "updatedAt": 1797357447,
+      "npmDownloads": 1057553
+    },
+    "digitalocean": {
+      "stars": 143,
+      "lastCommit": 1797336665,
+      "repoArchived": false,
+      "license": "MIT",
+      "updatedAt": 1797357447
+    },
+    "docker": {
+      "stars": 763,
+      "lastCommit": 1786085169,
+      "repoArchived": false,
+      "license": "GPL-3.0",
+      "updatedAt": 1797357447
+    },
+    "elasticsearch": {
+      "stars": 748,
+      "lastCommit": 1797277706,
+      "repoArchived": false,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447,
+      "npmDownloads": 4911
+    },
+    "elevenlabs": {
+      "stars": 13,
+      "lastCommit": 1797343127,
+      "repoArchived": false,
+      "updatedAt": 1797357447
+    },
+    "esignatures": {
+      "stars": 40,
+      "lastCommit": 1794919005,
+      "updatedAt": 1797357447,
+      "repoArchived": false,
+      "license": "MIT"
+    },
+    "everything": {
+      "stars": 92912,
+      "lastCommit": 1797152897,
+      "repoArchived": false,
+      "updatedAt": 1797357447,
+      "npmDownloads": 312226
+    },
+    "exa": {
+      "stars": 5335,
+      "lastCommit": 1797137632,
+      "repoArchived": false,
+      "license": "MIT",
+      "updatedAt": 1797357447
+    },
+    "fetch": {
+      "stars": 92912,
+      "lastCommit": 1797152897,
+      "updatedAt": 1797357447,
+      "repoArchived": false
+    },
+    "figma": {
+      "stars": 2633,
+      "lastCommit": 1797348384,
+      "updatedAt": 1797357447,
+      "repoArchived": false
+    },
+    "figma_context": {
+      "stars": 16442,
+      "lastCommit": 1796711442,
+      "repoArchived": false,
+      "license": "MIT",
+      "updatedAt": 1797357447,
+      "npmDownloads": 143500
+    },
+    "filesystem": {
+      "stars": 92912,
+      "lastCommit": 1797152897,
+      "updatedAt": 1797357447,
+      "repoArchived": false,
+      "npmDownloads": 1398669
+    },
+    "firebase": {
+      "stars": 4504,
+      "lastCommit": 1797356773,
+      "repoArchived": false,
+      "license": "MIT",
+      "updatedAt": 1797357447,
+      "npmDownloads": 5707071
+    },
+    "firecrawl": {
+      "stars": 8068,
+      "lastCommit": 1797352633,
+      "updatedAt": 1797357447,
+      "repoArchived": false,
+      "license": "MIT",
+      "npmDownloads": 159873
     },
     "git": {
-      "stars": 92870,
+      "stars": 92912,
       "lastCommit": 1797152897,
-      "updatedAt": 1797295257
+      "updatedAt": 1797357447,
+      "repoArchived": false,
+      "npmDownloads": 698277
+    },
+    "github": {
+      "stars": 35300,
+      "lastCommit": 1797274204,
+      "updatedAt": 1797357447,
+      "repoArchived": false,
+      "license": "MIT"
     },
     "gitlab": {
       "stars": 305,
       "lastCommit": 1748455032,
       "updatedAt": 1797295257
     },
+    "glean": {
+      "stars": 166,
+      "lastCommit": 1776444919,
+      "repoArchived": false,
+      "license": "MIT",
+      "updatedAt": 1797357447
+    },
+    "google_genai_toolbox": {
+      "stars": 17260,
+      "lastCommit": 1797357321,
+      "repoArchived": false,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447
+    },
+    "google_maps_code_assist": {
+      "stars": 104,
+      "lastCommit": 1787062987,
+      "repoArchived": true,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447,
+      "npmDownloads": 1127
+    },
+    "grafana": {
+      "stars": 3784,
+      "lastCommit": 1797357383,
+      "repoArchived": false,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447
+    },
+    "heroku": {
+      "stars": 83,
+      "lastCommit": 1797288134,
+      "repoArchived": false,
+      "license": "Apache-2.0",
+      "updatedAt": 1797357447,
+      "npmDownloads": 10988
+    },
+    "hubspot": {
+      "npmDownloads": 66477
+    },
+    "intodns_mcp": {
+      "stars": 2,
+      "lastCommit": 1793132362,
+      "updatedAt": 1797295257,
+      "npmDownloads": 285
+    },
+    "jetbrains": {
+      "npmDownloads": 750
+    },
+    "jina": {
+      "npmDownloads": 378
+    },
+    "kubernetes": {
+      "npmDownloads": 61549
+    },
+    "launchdarkly": {
+      "npmDownloads": 163654
+    },
+    "magic": {
+      "stars": 7034,
+      "lastCommit": 1796850543,
+      "updatedAt": 1797295257,
+      "npmDownloads": 14747
+    },
+    "mcp_remote": {
+      "npmDownloads": 2791100
+    },
     "memory": {
-      "stars": 92870,
+      "stars": 92912,
       "lastCommit": 1797152897,
+      "updatedAt": 1797357447,
+      "repoArchived": false,
+      "npmDownloads": 239898
+    },
+    "mongodb": {
+      "npmDownloads": 411604
+    },
+    "mux": {
+      "npmDownloads": 1462
+    },
+    "n8n": {
+      "npmDownloads": 40485
+    },
+    "netlify": {
+      "npmDownloads": 118371
+    },
+    "nextjs_devtools": {
+      "npmDownloads": 257418
+    },
+    "perplexity": {
+      "stars": 311,
+      "lastCommit": 1743096750,
+      "updatedAt": 1797295257,
+      "npmDownloads": 207220
+    },
+    "pinecone": {
+      "npmDownloads": 10939
+    },
+    "playwright": {
+      "stars": 41031,
+      "lastCommit": 1797244490,
       "updatedAt": 1797295257
     },
     "postgres": {
       "stars": 305,
       "lastCommit": 1748455032,
-      "updatedAt": 1797295257
+      "updatedAt": 1797357447,
+      "repoArchived": true,
+      "license": "MIT"
     },
     "puppeteer": {
       "stars": 305,
       "lastCommit": 1748455032,
-      "updatedAt": 1797295257
+      "updatedAt": 1797357447,
+      "repoArchived": true,
+      "license": "MIT"
     },
     "redis": {
       "stars": 305,
       "lastCommit": 1748455032,
       "updatedAt": 1797295257
     },
+    "riza": {
+      "stars": 13,
+      "lastCommit": 1734466929,
+      "updatedAt": 1797295257
+    },
     "sentry": {
       "stars": 305,
       "lastCommit": 1748455032,
       "updatedAt": 1797295257
+    },
+    "sequentialthinking": {
+      "stars": 92912,
+      "lastCommit": 1797152897,
+      "updatedAt": 1797357447,
+      "repoArchived": false
     },
     "slack": {
       "stars": 305,
@@ -85,11 +537,23 @@
     "sqlite": {
       "stars": 305,
       "lastCommit": 1748455032,
-      "updatedAt": 1797295257
+      "updatedAt": 1797357447,
+      "repoArchived": true,
+      "license": "MIT"
     },
     "stripe": {
       "stars": 2134,
       "lastCommit": 1797289615,
+      "updatedAt": 1797295257
+    },
+    "supabase": {
+      "stars": 837,
+      "lastCommit": 1787344039,
+      "updatedAt": 1797295257
+    },
+    "task_master": {
+      "stars": 28623,
+      "lastCommit": 1796170624,
       "updatedAt": 1797295257
     },
     "tavily": {
@@ -98,88 +562,14 @@
       "updatedAt": 1797295257
     },
     "time": {
-      "stars": 92870,
+      "stars": 92912,
       "lastCommit": 1797152897,
-      "updatedAt": 1797295257
-    },
-    "esignatures": {
-      "stars": 40,
-      "lastCommit": 1794919005,
-      "updatedAt": 1797295257
-    },
-    "riza": {
-      "stars": 13,
-      "lastCommit": 1734466929,
-      "updatedAt": 1797295257
-    },
-    "fetch": {
-      "stars": 92870,
-      "lastCommit": 1797152897,
-      "updatedAt": 1797295257
+      "updatedAt": 1797357447,
+      "repoArchived": false
     },
     "vapi": {
       "stars": 58,
       "lastCommit": 1797289240,
-      "updatedAt": 1797295257
-    },
-    "browser_tools": {
-      "stars": 7347,
-      "lastCommit": 1793214379,
-      "updatedAt": 1797295257
-    },
-    "figma": {
-      "stars": 16441,
-      "lastCommit": 1796711442,
-      "updatedAt": 1797295257
-    },
-    "firecrawl": {
-      "stars": 8063,
-      "lastCommit": 1797295040,
-      "updatedAt": 1797295257
-    },
-    "perplexity": {
-      "stars": 311,
-      "lastCommit": 1743096750,
-      "updatedAt": 1797295257
-    },
-    "playwright": {
-      "stars": 41031,
-      "lastCommit": 1797244490,
-      "updatedAt": 1797295257
-    },
-    "task_master": {
-      "stars": 28623,
-      "lastCommit": 1796170624,
-      "updatedAt": 1797295257
-    },
-    "aws_docs": {
-      "stars": 10026,
-      "lastCommit": 1797293186,
-      "updatedAt": 1797295257
-    },
-    "blender": {
-      "stars": 39035,
-      "lastCommit": 1797265977,
-      "updatedAt": 1797295257
-    },
-    "magic": {
-      "stars": 7034,
-      "lastCommit": 1796850543,
-      "updatedAt": 1797295257
-    },
-    "supabase": {
-      "stars": 837,
-      "lastCommit": 1787344039,
-      "updatedAt": 1797295257
-    },
-    "bgpt": {
-      "stars": 43,
-      "lastCommit": 1783370179,
-      "updatedAt": 1785054311
-    },
-    "intodns_mcp": {
-      "stars": 2,
-      "lastCommit": 1793132362,
       "updatedAt": 1797295257
     }
   }
