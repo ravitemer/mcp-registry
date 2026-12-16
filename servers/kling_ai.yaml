@@ -1,0 +1,31 @@
+id: kling_ai
+name: Kling AI
+description: >-
+  Official Kling AI (Global) remote OAuth 2.1 MCP server for text-to-video,
+  image-to-video, omni-reference, motion control, image generation and editing,
+  reusable Elements, and task status tracking.
+author: KLING AI Pte Ltd
+url: https://github.com/klingai-tech/claude-plugin
+license: MIT
+category: creative-media
+tags:
+  - video-generation
+  - image-generation
+  - text-to-video
+  - image-to-video
+  - motion-control
+  - creative
+installations:
+  - name: Remote (Streamable HTTP)
+    description: Connect to the official Global Kling AI OAuth 2.1 Streamable HTTP MCP endpoint.
+    config: |-
+      {
+        "type": "streamable-http",
+        "url": "https://kling.ai/mcp/plugin"
+      }
+    prerequisites:
+      - Global Kling AI account (kling.ai)
+    transports:
+      - streamable-http
+featured: false
+verified: false
