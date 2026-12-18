@@ -6,6 +6,9 @@
 
 A **curated, verified, multi-client Model Context Protocol (MCP) server registry** — synced with the [Official MCP Registry](https://registry.modelcontextprotocol.io) and powering the marketplace inside [**mcphub.nvim**](https://github.com/ravitemer/mcphub.nvim).
 
+<!-- corporate-feature:start -->
+<!-- corporate-feature:end -->
+
 - **Browse Interactive Catalog:** [ravitemer.github.io/mcp-registry](https://ravitemer.github.io/mcp-registry/)
 - **JSON Feed (mcphub.nvim & clients):** `https://ravitemer.github.io/mcp-registry/registry.json`
 - **Minified JSON Feed:** `https://ravitemer.github.io/mcp-registry/registry.min.json`
@@ -80,4 +83,4 @@ Please see [CONTRIBUTING.md](./CONTRIBUTING.md) for our listing criteria, canoni
 This registry and [**mcphub.nvim**](https://github.com/ravitemer/mcphub.nvim) are built and maintained independently in open source.
 
 - **Support development:** [Sponsor `@ravitemer` on GitHub Sponsors](https://github.com/sponsors/ravitemer)
-- **Featured / Sponsored Placement:** Interested in transparently labeled **Featured / Sponsored** placement on the registry and `mcphub.nvim`? Open an issue or reach out via GitHub Sponsors.
+- **For teams:** [Monthly sponsorships](https://ravitemer.github.io/mcphub.nvim/sponsor.html) fund registry maintenance. All servers follow the same listing and ranking criteria.
