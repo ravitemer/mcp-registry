@@ -45,6 +45,11 @@ jobs:
       - name: Validate servers
         run: npm run validate
 
+      - name: Stage public assets and fallback metadata before enrichment
+        run: |
+          mkdir -p dist
+          cp -R public/. dist/
+
       - name: Enrich metadata at deploy time (GitHub stars & npm downloads)
         run: npm run enrich -- --output dist/enrichment.json
         env:
@@ -55,14 +60,6 @@ jobs:
         run: npm run build
         env:
           ENRICHMENT_FILE: dist/enrichment.json
-
-      - name: Copy public assets to dist
-        run: |
-          cp -r public/* dist/
-          # Keep freshly generated enrichment.json if present
-          if [ -f dist/enrichment.json ]; then
-            echo "Using fresh deploy-time enrichment.json"
-          fi
 
       - name: Display deployment info
         run: |
