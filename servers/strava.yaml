@@ -1,0 +1,34 @@
+id: strava
+name: Strava
+description: >-
+  Official Strava MCP server to analyze, summarize, and explore your activities, routes, and
+  training data.
+author: Strava
+url: https://www.strava.com
+category: other
+tags:
+  - strava
+  - fitness
+  - running
+  - cycling
+  - activities
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.strava.com/mcp"
+      }
+    prerequisites:
+      - Strava account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

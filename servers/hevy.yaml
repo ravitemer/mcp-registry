@@ -1,0 +1,33 @@
+id: hevy
+name: Hevy
+description: >-
+  Official Hevy MCP server to review and plan your workouts, routines, and strength-training
+  history.
+author: Hevy
+url: https://www.hevyapp.com
+category: other
+tags:
+  - hevy
+  - fitness
+  - workouts
+  - strength-training
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.hevy.com/"
+      }
+    prerequisites:
+      - Hevy account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

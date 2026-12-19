@@ -1,0 +1,31 @@
+id: expedia
+name: Expedia
+description: Official Expedia MCP server to search flights and hotels with real-time prices and plan trips.
+author: Expedia Group
+url: https://www.expedia.com
+category: other
+tags:
+  - expedia
+  - travel
+  - flights
+  - hotels
+capabilities:
+  - tools
+installations:
+  - name: Remote
+    description: >-
+      Connect to the official hosted Streamable HTTP MCP server (your client handles sign-in if the
+      server asks for it)
+    config: |-
+      {
+        "url": "https://www.expedia.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

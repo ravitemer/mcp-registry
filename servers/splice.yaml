@@ -1,0 +1,31 @@
+id: splice
+name: Splice
+description: Official Splice MCP server to search and audition royalty-free samples and loops.
+author: Splice
+url: https://splice.com
+category: design-and-media
+tags:
+  - splice
+  - music
+  - samples
+  - audio
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.splice.com/mcp"
+      }
+    prerequisites:
+      - Splice account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

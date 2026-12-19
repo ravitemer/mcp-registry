@@ -1,0 +1,32 @@
+id: kiwi
+name: Kiwi.com
+description: >-
+  Official Kiwi.com MCP server to search flights, including virtual-interlining routes, and get
+  booking links. No account needed.
+author: Kiwi.com
+url: https://www.kiwi.com
+category: other
+tags:
+  - kiwi
+  - travel
+  - flights
+  - search
+capabilities:
+  - tools
+installations:
+  - name: Remote
+    description: Connect to the official hosted Streamable HTTP MCP server (no account or key needed)
+    config: |-
+      {
+        "url": "https://mcp.kiwi.com/"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

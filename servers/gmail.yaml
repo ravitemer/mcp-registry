@@ -1,0 +1,55 @@
+id: gmail
+name: Gmail
+description: >-
+  Official Google Workspace MCP server for Gmail: search and read threads, summarize, label, and
+  draft replies.
+author: Google
+url: https://developers.google.com/workspace/guides/configure-mcp-servers
+homepage: https://workspace.google.com
+category: communication
+tags:
+  - gmail
+  - google
+  - email
+  - google-workspace
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: >-
+      Connect to Google's hosted Workspace MCP server with your own OAuth client (sign in with your
+      Google account)
+    config: |-
+      {
+        "url": "https://gmailmcp.googleapis.com/mcp/v1",
+        "oauth": {
+          "clientId": "${GOOGLE_OAUTH_CLIENT_ID}",
+          "clientSecret": "${GOOGLE_OAUTH_CLIENT_SECRET}"
+        }
+      }
+    prerequisites:
+      - Google Cloud project with this MCP service and its product API enabled
+      - OAuth client ID and secret (Google does not support dynamic client registration)
+    parameters:
+      - name: Google OAuth Client ID
+        key: GOOGLE_OAUTH_CLIENT_ID
+        description: >-
+          OAuth client ID from Google Auth Platform > Clients, created with "Use this client for an
+          AI-powered agent"
+        required: true
+        placeholder: 1234567890-abc.apps.googleusercontent.com
+        secret: false
+      - name: Google OAuth Client Secret
+        key: GOOGLE_OAUTH_CLIENT_SECRET
+        description: Client secret for the OAuth client above
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,32 @@
+id: dice
+name: Dice
+description: Official Dice MCP server to search tech jobs on Dice.com.
+author: Dice
+url: https://www.dice.com
+officialRegistryName: io.github.DiceHoldingsInc/dice-mcp
+category: other
+tags:
+  - dice
+  - jobs
+  - tech-jobs
+  - careers
+capabilities:
+  - tools
+installations:
+  - name: Remote
+    description: >-
+      Connect to the official hosted Streamable HTTP MCP server (your client handles sign-in if the
+      server asks for it)
+    config: |-
+      {
+        "url": "https://mcp.dice.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false
