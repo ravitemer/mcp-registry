@@ -1,0 +1,31 @@
+id: kahoot
+name: Kahoot!
+description: Official Kahoot! MCP server to create quizzes and learning games from your content.
+author: Kahoot!
+url: https://kahoot.com
+category: other
+tags:
+  - kahoot
+  - education
+  - quizzes
+  - learning
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.kahoot.it/mcp"
+      }
+    prerequisites:
+      - Kahoot! account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

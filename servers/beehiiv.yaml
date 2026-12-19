@@ -1,0 +1,32 @@
+id: beehiiv
+name: beehiiv
+description: Official beehiiv MCP server to manage newsletters, posts, subscribers, and analytics.
+author: beehiiv
+url: https://www.beehiiv.com
+officialRegistryName: com.beehiiv/beehiiv
+category: communication
+tags:
+  - beehiiv
+  - newsletters
+  - email
+  - publishing
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.beehiiv.com/mcp"
+      }
+    prerequisites:
+      - beehiiv account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

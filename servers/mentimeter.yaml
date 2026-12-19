@@ -1,0 +1,31 @@
+id: mentimeter
+name: Mentimeter
+description: Official Mentimeter MCP server to create interactive presentations, polls, and quizzes.
+author: Mentimeter
+url: https://www.mentimeter.com
+category: productivity
+tags:
+  - mentimeter
+  - presentations
+  - polls
+  - quizzes
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://ai.mentimeter.com/api/mcp"
+      }
+    prerequisites:
+      - Mentimeter account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

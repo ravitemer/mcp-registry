@@ -1,0 +1,32 @@
+id: fiverr
+name: Fiverr
+description: Official Fiverr MCP server to find and hire freelancers for your projects.
+author: Fiverr
+url: https://www.fiverr.com
+officialRegistryName: com.fiverr/mcp
+category: productivity
+tags:
+  - fiverr
+  - freelancing
+  - hiring
+  - services
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.fiverr.com/mcp"
+      }
+    prerequisites:
+      - Fiverr account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

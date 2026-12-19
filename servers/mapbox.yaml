@@ -1,0 +1,70 @@
+id: mapbox
+name: Mapbox
+description: >-
+  Official Mapbox MCP server for geocoding, POI search, directions, isochrones, static maps, and
+  datasets.
+author: Mapbox
+url: https://github.com/mapbox/mcp-server
+homepage: https://www.mapbox.com
+license: MIT
+category: search-and-web
+tags:
+  - mapbox
+  - maps
+  - geocoding
+  - directions
+  - geospatial
+capabilities:
+  - tools
+installations:
+  - name: Remote (Access token)
+    description: Connect to the hosted Mapbox MCP server with a Mapbox access token
+    config: |-
+      {
+        "url": "https://mcp.mapbox.com/mcp",
+        "headers": {
+          "Authorization": "Bearer ${MAPBOX_ACCESS_TOKEN}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: Mapbox Access Token
+        key: MAPBOX_ACCESS_TOKEN
+        description: Access token from https://account.mapbox.com/access-tokens/
+        required: true
+        placeholder: pk.xxx
+        secret: true
+    transports:
+      - streamable-http
+    auth: custom-header
+    recommended: true
+  - name: NPX
+    description: Run the official Mapbox MCP server locally via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@mapbox/mcp-server"
+        ],
+        "env": {
+          "MAPBOX_ACCESS_TOKEN": "${MAPBOX_ACCESS_TOKEN}"
+        }
+      }
+    prerequisites:
+      - Node.js
+    parameters:
+      - name: Mapbox Access Token
+        key: MAPBOX_ACCESS_TOKEN
+        description: Access token from https://account.mapbox.com/access-tokens/
+        required: true
+        placeholder: pk.xxx
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

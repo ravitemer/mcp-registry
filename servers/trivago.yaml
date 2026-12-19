@@ -1,0 +1,32 @@
+id: trivago
+name: trivago
+description: Official trivago MCP server to find hotels and compare prices from multiple booking providers.
+author: trivago
+url: https://www.trivago.com
+officialRegistryName: com.trivago.mcp/mcp
+category: other
+tags:
+  - trivago
+  - travel
+  - hotels
+  - price-comparison
+capabilities:
+  - tools
+installations:
+  - name: Remote
+    description: >-
+      Connect to the official hosted Streamable HTTP MCP server (your client handles sign-in if the
+      server asks for it)
+    config: |-
+      {
+        "url": "https://mcp.trivago.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

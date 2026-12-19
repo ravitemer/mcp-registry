@@ -1,0 +1,35 @@
+id: typefully
+name: Typefully
+description: >-
+  Official Typefully MCP server to draft, schedule, and publish posts to X, LinkedIn, Threads, and
+  Bluesky.
+author: Typefully
+url: https://typefully.com
+officialRegistryName: com.typefully/mcp
+category: communication
+tags:
+  - typefully
+  - social-media
+  - scheduling
+  - x
+  - linkedin
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.typefully.com/mcp"
+      }
+    prerequisites:
+      - Typefully account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

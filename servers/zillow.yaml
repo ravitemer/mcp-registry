@@ -1,0 +1,33 @@
+id: zillow
+name: Zillow
+description: >-
+  Official Zillow MCP server to search homes and rentals, explore neighborhoods, and check
+  affordability.
+author: Zillow
+url: https://www.zillow.com
+category: other
+tags:
+  - zillow
+  - real-estate
+  - homes
+  - rentals
+capabilities:
+  - tools
+installations:
+  - name: Remote
+    description: >-
+      Connect to the official hosted Streamable HTTP MCP server (your client handles sign-in if the
+      server asks for it)
+    config: |-
+      {
+        "url": "https://mcp.zillow.com/api/v2"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

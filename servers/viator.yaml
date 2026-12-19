@@ -1,0 +1,31 @@
+id: viator
+name: Viator
+description: Official Viator MCP server to discover and compare tours, activities, and experiences worldwide.
+author: Viator
+url: https://www.viator.com
+category: other
+tags:
+  - viator
+  - travel
+  - tours
+  - activities
+capabilities:
+  - tools
+installations:
+  - name: Remote
+    description: >-
+      Connect to the official hosted Streamable HTTP MCP server (your client handles sign-in if the
+      server asks for it)
+    config: |-
+      {
+        "url": "https://exp-app-mcp.prod.ep.viator.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

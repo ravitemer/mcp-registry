@@ -1,0 +1,31 @@
+id: shutterstock
+name: Shutterstock
+description: Official Shutterstock MCP server to search and license stock images, video, and music.
+author: Shutterstock
+url: https://www.shutterstock.com
+category: design-and-media
+tags:
+  - shutterstock
+  - stock-photos
+  - images
+  - video
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://www.shutterstock.com/cciq/mcp"
+      }
+    prerequisites:
+      - Shutterstock account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,32 @@
+id: upwork
+name: Upwork
+description: Official Upwork MCP server to find talent and jobs and manage work on Upwork on your behalf.
+author: Upwork
+url: https://github.com/upwork-corp/upwork-mcp
+officialRegistryName: com.upwork.mcp/upwork-mcp
+category: productivity
+tags:
+  - upwork
+  - freelancing
+  - jobs
+  - hiring
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.upwork.com/mcp"
+      }
+    prerequisites:
+      - Upwork account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

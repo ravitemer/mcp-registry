@@ -1,0 +1,31 @@
+id: expensify
+name: Expensify
+description: Official Expensify MCP server to create, review, and submit expenses and reports.
+author: Expensify
+url: https://www.expensify.com
+category: finance-and-payments
+tags:
+  - expensify
+  - expenses
+  - receipts
+  - reports
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://www.expensify.com/mcp"
+      }
+    prerequisites:
+      - Expensify account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false
