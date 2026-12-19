@@ -1,0 +1,69 @@
+id: bulkpublish
+name: BulkPublish
+description: Schedule, cross-post, and analyze social media posts across 15 social networks from AI agents. Requires a BulkPublish account.
+author: BulkPublish
+url: https://github.com/azeemkafridi/bulkpublish-api/tree/main/mcp-server
+homepage: https://www.bulkpublish.com/integrations/mcp-server/
+icon: https://www.bulkpublish.com/favicon.svg
+version: 1.53.0
+officialRegistryName: io.github.azeemkafridi/bulkpublish
+category: communication
+tags:
+  - social-media
+  - publishing
+  - scheduling
+  - analytics
+installations:
+  - name: Remote
+    description: Connect to the hosted BulkPublish Streamable HTTP MCP server at mcp.bulkpublish.com (sign in with a BulkPublish account via OAuth)
+    config: |-
+      {
+        "url": "https://mcp.bulkpublish.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: NPX
+    description: Run locally with NPX (@bulkpublish/mcp-server)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@bulkpublish/mcp-server"
+        ],
+        "env": {
+          "BULKPUBLISH_API_KEY": "${BULKPUBLISH_API_KEY}",
+          "BULKPUBLISH_TOOL_PROFILE": "${BULKPUBLISH_TOOL_PROFILE}"
+        }
+      }
+    prerequisites:
+      - Node.js
+    parameters:
+      - name: Bulkpublish Api Key
+        key: BULKPUBLISH_API_KEY
+        description: >-
+          Your BulkPublish API key (starts with bp_). Create one at
+          https://app.bulkpublish.com/developer
+        required: true
+        secret: true
+      - name: Bulkpublish Tool Profile
+        key: BULKPUBLISH_TOOL_PROFILE
+        description: 'Tool set to expose: core, inbox, or full (default full)'
+        required: false
+        secret: false
+        default: full
+        choices:
+          - core
+          - inbox
+          - full
+    transports:
+      - stdio
+    auth: api-key
+status: active
+official: false
+featured: false
+verified: false
+sponsored: false
