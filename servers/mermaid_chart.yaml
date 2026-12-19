@@ -2,8 +2,7 @@ id: mermaid_chart
 name: Mermaid Chart
 description: Official Mermaid Chart MCP server that validates Mermaid syntax and renders diagrams as SVG.
 author: Mermaid Chart
-url: https://github.com/Mermaid-Chart/mermaid-mcp
-homepage: https://www.mermaidchart.com
+url: https://www.mermaidchart.com
 officialRegistryName: com.mermaidchart/mermaid-mcp
 category: design-and-media
 tags:
