@@ -1,0 +1,34 @@
+id: customer_io
+name: Customer.io
+description: >-
+  Official Customer.io MCP server to create automations, segments, and emails, analyze campaigns,
+  and manage customer data.
+author: Customer.io
+url: https://customer.io
+category: communication
+tags:
+  - customer-io
+  - email-marketing
+  - automation
+  - segments
+  - messaging
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.customer.io/mcp"
+      }
+    prerequisites:
+      - Customer.io account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

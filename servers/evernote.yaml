@@ -1,0 +1,32 @@
+id: evernote
+name: Evernote
+description: Official Evernote MCP server to search, read, create, edit, and organize notes and notebooks.
+author: Evernote
+url: https://evernote.com
+officialRegistryName: com.evernote/mcp
+category: productivity
+tags:
+  - evernote
+  - notes
+  - notebooks
+  - knowledge
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.evernote.com/mcp"
+      }
+    prerequisites:
+      - Evernote account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

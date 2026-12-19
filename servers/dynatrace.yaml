@@ -1,0 +1,51 @@
+id: dynatrace
+name: Dynatrace
+description: >-
+  Official Dynatrace MCP server to query observability data with DQL, investigate problems, and
+  analyze vulnerabilities.
+author: Dynatrace
+url: https://github.com/Dynatrace/dynatrace-for-ai
+homepage: https://docs.dynatrace.com/docs/shortlink/dynatrace-mcp-server
+officialRegistryName: io.github.Dynatrace/dynatrace-for-ai
+category: monitoring-and-security
+tags:
+  - dynatrace
+  - observability
+  - apm
+  - dql
+  - problems
+capabilities:
+  - tools
+installations:
+  - name: Remote (Platform token)
+    description: Connect to the MCP gateway in your Dynatrace environment with a platform token
+    config: |-
+      {
+        "url": "https://${DT_ENVIRONMENT_ID}.apps.dynatrace.com/platform-reserved/mcp-gateway/v0.1/servers/dynatrace-mcp/mcp",
+        "headers": {
+          "Authorization": "Bearer ${DT_PLATFORM_TOKEN}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: Environment ID
+        key: DT_ENVIRONMENT_ID
+        description: Your environment ID, e.g. abc12345 from https://abc12345.apps.dynatrace.com
+        required: true
+        placeholder: abc12345
+        secret: false
+      - name: Platform Token
+        key: DT_PLATFORM_TOKEN
+        description: Dynatrace platform token with MCP gateway scopes
+        required: true
+        placeholder: dt0s16.xxx
+        secret: true
+    transports:
+      - streamable-http
+    auth: custom-header
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

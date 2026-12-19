@@ -1,0 +1,61 @@
+id: rootly
+name: Rootly
+description: >-
+  Official Rootly MCP server for incident management, on-call scheduling, and AI-assisted incident
+  analysis.
+author: Rootly
+url: https://github.com/rootlyhq/rootly-mcp-server
+homepage: https://rootly.com
+license: Apache-2.0
+officialRegistryName: com.rootly/mcp-server
+category: monitoring-and-security
+tags:
+  - rootly
+  - incidents
+  - on-call
+  - sre
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.rootly.com/mcp"
+      }
+    prerequisites:
+      - Rootly account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: UVX
+    description: Run the Rootly MCP server locally with an API token
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "rootly-mcp-server"
+        ],
+        "env": {
+          "ROOTLY_API_TOKEN": "${ROOTLY_API_TOKEN}"
+        }
+      }
+    prerequisites:
+      - Python
+      - uv
+    parameters:
+      - name: Rootly API Token
+        key: ROOTLY_API_TOKEN
+        description: Your Rootly API token
+        required: true
+        placeholder: rootly_xxx
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

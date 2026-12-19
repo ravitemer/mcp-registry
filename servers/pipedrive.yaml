@@ -1,0 +1,33 @@
+id: pipedrive
+name: Pipedrive
+description: >-
+  Official Pipedrive MCP server to find deals, update records, and manage activities in your live
+  CRM data.
+author: Pipedrive
+url: https://pipedrive.com
+category: productivity
+tags:
+  - pipedrive
+  - crm
+  - sales
+  - deals
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.pipedrive.ai/mcp"
+      }
+    prerequisites:
+      - Pipedrive account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

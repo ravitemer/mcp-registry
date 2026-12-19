@@ -1,0 +1,34 @@
+id: box
+name: Box
+description: >-
+  Official Box remote MCP server for searching, reading, and working with enterprise content stored
+  in Box, including Box AI document Q&A.
+author: Box
+url: https://www.box.com
+category: productivity
+tags:
+  - box
+  - files
+  - documents
+  - enterprise-content
+  - storage
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.box.com/"
+      }
+    prerequisites:
+      - Box account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

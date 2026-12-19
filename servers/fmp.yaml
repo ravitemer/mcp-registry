@@ -1,0 +1,33 @@
+id: fmp
+name: Financial Modeling Prep
+description: >-
+  Official Financial Modeling Prep (FMP) MCP server for stock quotes, fundamentals, financial
+  statements, and market data.
+author: Financial Modeling Prep
+url: https://financialmodelingprep.com
+category: finance-and-payments
+tags:
+  - fmp
+  - stocks
+  - fundamentals
+  - market-data
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://financialmodelingprep.com/mcp"
+      }
+    prerequisites:
+      - Financial Modeling Prep account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

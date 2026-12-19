@@ -1,0 +1,35 @@
+id: ahrefs
+name: Ahrefs
+description: >-
+  Official Ahrefs MCP server for SEO and AI-search data: backlinks, keywords, rankings, and
+  competitor analysis.
+author: Ahrefs
+url: https://ahrefs.com
+officialRegistryName: com.ahrefs/mcp
+category: search-and-web
+tags:
+  - ahrefs
+  - seo
+  - backlinks
+  - keywords
+  - marketing
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://api.ahrefs.com/mcp/mcp"
+      }
+    prerequisites:
+      - Ahrefs account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

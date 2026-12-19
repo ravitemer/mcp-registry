@@ -1,0 +1,61 @@
+id: browserless
+name: Browserless
+description: >-
+  Official Browserless MCP server for hosted headless-browser automation, scraping, screenshots, and
+  PDFs.
+author: Browserless
+url: https://github.com/browserless/browserless-mcp
+homepage: https://docs.browserless.io/mcp/browserless-mcp-server/setup
+license: SSPL-1.0
+officialRegistryName: io.browserless/mcp
+category: browser-automation
+tags:
+  - browserless
+  - headless-chrome
+  - scraping
+  - screenshots
+  - pdf
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.browserless.io/mcp"
+      }
+    prerequisites:
+      - Browserless account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: NPX
+    description: Run the official Browserless MCP server locally via NPX with an API token
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@browserless.io/mcp"
+        ],
+        "env": {
+          "BROWSERLESS_TOKEN": "${BROWSERLESS_TOKEN}"
+        }
+      }
+    prerequisites:
+      - Node.js
+    parameters:
+      - name: Browserless Token
+        key: BROWSERLESS_TOKEN
+        description: Your Browserless API token
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

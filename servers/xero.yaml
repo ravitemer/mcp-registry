@@ -1,0 +1,31 @@
+id: xero
+name: Xero
+description: Official Xero MCP server to access invoices, contacts, accounts, and financial reports in Xero.
+author: Xero
+url: https://www.xero.com
+category: finance-and-payments
+tags:
+  - xero
+  - accounting
+  - invoices
+  - bookkeeping
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.xero.com/mcp"
+      }
+    prerequisites:
+      - Xero account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

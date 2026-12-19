@@ -1,0 +1,31 @@
+id: excalidraw
+name: Excalidraw
+description: Official Excalidraw MCP server for creating interactive hand-drawn style diagrams from chat.
+author: Excalidraw
+url: https://github.com/excalidraw
+homepage: https://excalidraw.com
+category: design-and-media
+tags:
+  - excalidraw
+  - diagrams
+  - whiteboard
+  - sketch
+capabilities:
+  - tools
+installations:
+  - name: Remote
+    description: Connect to the official hosted Streamable HTTP MCP server (no account or key needed)
+    config: |-
+      {
+        "url": "https://mcp.excalidraw.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

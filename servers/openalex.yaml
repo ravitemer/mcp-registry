@@ -1,0 +1,34 @@
+id: openalex
+name: OpenAlex
+description: >-
+  Official OpenAlex MCP server to search 250M+ scholarly works, authors, institutions, and citations
+  in the open research catalog.
+author: OurResearch
+url: https://openalex.org
+category: research-and-docs
+tags:
+  - openalex
+  - research
+  - papers
+  - citations
+  - open-science
+capabilities:
+  - tools
+installations:
+  - name: Remote
+    description: >-
+      Connect to the official hosted Streamable HTTP MCP server (your client handles sign-in if the
+      server asks for it)
+    config: |-
+      {
+        "url": "https://mcp.openalex.org/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

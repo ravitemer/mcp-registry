@@ -1,0 +1,31 @@
+id: gong
+name: Gong
+description: Official Gong MCP server for accessing call recordings, deals, and revenue intelligence data.
+author: Gong
+url: https://www.gong.io
+category: productivity
+tags:
+  - gong
+  - sales
+  - calls
+  - revenue-intelligence
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.gong.io/mcp"
+      }
+    prerequisites:
+      - Gong account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

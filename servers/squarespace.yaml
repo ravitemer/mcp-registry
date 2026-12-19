@@ -1,0 +1,33 @@
+id: squarespace
+name: Squarespace
+description: >-
+  Official Squarespace MCP server to search domains and manage store orders, products, and
+  customers.
+author: Squarespace
+url: https://www.squarespace.com
+category: developer-tools
+tags:
+  - squarespace
+  - websites
+  - ecommerce
+  - domains
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.squarespace.com/mcp"
+      }
+    prerequisites:
+      - Squarespace account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

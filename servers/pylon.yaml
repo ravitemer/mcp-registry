@@ -1,0 +1,31 @@
+id: pylon
+name: Pylon
+description: Official Pylon MCP server to search and manage customer support issues and accounts.
+author: Pylon
+url: https://www.usepylon.com
+category: communication
+tags:
+  - pylon
+  - support
+  - customer-success
+  - tickets
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.usepylon.com/"
+      }
+    prerequisites:
+      - Pylon account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

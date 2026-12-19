@@ -1,0 +1,34 @@
+id: clickup
+name: ClickUp
+description: >-
+  Official ClickUp MCP server for searching, creating, and updating tasks, docs, comments, and time
+  tracking in your ClickUp workspace.
+author: ClickUp
+url: https://clickup.com
+category: productivity
+tags:
+  - clickup
+  - tasks
+  - project-management
+  - docs
+  - time-tracking
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.clickup.com/mcp"
+      }
+    prerequisites:
+      - ClickUp account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

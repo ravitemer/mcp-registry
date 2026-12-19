@@ -1,0 +1,32 @@
+id: shortcut
+name: Shortcut
+description: Official Shortcut MCP server to manage stories, epics, iterations, docs, and workflows.
+author: Shortcut
+url: https://www.shortcut.com
+category: developer-tools
+tags:
+  - shortcut
+  - issues
+  - stories
+  - epics
+  - project-management
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.shortcut.com/mcp"
+      }
+    prerequisites:
+      - Shortcut account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,34 @@
+id: financial_datasets
+name: Financial Datasets
+description: >-
+  Official Financial Datasets MCP server for structured US stock market data: prices, financial
+  statements, filings, and news for 27,000+ tickers.
+author: Financial Datasets
+url: https://www.financialdatasets.ai
+officialRegistryName: ai.financialdatasets/mcp
+category: finance-and-payments
+tags:
+  - financial-datasets
+  - stocks
+  - financial-statements
+  - sec-filings
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.financialdatasets.ai/"
+      }
+    prerequisites:
+      - Financial Datasets account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

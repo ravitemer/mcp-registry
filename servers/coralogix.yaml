@@ -1,0 +1,52 @@
+id: coralogix
+name: Coralogix
+description: >-
+  Official Coralogix MCP server to query logs, metrics, traces, dashboards, and alerts on the
+  Coralogix platform.
+author: Coralogix
+url: https://github.com/coralogix/mcp-server
+homepage: https://coralogix.com/docs/user-guides/mcp-server/setup/
+officialRegistryName: com.coralogix/mcp-server
+category: monitoring-and-security
+tags:
+  - coralogix
+  - logs
+  - observability
+  - traces
+  - alerts
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://api.${CORALOGIX_REGION}.coralogix.com/mgmt/api/v1/mcp"
+      }
+    prerequisites:
+      - Coralogix account
+    parameters:
+      - name: Coralogix Region
+        key: CORALOGIX_REGION
+        description: Your Coralogix region (see the URL of your Coralogix UI)
+        required: true
+        placeholder: eu2
+        secret: false
+        choices:
+          - eu1
+          - eu2
+          - us1
+          - us2
+          - us3
+          - ap1
+          - ap2
+          - ap3
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

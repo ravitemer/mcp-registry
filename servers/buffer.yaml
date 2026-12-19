@@ -1,0 +1,32 @@
+id: buffer
+name: Buffer
+description: Official Buffer MCP server to plan, schedule, and analyze social media posts.
+author: Buffer
+url: https://buffer.com
+officialRegistryName: com.buffer/mcp
+category: communication
+tags:
+  - buffer
+  - social-media
+  - scheduling
+  - marketing
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.buffer.com/mcp"
+      }
+    prerequisites:
+      - Buffer account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

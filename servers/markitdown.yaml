@@ -1,0 +1,40 @@
+id: markitdown
+name: MarkItDown
+description: >-
+  Official Microsoft MarkItDown MCP server that converts PDF, Word, Excel, PowerPoint, images,
+  audio, HTML, and more into Markdown for LLMs.
+author: Microsoft
+url: https://github.com/microsoft/markitdown
+license: MIT
+category: research-and-docs
+tags:
+  - markitdown
+  - markdown
+  - pdf
+  - docx
+  - conversion
+  - microsoft
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run the MarkItDown MCP server locally via uvx
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "markitdown-mcp"
+        ]
+      }
+    prerequisites:
+      - Python
+      - uv
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

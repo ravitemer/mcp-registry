@@ -1,0 +1,34 @@
+id: calendly
+name: Calendly
+description: >-
+  Official Calendly MCP server to share availability, book and manage meetings, and look up
+  scheduled events.
+author: Calendly
+url: https://calendly.com
+category: productivity
+tags:
+  - calendly
+  - scheduling
+  - meetings
+  - calendar
+  - booking
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.calendly.com/"
+      }
+    prerequisites:
+      - Calendly account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

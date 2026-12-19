@@ -1,0 +1,51 @@
+id: drawio
+name: draw.io
+description: >-
+  Official draw.io MCP server: turn Mermaid, PlantUML, CSV, or XML into editable draw.io diagrams
+  with 10,000+ shapes.
+author: JGraph
+url: https://github.com/jgraph/drawio-mcp
+homepage: https://www.drawio.com
+license: Apache-2.0
+officialRegistryName: io.draw/mcp
+category: design-and-media
+tags:
+  - drawio
+  - diagrams
+  - mermaid
+  - plantuml
+  - architecture
+capabilities:
+  - tools
+installations:
+  - name: Remote
+    description: Connect to the official hosted Streamable HTTP MCP server (no account or key needed)
+    config: |-
+      {
+        "url": "https://mcp.draw.io/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: none
+    recommended: true
+  - name: NPX
+    description: Run the official draw.io MCP server locally via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@drawio/mcp"
+        ]
+      }
+    prerequisites:
+      - Node.js
+    transports:
+      - stdio
+    auth: none
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

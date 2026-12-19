@@ -1,0 +1,48 @@
+id: smartbear
+name: SmartBear
+description: Official SmartBear MCP server for BugSnag, Swagger, PactFlow, Reflect, and Zephyr tools.
+author: SmartBear
+url: https://github.com/SmartBear/smartbear-mcp
+homepage: https://smartbear.com
+license: MIT
+officialRegistryName: com.smartbear/smartbear-mcp
+category: developer-tools
+tags:
+  - smartbear
+  - bugsnag
+  - swagger
+  - pactflow
+  - testing
+capabilities:
+  - tools
+installations:
+  - name: NPX (BugSnag)
+    description: Run the official SmartBear MCP server locally with BugSnag enabled
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@smartbear/mcp@latest"
+        ],
+        "env": {
+          "BUGSNAG_AUTH_TOKEN": "${BUGSNAG_AUTH_TOKEN}"
+        }
+      }
+    prerequisites:
+      - Node.js
+    parameters:
+      - name: BugSnag Auth Token
+        key: BUGSNAG_AUTH_TOKEN
+        description: BugSnag personal auth token (other SmartBear products are enabled with their own env vars)
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,98 @@
+id: sonarqube
+name: SonarQube
+description: >-
+  Official SonarQube MCP server to analyze code quality and security issues with SonarQube Cloud or
+  SonarQube Server.
+author: SonarSource
+url: https://github.com/SonarSource/sonarqube-mcp-server
+officialRegistryName: io.github.SonarSource/sonarqube-mcp-server
+category: monitoring-and-security
+tags:
+  - sonarqube
+  - sonarcloud
+  - code-quality
+  - static-analysis
+  - security
+capabilities:
+  - tools
+installations:
+  - name: Docker (SonarQube Cloud)
+    description: Run the official server in Docker against SonarQube Cloud
+    config: |-
+      {
+        "command": "docker",
+        "args": [
+          "run",
+          "-i",
+          "--rm",
+          "-e",
+          "SONARQUBE_TOKEN",
+          "-e",
+          "SONARQUBE_ORG",
+          "sonarsource/sonarqube-mcp"
+        ],
+        "env": {
+          "SONARQUBE_TOKEN": "${SONARQUBE_TOKEN}",
+          "SONARQUBE_ORG": "${SONARQUBE_ORG}"
+        }
+      }
+    prerequisites:
+      - Docker
+    parameters:
+      - name: SonarQube Token
+        key: SONARQUBE_TOKEN
+        description: Your SonarQube Cloud user token
+        required: true
+        secret: true
+      - name: SonarQube Organization
+        key: SONARQUBE_ORG
+        description: Your SonarQube Cloud organization key
+        required: true
+        placeholder: my-org
+        secret: false
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+  - name: Docker (SonarQube Server)
+    description: Run the official server in Docker against a self-managed SonarQube Server
+    config: |-
+      {
+        "command": "docker",
+        "args": [
+          "run",
+          "-i",
+          "--rm",
+          "-e",
+          "SONARQUBE_TOKEN",
+          "-e",
+          "SONARQUBE_URL",
+          "sonarsource/sonarqube-mcp"
+        ],
+        "env": {
+          "SONARQUBE_TOKEN": "${SONARQUBE_TOKEN}",
+          "SONARQUBE_URL": "${SONARQUBE_URL}"
+        }
+      }
+    prerequisites:
+      - Docker
+    parameters:
+      - name: SonarQube Token
+        key: SONARQUBE_TOKEN
+        description: Your SonarQube Server user token
+        required: true
+        secret: true
+      - name: SonarQube Server URL
+        key: SONARQUBE_URL
+        description: Base URL of your SonarQube Server
+        required: true
+        placeholder: https://sonarqube.example.com
+        secret: false
+    transports:
+      - stdio
+    auth: api-key
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,66 @@
+id: aws_mcp
+name: AWS MCP Server
+description: >-
+  Official AWS-managed remote MCP server giving agents secure, IAM-scoped access to AWS APIs,
+  documentation, and guided workflows.
+author: Amazon Web Services
+url: https://github.com/aws/mcp-proxy-for-aws
+homepage: https://docs.aws.amazon.com/agent-toolkit/latest/userguide/getting-started-aws-mcp-server.html
+license: Apache-2.0
+category: cloud-infrastructure
+tags:
+  - aws
+  - amazon
+  - cloud
+  - iam
+  - infrastructure
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: >-
+      Connect to the AWS-managed MCP server and sign in with AWS via OAuth (IAM principal needs
+      AWSMCPSignInOAuthAccessPolicy)
+    config: |-
+      {
+        "url": "https://aws-mcp.us-east-1.api.aws/mcp"
+      }
+    prerequisites:
+      - AWS account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: UVX (SigV4 proxy)
+    description: >-
+      Connect through the official MCP Proxy for AWS, signing requests with your local AWS CLI
+      credentials (supports multiple profiles)
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "mcp-proxy-for-aws-cli@latest",
+          "https://aws-mcp.us-east-1.api.aws/mcp",
+          "--metadata",
+          "AWS_REGION=${AWS_REGION}"
+        ]
+      }
+    prerequisites:
+      - Python
+      - uv
+      - AWS CLI 2.32+ signed in (aws login)
+    parameters:
+      - name: AWS Region
+        key: AWS_REGION
+        description: Default AWS region for operations
+        required: true
+        placeholder: us-east-1
+        secret: false
+        default: us-east-1
+    transports:
+      - stdio
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

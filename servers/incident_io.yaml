@@ -1,0 +1,34 @@
+id: incident_io
+name: incident.io
+description: >-
+  Official incident.io MCP server to view and manage incidents, alerts, on-call schedules, and
+  follow-ups.
+author: incident.io
+url: https://incident.io
+category: monitoring-and-security
+tags:
+  - incident-io
+  - incidents
+  - on-call
+  - sre
+  - alerts
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.incident.io/mcp"
+      }
+    prerequisites:
+      - incident.io account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

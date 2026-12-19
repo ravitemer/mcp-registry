@@ -1,0 +1,35 @@
+id: google_developer_knowledge
+name: Google Developer Knowledge
+description: >-
+  Official Google MCP server that searches and retrieves Google's public developer documentation
+  (Android, Firebase, Google Cloud, Maps, and more).
+author: Google
+url: https://developers.google.com
+officialRegistryName: com.googleapis.developerknowledge/mcp
+category: research-and-docs
+tags:
+  - google
+  - documentation
+  - firebase
+  - android
+  - google-cloud
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://developerknowledge.googleapis.com/mcp"
+      }
+    prerequisites:
+      - Google account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

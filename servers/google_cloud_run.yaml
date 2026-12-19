@@ -1,0 +1,33 @@
+id: google_cloud_run
+name: Google Cloud Run
+description: Official Google-managed remote MCP server to deploy and manage applications on Cloud Run.
+author: Google
+url: https://cloud.google.com/run/docs
+officialRegistryName: com.googleapis.run/mcp
+category: cloud-infrastructure
+tags:
+  - google-cloud
+  - cloud-run
+  - serverless
+  - deploy
+  - containers
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://run.googleapis.com/mcp"
+      }
+    prerequisites:
+      - Google Cloud project
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false
