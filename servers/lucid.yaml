@@ -1,0 +1,35 @@
+id: lucid
+name: Lucid
+description: >-
+  Official Lucid MCP server to search, read, and create Lucidchart and Lucidspark diagrams and
+  boards.
+author: Lucid Software
+url: https://github.com/lucidsoftware/lucid-mcp-server
+homepage: https://lucid.co
+officialRegistryName: app.lucid.mcp/lucid
+category: design-and-media
+tags:
+  - lucid
+  - lucidchart
+  - diagrams
+  - whiteboard
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.lucid.app/mcp"
+      }
+    prerequisites:
+      - Lucid account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

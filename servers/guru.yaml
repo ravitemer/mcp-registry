@@ -1,0 +1,33 @@
+id: guru
+name: Guru
+description: Official Guru MCP server to search and interact with your company knowledge base.
+author: Guru
+url: https://github.com/guruhq/remote-mcp-server
+homepage: https://www.getguru.com
+officialRegistryName: com.getguru/mcp-server
+category: productivity
+tags:
+  - guru
+  - knowledge-base
+  - wiki
+  - enterprise-search
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.api.getguru.com/mcp"
+      }
+    prerequisites:
+      - Guru account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

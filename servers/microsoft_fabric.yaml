@@ -1,0 +1,43 @@
+id: microsoft_fabric
+name: Microsoft Fabric
+description: >-
+  Official Microsoft Fabric MCP server with API specs, best practices, and OneLake tools for working
+  with Fabric workloads.
+author: Microsoft
+url: https://github.com/microsoft/mcp/tree/main/servers/Fabric.Mcp.Server
+license: MIT
+officialRegistryName: com.microsoft/microsoft-fabric
+category: data-and-analytics
+tags:
+  - microsoft
+  - fabric
+  - onelake
+  - data-engineering
+  - power-bi
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run the official Microsoft Fabric MCP server locally via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@microsoft/fabric-mcp@latest",
+          "server",
+          "start"
+        ]
+      }
+    prerequisites:
+      - Node.js
+      - Azure CLI login (az login)
+    transports:
+      - stdio
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

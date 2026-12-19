@@ -1,0 +1,34 @@
+id: zoom
+name: Zoom
+description: >-
+  Official Zoom MCP server to search meetings, recordings, and transcripts, get meeting recaps, and
+  act on Zoom meeting data.
+author: Zoom
+url: https://zoom.com
+category: communication
+tags:
+  - zoom
+  - meetings
+  - transcripts
+  - recordings
+  - video
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.zoom.us/mcp/zoom/streamable"
+      }
+    prerequisites:
+      - Zoom account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

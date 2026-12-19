@@ -1,0 +1,67 @@
+id: browserstack
+name: BrowserStack
+description: >-
+  Official BrowserStack MCP server to run manual and automated tests on real devices and browsers,
+  debug failures, and check accessibility.
+author: BrowserStack
+url: https://github.com/browserstack/mcp-server
+homepage: https://www.browserstack.com
+license: AGPL-3.0-only
+officialRegistryName: io.github.browserstack/mcp-server
+category: browser-automation
+tags:
+  - browserstack
+  - testing
+  - real-devices
+  - accessibility
+  - automation
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.browserstack.com/mcp"
+      }
+    prerequisites:
+      - BrowserStack account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: NPX
+    description: Run the official BrowserStack MCP server locally via NPX
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@browserstack/mcp-server@latest"
+        ],
+        "env": {
+          "BROWSERSTACK_USERNAME": "${BROWSERSTACK_USERNAME}",
+          "BROWSERSTACK_ACCESS_KEY": "${BROWSERSTACK_ACCESS_KEY}"
+        }
+      }
+    prerequisites:
+      - Node.js
+    parameters:
+      - name: BrowserStack Username
+        key: BROWSERSTACK_USERNAME
+        description: Your BrowserStack username
+        required: true
+        secret: false
+      - name: BrowserStack Access Key
+        key: BROWSERSTACK_ACCESS_KEY
+        description: Your BrowserStack access key
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

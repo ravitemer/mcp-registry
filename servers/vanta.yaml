@@ -1,0 +1,32 @@
+id: vanta
+name: Vanta
+description: Official Vanta MCP server for compliance, security posture, controls, tests, and vendor risk data.
+author: Vanta
+url: https://www.vanta.com
+category: monitoring-and-security
+tags:
+  - vanta
+  - compliance
+  - soc2
+  - security
+  - grc
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.vanta.com/mcp"
+      }
+    prerequisites:
+      - Vanta account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

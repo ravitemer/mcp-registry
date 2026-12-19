@@ -1,0 +1,35 @@
+id: heygen_hyperframes
+name: HyperFrames by HeyGen
+description: >-
+  Official HeyGen HyperFrames MCP server for AI video editing: captions, motion graphics, hooks, and
+  effects from chat.
+author: HeyGen
+url: https://github.com/heygen-com/hyperframes
+homepage: https://www.heygen.com
+officialRegistryName: io.github.heygen-com/hyperframes
+category: design-and-media
+tags:
+  - heygen
+  - video
+  - captions
+  - motion-graphics
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.heygen.com/mcp/hyperframes/"
+      }
+    prerequisites:
+      - HeyGen account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

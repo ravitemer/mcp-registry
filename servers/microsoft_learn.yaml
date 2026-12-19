@@ -1,0 +1,34 @@
+id: microsoft_learn
+name: Microsoft Learn
+description: >-
+  Official Microsoft Learn MCP server for searching and fetching up-to-date Microsoft and Azure
+  documentation and code samples. Free, no sign-in.
+author: Microsoft
+url: https://github.com/MicrosoftDocs/mcp
+officialRegistryName: com.microsoft/microsoft-learn-mcp
+category: research-and-docs
+tags:
+  - microsoft
+  - azure
+  - documentation
+  - dotnet
+  - learn
+capabilities:
+  - tools
+installations:
+  - name: Remote
+    description: Connect to the official hosted Streamable HTTP MCP server (no account or key needed)
+    config: |-
+      {
+        "url": "https://learn.microsoft.com/api/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

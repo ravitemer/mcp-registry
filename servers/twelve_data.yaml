@@ -1,0 +1,35 @@
+id: twelve_data
+name: Twelve Data
+description: >-
+  Official Twelve Data MCP server for real-time and historical stocks, forex, crypto, ETFs,
+  fundamentals, and 100+ technical indicators.
+author: Twelve Data
+url: https://github.com/twelvedata/mcp
+homepage: https://twelvedata.com
+officialRegistryName: com.twelvedata/mcp
+category: finance-and-payments
+tags:
+  - twelve-data
+  - stocks
+  - market-data
+  - technical-indicators
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.twelvedata.com/mcp"
+      }
+    prerequisites:
+      - Twelve Data account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

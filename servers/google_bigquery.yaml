@@ -1,0 +1,34 @@
+id: google_bigquery
+name: Google BigQuery
+description: >-
+  Official Google-managed remote MCP server for BigQuery: list datasets and tables, inspect schemas,
+  and run SQL queries.
+author: Google
+url: https://cloud.google.com/bigquery
+category: databases
+tags:
+  - bigquery
+  - google-cloud
+  - sql
+  - data-warehouse
+  - analytics
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://bigquery.googleapis.com/mcp"
+      }
+    prerequisites:
+      - Google Cloud project with the BigQuery API enabled
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

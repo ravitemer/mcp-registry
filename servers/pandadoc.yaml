@@ -1,0 +1,34 @@
+id: pandadoc
+name: PandaDoc
+description: Official PandaDoc MCP server for creating, sending, signing, and tracking documents.
+author: PandaDoc
+url: https://github.com/PandaDoc/mcp-server-guide
+homepage: https://www.pandadoc.com
+officialRegistryName: com.pandadoc.mcp/mcp
+category: research-and-docs
+tags:
+  - pandadoc
+  - documents
+  - e-signature
+  - proposals
+  - contracts
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.pandadoc.com/v1/mcp"
+      }
+    prerequisites:
+      - PandaDoc account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

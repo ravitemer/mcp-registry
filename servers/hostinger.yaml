@@ -1,0 +1,61 @@
+id: hostinger
+name: Hostinger
+description: >-
+  Official Hostinger MCP server to manage websites, domains, DNS, VPS servers, email marketing, and
+  billing.
+author: Hostinger
+url: https://github.com/hostinger/mcp
+homepage: https://www.hostinger.com/connector
+license: MIT
+officialRegistryName: io.github.hostinger/hostinger-api-mcp
+category: cloud-infrastructure
+tags:
+  - hostinger
+  - hosting
+  - domains
+  - dns
+  - vps
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.hostinger.com"
+      }
+    prerequisites:
+      - Hostinger account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: NPX
+    description: Run the official Hostinger MCP server locally with an API token
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@hostinger/mcp"
+        ],
+        "env": {
+          "HOSTINGER_API_TOKEN": "${HOSTINGER_API_TOKEN}"
+        }
+      }
+    prerequisites:
+      - Node.js
+    parameters:
+      - name: Hostinger API Token
+        key: HOSTINGER_API_TOKEN
+        description: Hostinger API token (optional; without it the server falls back to OAuth sign-in)
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

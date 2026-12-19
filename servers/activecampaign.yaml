@@ -1,0 +1,32 @@
+id: activecampaign
+name: ActiveCampaign
+description: Official ActiveCampaign MCP server to work with contacts, campaigns, automations, and reporting.
+author: ActiveCampaign
+url: https://www.activecampaign.com
+officialRegistryName: com.activecampaign/mcp-server
+category: communication
+tags:
+  - activecampaign
+  - email-marketing
+  - automation
+  - crm
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.app-us1.com/mcp"
+      }
+    prerequisites:
+      - ActiveCampaign account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

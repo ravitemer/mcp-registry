@@ -1,0 +1,33 @@
+id: wordpress_com
+name: WordPress.com
+description: >-
+  Official WordPress.com MCP server to create, edit, and publish posts and pages and manage your
+  WordPress.com sites.
+author: Automattic
+url: https://wordpress.com
+category: developer-tools
+tags:
+  - wordpress
+  - cms
+  - blogging
+  - websites
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://public-api.wordpress.com/wpcom/v2/mcp/v1"
+      }
+    prerequisites:
+      - WordPress.com account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

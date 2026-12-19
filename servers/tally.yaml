@@ -1,0 +1,31 @@
+id: tally
+name: Tally
+description: Official Tally MCP server to create and manage forms and read form submissions.
+author: Tally
+url: https://tally.so
+category: productivity
+tags:
+  - tally
+  - forms
+  - surveys
+  - submissions
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://api.tally.so/mcp"
+      }
+    prerequisites:
+      - Tally account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,35 @@
+id: scite
+name: Scite
+description: >-
+  Official Scite MCP server for evidence-based answers grounded in scientific literature with
+  citation context.
+author: Scite
+url: https://scite.ai
+officialRegistryName: ai.scite/mcp
+category: research-and-docs
+tags:
+  - scite
+  - research
+  - citations
+  - papers
+  - science
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://api.scite.ai/mcp"
+      }
+    prerequisites:
+      - Scite account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

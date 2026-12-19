@@ -1,0 +1,33 @@
+id: jotform
+name: Jotform
+description: Official Jotform MCP server to create forms, surveys, and quizzes, and analyze submissions.
+author: Jotform
+url: https://github.com/jotform/mcp-server
+homepage: https://www.jotform.com
+officialRegistryName: com.jotform/mcp
+category: productivity
+tags:
+  - jotform
+  - forms
+  - surveys
+  - submissions
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.jotform.com/"
+      }
+    prerequisites:
+      - Jotform account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

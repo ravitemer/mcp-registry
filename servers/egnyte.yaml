@@ -1,0 +1,34 @@
+id: egnyte
+name: Egnyte
+description: >-
+  Official Egnyte remote MCP server for secure search, upload, and file management in your Egnyte
+  content.
+author: Egnyte
+url: https://www.egnyte.com
+officialRegistryName: com.egnyte/mcp-server
+category: productivity
+tags:
+  - egnyte
+  - files
+  - documents
+  - enterprise-content
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp-server.egnyte.com/mcp"
+      }
+    prerequisites:
+      - Egnyte account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

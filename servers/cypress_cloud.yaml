@@ -1,0 +1,36 @@
+id: cypress_cloud
+name: Cypress Cloud
+description: >-
+  Official Cypress Cloud MCP server for test run results, flaky test insights, and accessibility
+  reports.
+author: Cypress
+url: https://github.com/cypress-io/ai-toolkit
+homepage: https://www.cypress.io
+officialRegistryName: io.cypress.mcp/cypress-cloud
+category: developer-tools
+tags:
+  - cypress
+  - testing
+  - e2e
+  - ci
+  - accessibility
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.cypress.io/mcp"
+      }
+    prerequisites:
+      - Cypress Cloud account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

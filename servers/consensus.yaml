@@ -1,0 +1,34 @@
+id: consensus
+name: Consensus
+description: >-
+  Official Consensus MCP server to search and synthesize findings from 200M+ peer-reviewed
+  scientific papers.
+author: Consensus
+url: https://consensus.app
+category: research-and-docs
+tags:
+  - consensus
+  - research
+  - papers
+  - science
+  - evidence
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.consensus.app/mcp"
+      }
+    prerequisites:
+      - Consensus account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

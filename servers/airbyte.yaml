@@ -1,0 +1,36 @@
+id: airbyte
+name: Airbyte
+description: >-
+  Official Airbyte MCP server to build and manage data pipelines, add connectors, and chat with your
+  data.
+author: Airbyte
+url: https://github.com/airbytehq/PyAirbyte
+homepage: https://airbyte.com/mcp
+officialRegistryName: io.github.airbytehq/airbyte
+category: data-and-analytics
+tags:
+  - airbyte
+  - etl
+  - data-pipelines
+  - connectors
+  - elt
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.airbyte.com/mcp"
+      }
+    prerequisites:
+      - Airbyte Cloud account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,36 @@
+id: alchemy
+name: Alchemy
+description: >-
+  Official Alchemy MCP server for blockchain data across 100+ chains: token prices, NFTs, transfers,
+  simulation, and traces.
+author: Alchemy
+url: https://github.com/alchemyplatform/alchemy-mcp-server
+homepage: https://docs.alchemy.com/docs/alchemy-mcp-server
+officialRegistryName: com.alchemy/mcp
+category: finance-and-payments
+tags:
+  - alchemy
+  - blockchain
+  - web3
+  - nft
+  - ethereum
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.alchemy.com/mcp"
+      }
+    prerequisites:
+      - Alchemy account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

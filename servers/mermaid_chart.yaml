@@ -1,0 +1,32 @@
+id: mermaid_chart
+name: Mermaid Chart
+description: Official Mermaid Chart MCP server that validates Mermaid syntax and renders diagrams as SVG.
+author: Mermaid Chart
+url: https://github.com/Mermaid-Chart/mermaid-mcp
+homepage: https://www.mermaidchart.com
+officialRegistryName: com.mermaidchart/mermaid-mcp
+category: design-and-media
+tags:
+  - mermaid
+  - diagrams
+  - svg
+  - flowcharts
+capabilities:
+  - tools
+installations:
+  - name: Remote
+    description: Connect to the official hosted Streamable HTTP MCP server (no account or key needed)
+    config: |-
+      {
+        "url": "https://mcp.mermaidchart.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

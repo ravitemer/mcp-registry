@@ -1,0 +1,34 @@
+id: quickbooks
+name: Intuit QuickBooks
+description: >-
+  Official Intuit QuickBooks MCP server to categorize transactions, reconcile accounts, send
+  invoices, and run reports.
+author: Intuit
+url: https://quickbooks.intuit.com
+category: finance-and-payments
+tags:
+  - quickbooks
+  - intuit
+  - accounting
+  - invoices
+  - bookkeeping
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.quickbooks.intuit.com/mcp/smb"
+      }
+    prerequisites:
+      - QuickBooks Online account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

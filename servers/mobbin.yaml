@@ -1,0 +1,36 @@
+id: mobbin
+name: Mobbin
+description: >-
+  Official Mobbin MCP server to search real-world UI and UX design references for mobile apps, web
+  apps, and websites.
+author: Mobbin
+url: https://github.com/mobbin/skills
+homepage: https://mobbin.com
+officialRegistryName: com.mobbin/mobbin
+category: design-and-media
+tags:
+  - mobbin
+  - ui
+  - ux
+  - design-references
+  - inspiration
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://api.mobbin.com/mcp"
+      }
+    prerequisites:
+      - Mobbin account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

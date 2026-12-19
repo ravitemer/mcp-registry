@@ -1,0 +1,34 @@
+id: make
+name: Make
+description: Official Make MCP server to build, run, and debug Make automation scenarios and AI agents.
+author: Make
+url: https://github.com/integromat/make-skills
+homepage: https://www.make.com
+officialRegistryName: com.make/mcp-server
+category: browser-automation
+tags:
+  - make
+  - automation
+  - workflows
+  - integrations
+  - no-code
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.make.com/v2"
+      }
+    prerequisites:
+      - Make account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

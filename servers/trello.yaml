@@ -1,0 +1,34 @@
+id: trello
+name: Trello
+description: >-
+  Official Trello MCP server for reading and managing boards, lists, and cards from your AI
+  assistant.
+author: Atlassian
+url: https://trello.com
+category: productivity
+tags:
+  - trello
+  - kanban
+  - boards
+  - tasks
+  - atlassian
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.trello.com/v1"
+      }
+    prerequisites:
+      - Trello account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

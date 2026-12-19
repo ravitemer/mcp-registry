@@ -1,0 +1,44 @@
+id: raygun
+name: Raygun
+description: >-
+  Official Raygun MCP server to investigate errors, track deployments, and analyze application
+  performance.
+author: Raygun
+url: https://github.com/MindscapeHQ/mcp-server-raygun
+homepage: https://raygun.com
+officialRegistryName: io.github.MindscapeHQ/mcp-server-raygun
+category: monitoring-and-security
+tags:
+  - raygun
+  - error-tracking
+  - crash-reporting
+  - apm
+capabilities:
+  - tools
+installations:
+  - name: Remote (Personal access token)
+    description: Connect to the official hosted MCP server with a Raygun personal access token
+    config: |-
+      {
+        "url": "https://api.raygun.com/v3/mcp",
+        "headers": {
+          "Authorization": "Bearer ${RAYGUN_PAT_TOKEN}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: Raygun Personal Access Token
+        key: RAYGUN_PAT_TOKEN
+        description: Create one in Raygun under User Settings > Personal Access Tokens
+        required: true
+        placeholder: your_pat
+        secret: true
+    transports:
+      - streamable-http
+    auth: custom-header
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

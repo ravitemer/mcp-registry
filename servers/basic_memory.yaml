@@ -1,0 +1,41 @@
+id: basic_memory
+name: Basic Memory
+description: >-
+  Local-first knowledge base for AI: read and write Markdown notes with a semantic knowledge graph
+  shared across conversations.
+author: Basic Machines
+url: https://github.com/basicmachines-co/basic-memory
+license: AGPL-3.0-or-later
+officialRegistryName: io.github.basicmachines-co/basic-memory
+category: ai-and-memory
+tags:
+  - memory
+  - knowledge-graph
+  - markdown
+  - notes
+  - local-first
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run Basic Memory locally via uvx
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "basic-memory",
+          "mcp"
+        ]
+      }
+    prerequisites:
+      - Python
+      - uv
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,33 @@
+id: coingecko
+name: CoinGecko
+description: >-
+  Official CoinGecko MCP server for live crypto prices, market charts, trending coins, and category
+  rankings.
+author: CoinGecko
+url: https://www.coingecko.com
+category: finance-and-payments
+tags:
+  - coingecko
+  - crypto
+  - prices
+  - market-data
+capabilities:
+  - tools
+installations:
+  - name: Remote
+    description: >-
+      Connect to the official hosted Streamable HTTP MCP server (your client handles sign-in if the
+      server asks for it)
+    config: |-
+      {
+        "url": "https://mcp.coingecko.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

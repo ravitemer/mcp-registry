@@ -1,0 +1,48 @@
+id: azure_devops
+name: Azure DevOps
+description: >-
+  Official Azure DevOps MCP server for repos, pull requests, work items, pipelines, test plans,
+  wikis, and code search.
+author: Microsoft
+url: https://github.com/microsoft/azure-devops-mcp
+license: MIT
+category: developer-tools
+tags:
+  - azure-devops
+  - microsoft
+  - work-items
+  - pipelines
+  - pull-requests
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run the official Azure DevOps MCP server locally via NPX (signs in through your browser)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@azure-devops/mcp",
+          "${AZURE_DEVOPS_ORG}"
+        ]
+      }
+    prerequisites:
+      - Node.js
+      - Azure DevOps organization
+    parameters:
+      - name: Azure DevOps Organization
+        key: AZURE_DEVOPS_ORG
+        description: Your organization name, as in https://dev.azure.com/<org>
+        required: true
+        placeholder: contoso
+        secret: false
+    transports:
+      - stdio
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

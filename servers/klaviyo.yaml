@@ -1,0 +1,34 @@
+id: klaviyo
+name: Klaviyo
+description: >-
+  Official Klaviyo MCP server to report on, plan, and create email and SMS marketing with real-time
+  Klaviyo data.
+author: Klaviyo
+url: https://klaviyo.com
+category: communication
+tags:
+  - klaviyo
+  - email-marketing
+  - sms
+  - ecommerce
+  - campaigns
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.klaviyo.com/mcp"
+      }
+    prerequisites:
+      - Klaviyo account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

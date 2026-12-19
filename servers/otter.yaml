@@ -1,0 +1,33 @@
+id: otter
+name: Otter.ai
+description: >-
+  Official Otter.ai MCP server to search and analyze your meeting transcripts, summaries, and action
+  items.
+author: Otter.ai
+url: https://otter.ai
+category: productivity
+tags:
+  - otter
+  - meetings
+  - transcripts
+  - notes
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.otter.ai/mcp"
+      }
+    prerequisites:
+      - Otter.ai account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

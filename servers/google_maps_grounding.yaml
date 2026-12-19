@@ -1,0 +1,35 @@
+id: google_maps_grounding
+name: Google Maps Grounding Lite
+description: >-
+  Official Google Maps MCP server that grounds AI answers in trusted geospatial data: places,
+  weather, and routes.
+author: Google
+url: https://developers.google.com/maps
+officialRegistryName: com.googleapis.mapstools/mcp
+category: search-and-web
+tags:
+  - google-maps
+  - places
+  - geospatial
+  - routes
+  - weather
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mapstools.googleapis.com/mcp"
+      }
+    prerequisites:
+      - Google Cloud project with the Maps Grounding Lite API enabled
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

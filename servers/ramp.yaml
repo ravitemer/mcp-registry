@@ -1,0 +1,31 @@
+id: ramp
+name: Ramp
+description: Official Ramp MCP server to analyze spend and handle expenses, bills, and approvals.
+author: Ramp
+url: https://ramp.com
+category: finance-and-payments
+tags:
+  - ramp
+  - spend-management
+  - expenses
+  - bills
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://ramp-mcp-remote.ramp.com/mcp"
+      }
+    prerequisites:
+      - Ramp account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

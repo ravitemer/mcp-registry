@@ -1,0 +1,32 @@
+id: alphaxiv
+name: alphaXiv
+description: Official alphaXiv MCP server for fast search and full-text access to arXiv preprints.
+author: alphaXiv
+url: https://www.alphaxiv.org
+category: research-and-docs
+tags:
+  - alphaxiv
+  - arxiv
+  - preprints
+  - papers
+  - research
+capabilities:
+  - tools
+installations:
+  - name: Remote
+    description: >-
+      Connect to the official hosted Streamable HTTP MCP server (your client handles sign-in if the
+      server asks for it)
+    config: |-
+      {
+        "url": "https://api.alphaxiv.org/mcp/v1"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

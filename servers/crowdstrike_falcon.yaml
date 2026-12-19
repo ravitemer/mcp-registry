@@ -1,0 +1,64 @@
+id: crowdstrike_falcon
+name: CrowdStrike Falcon
+description: >-
+  Official CrowdStrike Falcon MCP server for detections, incidents, hosts, threat intelligence, and
+  vulnerability data.
+author: CrowdStrike
+url: https://github.com/CrowdStrike/falcon-mcp
+license: MIT
+officialRegistryName: io.github.CrowdStrike/falcon-mcp
+category: monitoring-and-security
+tags:
+  - crowdstrike
+  - falcon
+  - security
+  - edr
+  - threat-intel
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run the official Falcon MCP server locally with API client credentials
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "falcon-mcp"
+        ],
+        "env": {
+          "FALCON_CLIENT_ID": "${FALCON_CLIENT_ID}",
+          "FALCON_CLIENT_SECRET": "${FALCON_CLIENT_SECRET}",
+          "FALCON_BASE_URL": "${FALCON_BASE_URL}"
+        }
+      }
+    prerequisites:
+      - Python
+      - uv
+      - CrowdStrike Falcon API client
+    parameters:
+      - name: Falcon Client ID
+        key: FALCON_CLIENT_ID
+        description: CrowdStrike API client ID
+        required: true
+        secret: true
+      - name: Falcon Client Secret
+        key: FALCON_CLIENT_SECRET
+        description: CrowdStrike API client secret
+        required: true
+        secret: true
+      - name: Falcon Base URL
+        key: FALCON_BASE_URL
+        description: CrowdStrike API region URL
+        required: true
+        placeholder: https://api.crowdstrike.com
+        secret: false
+        default: https://api.crowdstrike.com
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

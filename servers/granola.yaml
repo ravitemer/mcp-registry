@@ -1,0 +1,33 @@
+id: granola
+name: Granola
+description: >-
+  Official Granola MCP server to query your meeting notes, transcripts, and meeting context from
+  Granola.
+author: Granola
+url: https://www.granola.ai
+category: productivity
+tags:
+  - granola
+  - meetings
+  - notes
+  - transcripts
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.granola.ai/mcp"
+      }
+    prerequisites:
+      - Granola account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

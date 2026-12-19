@@ -1,0 +1,36 @@
+id: apollo
+name: Apollo.io
+description: >-
+  Official Apollo.io MCP server to prospect and enrich leads, load outreach sequences, and query
+  sales analytics.
+author: Apollo.io
+url: https://github.com/apolloio/apollo-mcp-plugin
+homepage: https://www.apollo.io
+officialRegistryName: io.github.apolloio/apollo-mcp
+category: productivity
+tags:
+  - apollo
+  - sales
+  - prospecting
+  - enrichment
+  - outreach
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.apollo.io/mcp"
+      }
+    prerequisites:
+      - Apollo.io account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

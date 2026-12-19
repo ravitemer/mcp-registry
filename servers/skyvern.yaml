@@ -1,0 +1,45 @@
+id: skyvern
+name: Skyvern
+description: >-
+  Official Skyvern MCP server for AI browser automation: navigate sites, fill forms, and extract
+  data from any website.
+author: Skyvern
+url: https://github.com/Skyvern-AI/skyvern
+homepage: https://www.skyvern.com
+license: AGPL-3.0
+officialRegistryName: io.github.Skyvern-AI/skyvern
+category: browser-automation
+tags:
+  - skyvern
+  - browser
+  - automation
+  - forms
+  - scraping
+capabilities:
+  - tools
+installations:
+  - name: Remote (API key)
+    description: Connect to Skyvern Cloud's hosted MCP server with an API key
+    config: |-
+      {
+        "url": "https://api.skyvern.com/mcp/",
+        "headers": {
+          "x-api-key": "${SKYVERN_API_KEY}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: Skyvern API Key
+        key: SKYVERN_API_KEY
+        description: Get one at https://app.skyvern.com/settings
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: custom-header
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

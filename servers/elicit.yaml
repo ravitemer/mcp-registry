@@ -1,0 +1,31 @@
+id: elicit
+name: Elicit
+description: Official Elicit MCP server to search, screen, and extract data from scientific papers.
+author: Elicit
+url: https://elicit.com
+category: research-and-docs
+tags:
+  - elicit
+  - research
+  - papers
+  - systematic-review
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://elicit.com/api/mcp"
+      }
+    prerequisites:
+      - Elicit account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

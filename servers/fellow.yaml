@@ -1,0 +1,31 @@
+id: fellow
+name: Fellow
+description: Official Fellow MCP server to chat with your meeting notes, recordings, and action items.
+author: Fellow
+url: https://fellow.ai
+category: productivity
+tags:
+  - fellow
+  - meetings
+  - notes
+  - action-items
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://fellow.app/mcp"
+      }
+    prerequisites:
+      - Fellow account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

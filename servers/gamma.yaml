@@ -1,0 +1,34 @@
+id: gamma
+name: Gamma
+description: >-
+  Official Gamma MCP server to generate presentations, documents, social posts, and websites with
+  AI.
+author: Gamma
+url: https://gamma.app
+category: design-and-media
+tags:
+  - gamma
+  - presentations
+  - slides
+  - documents
+  - ai
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.gamma.app/mcp"
+      }
+    prerequisites:
+      - Gamma account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

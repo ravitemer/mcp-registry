@@ -1,0 +1,33 @@
+id: lovable
+name: Lovable
+description: Official Lovable MCP server to build, iterate on, inspect, and deploy Lovable full-stack apps.
+author: Lovable
+url: https://github.com/lovablelabs/mcp
+homepage: https://lovable.dev
+officialRegistryName: dev.lovable/mcp
+category: developer-tools
+tags:
+  - lovable
+  - app-builder
+  - vibe-coding
+  - full-stack
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.lovable.dev"
+      }
+    prerequisites:
+      - Lovable account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,33 @@
+id: attio
+name: Attio
+description: >-
+  Official Attio MCP server to search, create, and update records, lists, notes, and tasks in your
+  Attio CRM.
+author: Attio
+url: https://attio.com
+category: productivity
+tags:
+  - attio
+  - crm
+  - sales
+  - contacts
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.attio.com/mcp"
+      }
+    prerequisites:
+      - Attio account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false
