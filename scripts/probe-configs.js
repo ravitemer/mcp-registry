@@ -55,6 +55,8 @@ function dummyFor(p) {
   if (p.default !== undefined && p.default !== '') return p.default;
   if (p.choices?.length) return p.choices[0];
   const k = p.key.toUpperCase();
+  if (/LOG_LEVEL/.test(k)) return 'INFO';
+  if (!p.secret && p.placeholder && !/your|<|>|xxx|\.\.\./i.test(p.placeholder) && !/(^|_)(PATH|DIR|FILE)/.test(k)) return p.placeholder;
   if (/(^|_)(PATH|DIR|DIRECTORY|FOLDER|ROOT|REPO|REPOSITORY)(_|$)/.test(k)) {
     if (/DB|SQLITE/.test(k)) return path.join(SCRATCH, 'probe.db');
     return SCRATCH;
@@ -148,11 +150,11 @@ async function readLimited(res, max = 64 * 1024, ms = 10000) {
   return out;
 }
 
-async function rpcPost(url, headers, body, sessionId) {
+async function rpcPost(url, headers, body, sessionId, protocolVersion = PROTOCOL) {
   const h = {
     'Content-Type': 'application/json',
     Accept: 'application/json, text/event-stream',
-    'MCP-Protocol-Version': PROTOCOL,
+    'MCP-Protocol-Version': protocolVersion,
     'User-Agent': 'mcp-registry-probe/1.0',
     ...headers,
   };
@@ -257,9 +259,17 @@ async function probeRemote(entry, inst, cfg, params) {
       params: { protocolVersion: PROTOCOL, capabilities: {}, clientInfo: CLIENT },
     });
   } catch (e) {
-    r.status = 'fail';
-    r.reason = 'unreachable';
     r.error = e.cause?.code || e.name || e.message;
+    if (/^https?:\/\/(127\.0\.0\.1|localhost)/.test(url)) {
+      r.status = 'skip';
+      r.reason = 'local-app-endpoint';
+    } else if (hasUserUrlParam) {
+      r.status = 'skip';
+      r.reason = 'url-needs-user-value';
+    } else {
+      r.status = 'fail';
+      r.reason = 'unreachable';
+    }
     return r;
   }
   const { res, msgs } = init;
@@ -282,10 +292,19 @@ async function probeRemote(entry, inst, cfg, params) {
         r.status = 'warn';
         r.reason = 'oauth-metadata-missing';
       }
+    } else if ((inst.auth || 'none') === 'none') {
+      r.status = 'warn';
+      r.reason = r.oauth?.prm ? 'labelled-no-auth-but-requires-oauth' : 'labelled-no-auth-but-access-denied';
     } else {
       r.status = 'pass';
       r.reason = 'auth-required-dummy-rejected';
     }
+    return r;
+  }
+  if (res.status === 400 && /authori[sz]ation|token|api[ _-]?key|credential/i.test(init.text) && (inst.auth || 'none') !== 'none') {
+    r.status = 'pass';
+    r.reason = 'auth-required-dummy-rejected';
+    r.bodySample = init.text.slice(0, 200);
     return r;
   }
 
@@ -295,18 +314,25 @@ async function probeRemote(entry, inst, cfg, params) {
     r.protocolVersion = initMsg.result.protocolVersion;
     const sid = res.headers.get('mcp-session-id');
     try {
-      await rpcPost(url, headers, { jsonrpc: '2.0', method: 'notifications/initialized' }, sid);
-      const tl = await rpcPost(url, headers, { jsonrpc: '2.0', id: 2, method: 'tools/list', params: {} }, sid);
-      const t = tl.msgs.find((m) => m.id === 2);
+      const pv = r.protocolVersion || PROTOCOL;
+      await rpcPost(url, headers, { jsonrpc: '2.0', method: 'notifications/initialized' }, sid, pv);
+      const tl = await rpcPost(url, headers, { jsonrpc: '2.0', id: 2, method: 'tools/list', params: {} }, sid, pv);
+      const t = tl.msgs.find((m) => m.id === 2 || m.id === '2');
       if (t?.result) r.toolCount = (t.result.tools || []).length;
       else if (t?.error) r.toolsError = t.error.message;
-      else r.toolsError = `HTTP ${tl.res.status}`;
+      else {
+        r.toolsError = `HTTP ${tl.res.status}`;
+        r.toolsBodySample = tl.text.slice(0, 300).replace(/\s+/g, ' ');
+        r.toolsWwwAuthenticate = tl.res.headers.get('www-authenticate') || undefined;
+      }
     } catch (e) {
       r.toolsError = e.message;
     }
     r.status = 'pass';
     r.reason = r.toolCount !== undefined ? 'initialized-tools-listed' : 'initialized';
-    if (inst.auth === 'oauth') r.note = 'labelled oauth but initialize succeeded without a token';
+    if (r.toolCount === undefined && /auth|token|unauthori|401|403/i.test(`${r.toolsError} ${r.toolsBodySample || ''} ${r.toolsWwwAuthenticate || ''}`))
+      r.reason = 'initialized-tools-need-auth';
+    if (inst.auth === 'oauth' && r.toolCount !== undefined) r.note = 'labelled oauth but tools/list works without a token';
     return r;
   }
   if (initMsg?.error) {
@@ -435,6 +461,7 @@ function stdioHandshake(command, args, env) {
     }
     let out = '';
     let err = '';
+    let errHead = '';
     let done = false;
     const result = {};
     const finish = (outcome) => {
@@ -450,7 +477,7 @@ function stdioHandshake(command, args, env) {
           /* ignore */
         }
       }
-      resolve({ outcome, ...result, ms: Date.now() - started, stderrTail: err.slice(-600) });
+      resolve({ outcome, ...result, ms: Date.now() - started, stderrHead: errHead, stderrTail: err.slice(-800) });
     };
     const timer = setTimeout(() => finish(result.serverInfo ? 'initialized-no-tools' : 'timeout'), STDIO_TIMEOUT);
     child.on('error', (e) => {
@@ -462,6 +489,7 @@ function stdioHandshake(command, args, env) {
       setTimeout(() => finish(result.serverInfo ? 'initialized-then-exited' : 'exited'), 200);
     });
     child.stderr.on('data', (d) => {
+      if (errHead.length < 1500) errHead = (errHead + d).slice(0, 1500);
       err += d;
       if (err.length > 20000) err = err.slice(-10000);
     });
@@ -471,12 +499,20 @@ function stdioHandshake(command, args, env) {
       out = lines.pop();
       for (const line of lines) {
         const s = line.trim();
-        if (!s.startsWith('{')) continue;
+        if (!s.startsWith('{')) {
+          // Some CLIs print usage or errors to stdout.
+          if (s && errHead.length < 1500) errHead = (errHead + s + '\n').slice(0, 1500);
+          continue;
+        }
         let m;
         try {
           m = JSON.parse(s);
         } catch {
           continue;
+        }
+        if (m.method && m.id !== 1 && m.id !== 2 && errHead.length < 1500) {
+          // Server-side log notifications often carry the startup error.
+          errHead = (errHead + JSON.stringify(m.params || {}).slice(0, 300) + '\n').slice(0, 1500);
         }
         if (m.id === 1) {
           if (m.result) {
@@ -513,7 +549,7 @@ function stdioHandshake(command, args, env) {
 }
 
 const CRED_RE = /(api[_ -]?key|token|secret|password|credential|unauthori[sz]ed|forbidden|401|403|missing required|is required|must be set|not set|environment variable|authenticat|invalid key|access key)/i;
-const PKG_RE = /(404 Not Found|E404|could not determine executable|No solution found|not found in the package registry|Unable to find image|pull access denied|manifest unknown|No matching distribution|is not in the npm registry|ENOENT)/i;
+const PKG_RE = /(yanked|404 Not Found|E404|could not determine executable|No solution found|not found in the package registry|Unable to find image|pull access denied|manifest unknown|No matching distribution|is not in the npm registry|ENOENT)/i;
 
 async function probeLocal(entry, inst, cfg, params) {
   const r = { kind: 'local', command: cfg.command, args: cfg.args };
@@ -549,13 +585,20 @@ async function probeLocal(entry, inst, cfg, params) {
     command = 'uv';
     fullArgs = ['run', '--no-project', '--with', pkg, 'python', ...args];
   }
-  const h = await stdioHandshake(command, fullArgs, cleanEnv(env));
+  let h = await stdioHandshake(command, fullArgs, cleanEnv(env));
+  if (/ENOTEMPTY|EEXIST|ERR_MODULE_NOT_FOUND/.test(h.stderrTail || '') && !h.serverInfo) {
+    // Concurrent npx installs of one package can corrupt each other: retry once.
+    await new Promise((res) => setTimeout(res, 3000));
+    h = await stdioHandshake(command, fullArgs, cleanEnv(env));
+    r.retried = true;
+  }
   Object.assign(r, h);
-  const stderr = (h.stderrTail || '')
+  const stderr = ((h.stderrHead || '') + '\n...\n' + (h.stderrTail || ''))
     .split('\n')
     .filter((l) => !/UV_NATIVE_TLS|^warning: |Installed \d+ packages|npm warn|npm notice/i.test(l))
     .join('\n');
-  r.stderrTail = stderr.slice(-500);
+  r.stderrHead = (h.stderrHead || '').slice(0, 700);
+  r.stderrTail = (h.stderrTail || '').slice(-500);
   if (h.outcome === 'tools-listed') {
     r.status = 'pass';
     r.reason = 'initialized-tools-listed';
@@ -568,13 +611,28 @@ async function probeLocal(entry, inst, cfg, params) {
   } else if (PKG_RE.test(stderr)) {
     r.status = 'fail';
     r.reason = 'package-or-binary-not-runnable';
-  } else if (/No module named|command not found|not recognized/i.test(stderr)) {
+  } else if (/listening on|Starting .* (SSE|HTTP) transport|server (is )?running on http|Listening on http|url": "http:\/\/localhost/i.test(stderr) && !h.serverInfo) {
+    r.status = 'warn';
+    r.reason = 'started-http-server-not-stdio';
+  } else if (/^\s*(usage:|USAGE)|unknown (flag|option|command)|unrecognized arguments|has been removed|Run '.*' to start/im.test(stderr)) {
+    r.status = 'fail';
+    r.reason = 'wrong-arguments';
+  } else if (/needs Node\.js \d+|requires Node\.js|Unsupported engine/i.test(stderr)) {
+    r.status = 'warn';
+    r.reason = 'needs-newer-node';
+  } else if (/keytar native addon|libsecret/i.test(stderr)) {
+    r.status = 'warn';
+    r.reason = 'native-keychain-unavailable-on-linux';
+  } else if (/cannot import name|ImportError|has no attribute|eval_type_backport/i.test(stderr) && !CRED_RE.test(stderr.split('...')[0])) {
+    r.status = 'fail';
+    r.reason = 'broken-with-current-dependencies';
+  } else if (/No module named|command not found|not recognized|yanked|Failed to spawn/i.test(stderr)) {
     r.status = 'fail';
     r.reason = 'package-or-binary-not-runnable';
   } else if (h.outcome === 'exited' && CRED_RE.test(stderr)) {
     r.status = 'pass';
     r.reason = 'starts-needs-real-credentials';
-  } else if (h.outcome === 'exited' && /ECONNREFUSED|ENOTFOUND|connect|example\.invalid|getaddrinfo|could not connect|connection/i.test(stderr)) {
+  } else if (h.outcome === 'exited' && /ECONNREFUSED|ENOTFOUND|dial tcp|no such host|UnknownHost|Name does not resolve|connect|example\.invalid|getaddrinfo|could not connect|connection/i.test(stderr)) {
     r.status = 'pass';
     r.reason = 'starts-needs-real-backend';
   } else if (h.outcome === 'timeout') {
@@ -600,7 +658,8 @@ async function pool(items, n, fn) {
         out[idx] = await fn(items[idx]);
         done++;
         const o = out[idx];
-        process.stderr.write(`[${done}/${items.length}] ${o.id} :: ${o.installation} -> ${o.status} (${o.reason})\n`);
+        process.stderr.write(`[${done}/${items.length}] done\n`);
+        void o;
       }
     }),
   );
@@ -620,7 +679,12 @@ async function main() {
       jobs.push({ s, inst, idx, cfg, kind });
     });
   }
-  const results = await pool(jobs, CONCURRENCY, async ({ s, inst, idx, cfg, kind }) => {
+  const groups = new Map();
+  for (const j of jobs) {
+    if (!groups.has(j.s.id)) groups.set(j.s.id, []);
+    groups.get(j.s.id).push(j);
+  }
+  const runOne = async ({ s, inst, idx, cfg, kind }) => {
     const params = {};
     for (const p of inst.parameters || []) params[p.key] = dummyFor(p);
     const base = {
@@ -640,7 +704,17 @@ async function main() {
     } catch (e) {
       return { ...base, kind, status: 'fail', reason: 'probe-error', error: e.message };
     }
+  };
+  const grouped = await pool([...groups.values()], CONCURRENCY, async (g) => {
+    const out = [];
+    for (const j of g) {
+      const o = await runOne(j);
+      process.stderr.write(`  ${o.id} :: ${o.installation} -> ${o.status} (${o.reason})\n`);
+      out.push(o);
+    }
+    return out;
   });
+  const results = grouped.flat();
   await fs.writeFile(OUT, JSON.stringify(results, null, 2));
   const tally = {};
   for (const r of results) tally[`${r.status}:${r.reason}`] = (tally[`${r.status}:${r.reason}`] || 0) + 1;
