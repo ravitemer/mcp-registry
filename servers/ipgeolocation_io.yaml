@@ -1,0 +1,71 @@
+id: ipgeolocation_io
+name: IPGeolocation.io MCP Server
+description: >-
+  Look up IP geolocation and check for VPN, proxy, Tor, bot, hosting and spam signals.
+  Find the company, ASN, network and abuse contact for an IP address. You can also
+  look up time zones, astronomy and currency data, and parse user agents.
+  Read additional pages of a cached result without making another API request.
+author: IPGeolocation.io
+url: https://github.com/IPGeolocation/ipgeolocation-io-mcp
+homepage: https://ipgeolocation.io/integrations/ipgeolocation-io-mcp
+icon: https://static.ipgeolocation.io/web-assets/images/brand/ipgeolocation-logo-with-bg.svg
+license: MIT
+version: 2.0.3
+officialRegistryName: io.github.IPGeolocation/ipgeolocation-io-mcp
+category: monitoring-and-security
+tags:
+  - ip-geolocation
+  - ip-security
+  - asn
+  - network
+  - osint
+capabilities:
+  - tools
+installations:
+  - name: Local (npm)
+    description: Run 17 tools over stdio with Node.js 22 or later.
+    config: |-
+      {
+        "command": "npx",
+        "args": ["-y", "ipgeolocation-io-mcp@latest"],
+        "env": {
+          "IPGEOLOCATION_API_KEY": "${IPGEOLOCATION_API_KEY}"
+        }
+      }
+    prerequisites:
+      - Node.js 22 or later with npx
+    parameters:
+      - name: IPGeolocation.io API key
+        key: IPGEOLOCATION_API_KEY
+        description: The server starts and get_my_ip works without a key. Other lookups require one.
+        placeholder: <YOUR_API_KEY>
+        required: false
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+  - name: Hosted (Streamable HTTP)
+    description: Connect to 16 hosted tools without installing Node.js. The get_my_ip tool is local only.
+    config: |-
+      {
+        "url": "https://mcp.ipgeolocation.io/mcp",
+        "headers": {
+          "X-IPGeolocation-API-Key": "${IPGEOLOCATION_API_KEY}"
+        }
+      }
+    parameters:
+      - name: IPGeolocation.io API key
+        key: IPGEOLOCATION_API_KEY
+        description: Enter your key in your client's private settings. Access depends on your plan.
+        placeholder: <YOUR_API_KEY>
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: custom-header
+status: active
+official: false
+featured: false
+verified: false
+sponsored: false
