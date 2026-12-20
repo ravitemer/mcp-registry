@@ -160,7 +160,7 @@ async function rpcPost(url, headers, body, sessionId, protocolVersion = PROTOCOL
   };
   if (sessionId) h['Mcp-Session-Id'] = sessionId;
   const res = await timedFetch(url, { method: 'POST', headers: h, body: JSON.stringify(body) });
-  const text = body.id === undefined ? await res.text().catch(() => '') : await readLimited(res);
+  const text = body.id === undefined ? await res.text().catch(() => '') : await readLimited(res, 4 * 1024 * 1024, 15000);
   return { res, text, msgs: parseRpcBody(text, res.headers.get('content-type')) };
 }
 
