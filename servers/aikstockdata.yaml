@@ -1,0 +1,34 @@
+id: aikstockdata
+name: AI K-Stock Data (aikstockdata)
+description: Free remote MCP server for Korean listed companies (KOSPI, KOSDAQ, KONEX — 2,773 stocks). Provides Financial Services Commission settled closing prices, DART regulatory filings with receipt timestamps, periodic earnings, and daily price history via 12 tools with no sign-up or API key. Non-commercial use with attribution; commercial redistribution is not permitted.
+author: SB Co., Ltd. (aikstockdata.com)
+url: https://github.com/na77tech-creator/aikstockdata
+homepage: https://aikstockdata.com/en/api
+license: Custom (Non-commercial with attribution)
+version: 2.1.2
+category: data
+tags:
+  - finance
+  - stocks
+  - korea
+  - dart
+  - financial-data
+capabilities:
+  - tools
+installations:
+  - name: Remote (No Auth)
+    description: Connect directly to the hosted Streamable HTTP MCP endpoint with no sign-up or API key
+    config: |-
+      {
+        "url": "https://mcp.aikstockdata.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: none
+    recommended: true
+status: active
+official: false
+featured: false
+verified: false
+sponsored: false
