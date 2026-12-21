@@ -7,7 +7,7 @@ author: apify
 url: https://github.com/apify/apify-mcp-server
 homepage: https://mcp.apify.com
 icon: https://mcp.apify.com/images/apify-icon.png
-version: 0.25.0
+version: 0.25.1
 officialRegistryName: com.apify/apify-mcp-server
 category: search-and-web
 tags:

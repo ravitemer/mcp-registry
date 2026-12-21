@@ -6,7 +6,7 @@ description: >-
 author: github
 url: https://github.com/github/github-mcp-server
 homepage: https://github.com/github/github-mcp-server
-version: 2.3.0
+version: 2.4.1
 officialRegistryName: io.github.github/github-mcp-server
 category: developer-tools
 tags:

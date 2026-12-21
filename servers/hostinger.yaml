@@ -59,3 +59,5 @@ official: true
 featured: false
 verified: false
 sponsored: false
+version: 12.4.8
+icon: https://raw.githubusercontent.com/hostinger/mcp/main/logo.svg

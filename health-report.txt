@@ -1,0 +1,7 @@
+
+> mcp-registry@1.0.0 check-health
+> node scripts/check-health.js
+
+🩺 Running MCP Registry health checks (npm, PyPI, remote endpoints, URLs)...
+
+📊 Health summary: 297/298 healthy, 1 failed, 1 with warnings.
