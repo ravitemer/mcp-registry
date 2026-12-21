@@ -4,7 +4,7 @@ description: 'Official MongoDB MCP server: let AI agents search and manage datab
 author: MongoDB
 url: https://github.com/mongodb-js/mongodb-mcp-server
 homepage: https://www.mongodb.com/docs/mcp-server/
-version: 3.5.0
+version: 3.6.0
 officialRegistryName: io.github.mongodb-js/mongodb-mcp-server
 category: databases
 tags:

@@ -4,7 +4,7 @@ description: Connect LLM tools to your Algolia account with user-scoped access f
 author: Algolia
 url: https://www.algolia.com/doc/
 homepage: https://www.algolia.com
-version: 1.67.0
+version: 1.74.1
 officialRegistryName: io.github.algolia/algolia-productivity
 category: search-and-web
 tags:

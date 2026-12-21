@@ -65,3 +65,4 @@ official: true
 featured: false
 verified: false
 sponsored: false
+version: 2.11.0

@@ -5,7 +5,7 @@ author: Grafana Labs
 url: https://github.com/grafana/mcp-grafana
 homepage: https://grafana.com
 icon: https://raw.githubusercontent.com/grafana/mcp-grafana/main/assets/icon.png
-version: 2.7.0
+version: v2.10.0
 officialRegistryName: io.github.grafana/mcp-grafana
 category: monitoring-and-security
 tags:

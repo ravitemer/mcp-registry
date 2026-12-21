@@ -4,7 +4,7 @@ description: Token-efficient MCP server for PostgreSQL, MySQL, MariaDB, SQL Serv
 author: Bytebase
 url: https://github.com/bytebase/dbhub
 homepage: https://dbhub.ai
-version: 2.2.0
+version: 2.3.0
 officialRegistryName: io.github.bytebase/dbhub
 category: databases
 tags:

@@ -4,7 +4,7 @@ description: MCP server for Chrome DevTools
 author: Google Chrome
 url: https://github.com/ChromeDevTools/chrome-devtools-mcp
 homepage: https://developer.chrome.com
-version: 1.16.0
+version: 1.17.0
 officialRegistryName: io.github.ChromeDevTools/chrome-devtools-mcp
 category: browser-automation
 tags:
