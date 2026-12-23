@@ -1,0 +1,57 @@
+id: martllm
+name: MartLLM
+description: >-
+  Official MartLLM server over an open model market. Prices a call before making it: lists
+  live model prices, quotes one request as a hard maximum cost, then runs chat, image,
+  video, music or speech only inside that cap.
+author: MartLLM
+url: https://github.com/AL-Global-Org/martllm
+homepage: https://martllm.com
+icon: https://martllm.com/favicon.svg
+version: 1.1.0
+officialRegistryName: com.martllm/mcp
+category: design-and-media
+tags:
+  - media
+  - image-generation
+  - video
+  - cost-control
+  - remote
+installations:
+  - name: Remote (connect)
+    description: Connect directly to the hosted Streamable HTTP MCP server (OAuth / zero local install)
+    config: |-
+      {
+        "url": "https://api.martllm.com/mcp/connect"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: Remote (API key)
+    description: Connect to the hosted Streamable HTTP MCP server with an API key, spending only the quoted maximum
+    config: |-
+      {
+        "url": "https://api.martllm.com/mcp",
+        "headers": {
+          "Authorization": "Bearer ${API_KEY}"
+        }
+      }
+    prerequisites: []
+    parameters:
+      - name: API Token
+        key: API_KEY
+        description: >-
+          Your MartLLM API key, sent as a Bearer token. Prepaid; create and top up at
+          https://martllm.com/dashboard/keys
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: api-key
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false
