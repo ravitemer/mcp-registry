@@ -1,0 +1,35 @@
+id: health_vietnam
+name: Health Vietnam
+description: Evidence-based medical reference, 60 validated clinical calculators (BMI, eGFR CKD-EPI 2021, CHA2DS2-VASc, Framingham, Wells, MELD, Child-Pugh, HbA1c-eAG, TDEE), 52 interactive health quizzes, and clinical methodology dossiers across 14 languages.
+author: Health Vietnam
+url: https://github.com/healthvietnam/healthvietnam.com
+homepage: https://healthvietnam.com/en/ai-agent
+license: MIT
+version: 1.2.0
+category: research-and-docs
+tags:
+  - healthcare
+  - medical
+  - clinical-calculators
+  - multilingual
+  - reference
+capabilities:
+  - tools
+  - resources
+installations:
+  - name: Remote (Streamable HTTP, No Auth)
+    description: Connect directly to the public hosted Streamable HTTP MCP endpoint with zero authentication or API key required
+    config: |-
+      {
+        "url": "https://healthvietnam.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: none
+    recommended: true
+status: active
+official: false
+featured: false
+verified: false
+sponsored: false
