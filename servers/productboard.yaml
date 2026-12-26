@@ -1,0 +1,32 @@
+id: productboard
+name: Productboard
+description: Official Productboard MCP server for product features, roadmaps, and customer feedback.
+author: Productboard
+url: https://developer.productboard.com/reference/mcp-server
+officialRegistryName: com.productboard/productboard
+category: productivity
+tags:
+  - productboard
+  - product-management
+  - roadmap
+  - feedback
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.productboard.com/"
+      }
+    prerequisites:
+      - Productboard account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

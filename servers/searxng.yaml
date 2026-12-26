@@ -1,0 +1,48 @@
+id: searxng
+name: SearXNG
+description: Web search through your own SearXNG instance, with pagination and URL content reading.
+author: ihor-sokoliuk
+url: https://github.com/ihor-sokoliuk/mcp-searxng
+license: MIT
+officialRegistryName: io.github.ihor-sokoliuk/mcp-searxng
+category: search-and-web
+tags:
+  - searxng
+  - web-search
+  - privacy
+  - self-hosted
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run locally with npx (mcp-searxng)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "mcp-searxng"
+        ],
+        "env": {
+          "SEARXNG_URL": "${SEARXNG_URL}"
+        }
+      }
+    prerequisites:
+      - Node.js 22+
+      - SearXNG instance with JSON output enabled
+    parameters:
+      - name: SearXNG URL
+        key: SEARXNG_URL
+        description: URL of your SearXNG instance
+        required: true
+        placeholder: https://search.example.com
+        secret: false
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: false
+featured: false
+verified: false
+sponsored: false

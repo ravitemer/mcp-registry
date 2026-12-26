@@ -1,0 +1,41 @@
+id: oxylabs
+name: Oxylabs
+description: Official Oxylabs Web API MCP server for web search, scraping, and structured data extraction.
+author: Oxylabs
+url: https://github.com/oxylabs/web-api-mcp
+officialRegistryName: io.oxylabs/web-api-mcp
+category: search-and-web
+tags:
+  - oxylabs
+  - web-scraping
+  - data-extraction
+  - proxies
+capabilities:
+  - tools
+installations:
+  - name: Remote (API key)
+    description: Connect to the official hosted Streamable HTTP MCP server with an API key
+    config: |-
+      {
+        "url": "https://mcp.oxylabs.io/web-api-mcp",
+        "headers": {
+          "Authorization": "Bearer ${OXYLABS_API_KEY}"
+        }
+      }
+    prerequisites:
+      - Oxylabs account
+    parameters:
+      - name: Oxylabs API Key
+        key: OXYLABS_API_KEY
+        description: Oxylabs Web API key
+        required: true
+        secret: true
+    transports:
+      - streamable-http
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

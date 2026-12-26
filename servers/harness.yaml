@@ -1,0 +1,33 @@
+id: harness
+name: Harness
+description: >-
+  Official Harness MCP server to work with pipelines, deployments, and other Harness platform
+  resources.
+author: Harness
+url: https://github.com/harness/mcp-server
+category: developer-tools
+tags:
+  - harness
+  - ci-cd
+  - devops
+  - pipelines
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.harness.io/mcp"
+      }
+    prerequisites:
+      - Harness account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

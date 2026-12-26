@@ -1,0 +1,38 @@
+id: power_bi
+name: Power BI Authoring
+description: Official Microsoft MCP server to create and change Power BI semantic models.
+author: Microsoft
+url: https://github.com/microsoft/powerbi-modeling-mcp
+officialRegistryName: com.microsoft/powerbi-modeling-mcp
+category: data-and-analytics
+tags:
+  - power-bi
+  - microsoft
+  - semantic-models
+  - dax
+  - bi
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run locally with npx (@microsoft/powerbi-modeling-mcp)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@microsoft/powerbi-modeling-mcp@latest",
+          "--start"
+        ]
+      }
+    prerequisites:
+      - Node.js
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,31 @@
+id: airwallex
+name: Airwallex
+description: Official Airwallex AgentOS MCP server for global payments and financial operations.
+author: Airwallex
+url: https://www.airwallex.com/docs/developer-tools/ai/agentos
+category: finance-and-payments
+tags:
+  - airwallex
+  - payments
+  - treasury
+  - fx
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.airwallex.com/mcp"
+      }
+    prerequisites:
+      - Airwallex account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

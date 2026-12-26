@@ -1,0 +1,30 @@
+id: gocardless
+name: GoCardless
+description: Official GoCardless MCP server for bank payments, mandates, and integration guidance.
+author: GoCardless
+url: https://developer.gocardless.com/developer-tools/mcp/
+category: finance-and-payments
+tags:
+  - gocardless
+  - direct-debit
+  - payments
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.gocardless.com/"
+      }
+    prerequisites:
+      - GoCardless account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

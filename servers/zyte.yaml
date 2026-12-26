@@ -1,0 +1,32 @@
+id: zyte
+name: Zyte
+description: Official Zyte MCP server to fetch pages, extract structured data, and manage Scrapy Cloud jobs.
+author: Zyte
+url: https://www.zyte.com/mcp/
+officialRegistryName: com.zyte/mcp
+category: search-and-web
+tags:
+  - zyte
+  - web-scraping
+  - scrapy
+  - data-extraction
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.zyte.com/v1/mcp"
+      }
+    prerequisites:
+      - Zyte account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

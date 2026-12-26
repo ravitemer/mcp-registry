@@ -1,0 +1,41 @@
+id: unity_mcp
+name: MCP for Unity
+description: 'Control the Unity Editor from MCP clients: manage scenes, assets, scripts, tests, and builds.'
+author: CoplayDev
+url: https://github.com/CoplayDev/unity-mcp
+license: MIT
+category: developer-tools
+tags:
+  - unity
+  - game-development
+  - csharp
+  - 3d
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run locally with uvx (mcpforunityserver)
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "--from",
+          "mcpforunityserver",
+          "mcp-for-unity",
+          "--transport",
+          "stdio"
+        ]
+      }
+    prerequisites:
+      - Python
+      - uv
+      - Unity 2021.3 LTS or newer with the MCP for Unity package installed
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: false
+featured: false
+verified: false
+sponsored: false

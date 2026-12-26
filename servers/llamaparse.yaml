@@ -1,0 +1,31 @@
+id: llamaparse
+name: LlamaParse
+description: Official LlamaIndex MCP server to parse, extract, and classify documents with LlamaParse.
+author: LlamaIndex
+url: https://developers.llamaindex.ai/llamaparse/
+category: ai-and-memory
+tags:
+  - llamaindex
+  - llamaparse
+  - document-parsing
+  - ocr
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.llamaindex.ai/mcp"
+      }
+    prerequisites:
+      - LlamaIndex account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

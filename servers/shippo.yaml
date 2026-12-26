@@ -1,0 +1,32 @@
+id: shippo
+name: Shippo
+description: Official Shippo MCP server to compare rates, create shipping labels, and track packages.
+author: Shippo
+url: https://docs.goshippo.com/guides/mcp-server
+officialRegistryName: com.shippo/shippo-mcp
+category: finance-and-payments
+tags:
+  - shippo
+  - shipping
+  - ecommerce
+  - tracking
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.shippo.com/"
+      }
+    prerequisites:
+      - Shippo account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

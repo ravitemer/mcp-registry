@@ -1,0 +1,31 @@
+id: descript
+name: Descript
+description: Official Descript MCP server to work with audio and video projects in your Descript Drive.
+author: Descript
+url: https://help.descript.com/developers/mcp/overview
+category: design-and-media
+tags:
+  - descript
+  - video-editing
+  - podcasts
+  - transcription
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://api.descript.com/v2/mcp"
+      }
+    prerequisites:
+      - Descript account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

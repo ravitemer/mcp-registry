@@ -1,0 +1,32 @@
+id: mabl
+name: mabl
+description: Official mabl MCP server to run automated tests and analyze test results.
+author: mabl
+url: https://github.com/mablhq/mabl-for-agents
+officialRegistryName: com.mabl/mcp
+category: browser-automation
+tags:
+  - mabl
+  - testing
+  - qa
+  - test-automation
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.mabl.com/mcp"
+      }
+    prerequisites:
+      - mabl account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

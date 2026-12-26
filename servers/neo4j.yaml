@@ -1,0 +1,68 @@
+id: neo4j
+name: Neo4j
+description: Official Neo4j MCP server to inspect graph schemas and run Cypher queries.
+author: Neo4j
+url: https://github.com/neo4j/mcp
+license: GPL-3.0
+officialRegistryName: io.github.neo4j/mcp
+category: databases
+tags:
+  - neo4j
+  - graph-database
+  - cypher
+  - knowledge-graph
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run locally with uvx (neo4j-mcp-server)
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "neo4j-mcp-server"
+        ],
+        "env": {
+          "NEO4J_MCP_URI": "${NEO4J_MCP_URI}",
+          "NEO4J_MCP_USERNAME": "${NEO4J_MCP_USERNAME}",
+          "NEO4J_MCP_PASSWORD": "${NEO4J_MCP_PASSWORD}",
+          "NEO4J_MCP_DATABASE": "${NEO4J_MCP_DATABASE}"
+        }
+      }
+    prerequisites:
+      - Python
+      - uv
+      - Running Neo4j instance
+    parameters:
+      - name: Neo4j URI
+        key: NEO4J_MCP_URI
+        description: Connection URI of the Neo4j instance
+        required: true
+        placeholder: bolt://localhost:7687
+        secret: false
+      - name: Neo4j Username
+        key: NEO4J_MCP_USERNAME
+        description: Database username
+        required: true
+        placeholder: neo4j
+        secret: false
+      - name: Neo4j Password
+        key: NEO4J_MCP_PASSWORD
+        description: Database password
+        required: true
+        secret: true
+      - name: Neo4j Database
+        key: NEO4J_MCP_DATABASE
+        description: Database name
+        required: true
+        placeholder: neo4j
+        secret: false
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

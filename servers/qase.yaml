@@ -1,0 +1,32 @@
+id: qase
+name: Qase
+description: Official Qase MCP server to manage test cases, runs, suites, and defects.
+author: Qase
+url: https://github.com/qase-tms/qase-mcp-server
+officialRegistryName: io.qase/mcp-server
+category: developer-tools
+tags:
+  - qase
+  - test-management
+  - qa
+  - testing
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.qase.io/mcp"
+      }
+    prerequisites:
+      - Qase account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

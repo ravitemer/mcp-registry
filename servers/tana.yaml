@@ -1,0 +1,31 @@
+id: tana
+name: Tana
+description: Official Tana MCP server to search and edit notes, meetings, and tasks in your Tana workspace.
+author: Tana
+url: https://tana.inc/learn/guides/use-tana-with-claude
+category: productivity
+tags:
+  - tana
+  - notes
+  - meetings
+  - knowledge-base
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://home.tana.inc/mcp"
+      }
+    prerequisites:
+      - Tana account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

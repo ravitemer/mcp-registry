@@ -1,0 +1,31 @@
+id: olostep
+name: Olostep
+description: Official Olostep MCP server for web search, scraping, and crawling.
+author: Olostep
+url: https://github.com/olostep/olostep-mcp-server
+category: search-and-web
+tags:
+  - olostep
+  - web-scraping
+  - crawling
+  - search
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.olostep.com/mcp"
+      }
+    prerequisites:
+      - Olostep account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

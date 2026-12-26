@@ -1,0 +1,30 @@
+id: mem0
+name: Mem0
+description: Official Mem0 MCP server to store, search, and manage persistent memory for AI agents.
+author: Mem0
+url: https://docs.mem0.ai/platform/mem0-mcp
+category: ai-and-memory
+tags:
+  - mem0
+  - memory
+  - agents
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.mem0.ai/mcp/"
+      }
+    prerequisites:
+      - Mem0 account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

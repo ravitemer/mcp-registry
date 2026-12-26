@@ -1,0 +1,33 @@
+id: dagster
+name: Dagster+
+description: >-
+  Official Dagster+ MCP server to inspect assets, runs, and pipeline health. EU organizations use
+  mcp.agent.eu.dagster.cloud.
+author: Dagster Labs
+url: https://docs.dagster.io/getting-started/ai-tools/dagster-mcp
+category: data-and-analytics
+tags:
+  - dagster
+  - orchestration
+  - data-pipelines
+  - assets
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.agent.dagster.cloud/mcp"
+      }
+    prerequisites:
+      - Dagster Labs account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

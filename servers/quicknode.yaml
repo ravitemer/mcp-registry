@@ -1,0 +1,31 @@
+id: quicknode
+name: Quicknode
+description: Official Quicknode MCP server to manage blockchain endpoints, streams, and account usage.
+author: Quicknode
+url: https://www.quicknode.com/docs/build-with-ai/quicknode-mcp
+category: cloud-infrastructure
+tags:
+  - quicknode
+  - blockchain
+  - rpc
+  - web3
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.quicknode.com/mcp"
+      }
+    prerequisites:
+      - Quicknode account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

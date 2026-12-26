@@ -1,0 +1,31 @@
+id: honeybadger
+name: Honeybadger
+description: Official Honeybadger MCP server to debug errors, query logs, and manage alarms and check-ins.
+author: Honeybadger
+url: https://github.com/honeybadger-io/honeybadger-mcp-server
+category: monitoring-and-security
+tags:
+  - honeybadger
+  - errors
+  - uptime
+  - logs
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.honeybadger.io/mcp"
+      }
+    prerequisites:
+      - Honeybadger account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

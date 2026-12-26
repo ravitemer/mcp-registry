@@ -1,0 +1,31 @@
+id: coinmarketcap
+name: CoinMarketCap
+description: Official CoinMarketCap MCP server for cryptocurrency prices, rankings, and market data.
+author: CoinMarketCap
+url: https://pro.coinmarketcap.com/api/documentation/ai-agent-hub/mcp
+officialRegistryName: com.coinmarketcap/coinmarketcap
+category: finance-and-payments
+tags:
+  - coinmarketcap
+  - crypto
+  - market-data
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.coinmarketcap.com/mcp"
+      }
+    prerequisites:
+      - CoinMarketCap account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

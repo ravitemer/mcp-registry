@@ -1,0 +1,38 @@
+id: sap_fiori
+name: SAP Fiori
+description: Official SAP Fiori MCP server to create and modify SAP Fiori applications.
+author: SAP
+url: https://github.com/SAP/open-ux-tools
+license: Apache-2.0
+officialRegistryName: io.github.SAP/fiori-mcp-server
+category: developer-tools
+tags:
+  - sap
+  - fiori
+  - fiori-elements
+  - frontend
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run locally with npx (@sap-ux/fiori-mcp-server)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@sap-ux/fiori-mcp-server@latest",
+          "fiori-mcp"
+        ]
+      }
+    prerequisites:
+      - Node.js 22+
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

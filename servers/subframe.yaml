@@ -1,0 +1,32 @@
+id: subframe
+name: Subframe
+description: Official Subframe MCP server to design UI and bring Subframe components into your codebase.
+author: Subframe
+url: https://docs.subframe.com/agent/mcp-server
+officialRegistryName: com.subframe/subframe
+category: design-and-media
+tags:
+  - subframe
+  - ui-design
+  - react
+  - components
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.subframe.com/mcp"
+      }
+    prerequisites:
+      - Subframe account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

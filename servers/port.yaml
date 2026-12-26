@@ -1,0 +1,32 @@
+id: port
+name: Port
+description: Official Port MCP server to query your software catalog, scorecards, and developer portal actions.
+author: Port
+url: https://docs.port.io/ai-interfaces/port-mcp-server/overview-and-installation
+officialRegistryName: io.port/Port
+category: developer-tools
+tags:
+  - port
+  - internal-developer-portal
+  - platform-engineering
+  - service-catalog
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.port.io/v1"
+      }
+    prerequisites:
+      - Port account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

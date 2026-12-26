@@ -1,0 +1,32 @@
+id: roboflow
+name: Roboflow
+description: Official Roboflow MCP server to manage computer vision datasets, models, and workflows.
+author: Roboflow
+url: https://docs.roboflow.com/developer/mcp-server
+officialRegistryName: com.roboflow/roboflow-mcp
+category: ai-and-memory
+tags:
+  - roboflow
+  - computer-vision
+  - datasets
+  - machine-learning
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.roboflow.com/mcp"
+      }
+    prerequisites:
+      - Roboflow account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

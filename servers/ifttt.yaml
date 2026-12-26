@@ -1,0 +1,32 @@
+id: ifttt
+name: IFTTT
+description: Official IFTTT MCP server to create Applets and run actions across connected services.
+author: IFTTT
+url: https://ifttt.com/mcp
+officialRegistryName: com.ifttt/mcp
+category: browser-automation
+tags:
+  - ifttt
+  - automation
+  - applets
+  - smart-home
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://ifttt.com/mcp"
+      }
+    prerequisites:
+      - IFTTT account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

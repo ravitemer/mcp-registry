@@ -1,0 +1,40 @@
+id: microsoft_clarity
+name: Microsoft Clarity
+description: >-
+  Official Microsoft Clarity MCP server for website analytics, session recordings, and AI visibility
+  data.
+author: Microsoft
+url: https://github.com/microsoft/clarity-mcp-server
+license: MIT
+category: data-and-analytics
+tags:
+  - clarity
+  - microsoft
+  - web-analytics
+  - session-recordings
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run locally with npx and sign in to Microsoft Clarity from your browser
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "--prefer-online",
+          "@microsoft/clarity-mcp-server@latest"
+        ]
+      }
+    prerequisites:
+      - Node.js
+      - Microsoft Clarity account
+    transports:
+      - stdio
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

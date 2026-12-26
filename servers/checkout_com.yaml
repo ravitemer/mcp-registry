@@ -1,0 +1,30 @@
+id: checkout_com
+name: Checkout.com
+description: Official Checkout.com MCP server to query payments and get integration guidance.
+author: Checkout.com
+url: https://www.checkout.com/docs/developer-resources/checkout-com-mcp-server
+category: finance-and-payments
+tags:
+  - checkout-com
+  - payments
+  - disputes
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.checkout.com"
+      }
+    prerequisites:
+      - Checkout.com account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

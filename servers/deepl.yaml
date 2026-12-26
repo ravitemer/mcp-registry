@@ -1,0 +1,32 @@
+id: deepl
+name: DeepL
+description: Official DeepL MCP server to translate and rephrase text and documents.
+author: DeepL
+url: https://developers.deepl.com/docs/mcp
+officialRegistryName: com.deepl/deepl
+category: other
+tags:
+  - deepl
+  - translation
+  - localization
+  - language
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.deepl.com/v1/mcp"
+      }
+    prerequisites:
+      - DeepL account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

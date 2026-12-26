@@ -1,0 +1,30 @@
+id: open_targets
+name: Open Targets Platform
+description: Official Open Targets Platform MCP server for drug target, disease, and genetics evidence.
+author: Open Targets
+url: https://github.com/opentargets/open-targets-platform-mcp
+category: research-and-docs
+tags:
+  - open-targets
+  - drug-discovery
+  - genetics
+  - bioinformatics
+capabilities:
+  - tools
+installations:
+  - name: Remote
+    description: Connect to the official hosted Streamable HTTP MCP server (no sign-in required)
+    config: |-
+      {
+        "url": "https://mcp.platform.opentargets.org/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

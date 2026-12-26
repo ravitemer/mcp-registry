@@ -1,0 +1,30 @@
+id: nuxt
+name: Nuxt
+description: Official Nuxt MCP server for Nuxt documentation, modules, and deployment guides.
+author: Nuxt
+url: https://nuxt.com/docs/4.x/guide/ai/mcp
+category: developer-tools
+tags:
+  - nuxt
+  - vue
+  - framework
+  - documentation
+capabilities:
+  - tools
+installations:
+  - name: Remote
+    description: Connect to the official hosted Streamable HTTP MCP server (no sign-in required)
+    config: |-
+      {
+        "url": "https://nuxt.com/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

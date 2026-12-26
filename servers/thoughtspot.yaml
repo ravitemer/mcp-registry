@@ -1,0 +1,32 @@
+id: thoughtspot
+name: ThoughtSpot
+description: Official ThoughtSpot MCP server to ask questions of your governed business data.
+author: ThoughtSpot
+url: https://developers.thoughtspot.com/docs/mcp-integration
+officialRegistryName: app.thoughtspot/mcp-server
+category: data-and-analytics
+tags:
+  - thoughtspot
+  - bi
+  - analytics
+  - dashboards
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://agent.thoughtspot.app/mcp"
+      }
+    prerequisites:
+      - ThoughtSpot account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,53 @@
+id: octopus_deploy
+name: Octopus Deploy
+description: Official Octopus Deploy MCP server to inspect projects, releases, deployments, and environments.
+author: Octopus Deploy
+url: https://github.com/OctopusDeploy/mcp-server
+license: Apache-2.0
+category: developer-tools
+tags:
+  - octopus-deploy
+  - deployment
+  - ci-cd
+  - release-management
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run locally with npx (@octopusdeploy/mcp-server)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@octopusdeploy/mcp-server"
+        ],
+        "env": {
+          "OCTOPUS_API_KEY": "${OCTOPUS_API_KEY}",
+          "OCTOPUS_SERVER_URL": "${OCTOPUS_SERVER_URL}"
+        }
+      }
+    prerequisites:
+      - Node.js
+      - Octopus Deploy instance
+    parameters:
+      - name: Octopus API Key
+        key: OCTOPUS_API_KEY
+        description: API key for your Octopus Server
+        required: true
+        secret: true
+      - name: Octopus Server URL
+        key: OCTOPUS_SERVER_URL
+        description: URL of your Octopus Server
+        required: true
+        placeholder: https://your-octopus.com
+        secret: false
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

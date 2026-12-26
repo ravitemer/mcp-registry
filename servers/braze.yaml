@@ -1,0 +1,33 @@
+id: braze
+name: Braze
+description: >-
+  Official Braze MCP server for campaigns, Canvases, segments, and analytics. EU access is at
+  mcp.braze.eu.
+author: Braze
+url: https://www.braze.com/docs/developer_guide/mcp_server
+category: communication
+tags:
+  - braze
+  - customer-engagement
+  - campaigns
+  - marketing
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.braze.com/mcp"
+      }
+    prerequisites:
+      - Braze account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

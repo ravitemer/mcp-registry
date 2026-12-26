@@ -1,0 +1,31 @@
+id: statsig
+name: Statsig
+description: Official Statsig MCP server to work with feature gates, experiments, and metrics.
+author: Statsig
+url: https://docs.statsig.com/integrations/mcp/claude-connector
+category: developer-tools
+tags:
+  - statsig
+  - feature-flags
+  - experiments
+  - analytics
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://api.statsig.com/v3/mcp"
+      }
+    prerequisites:
+      - Statsig account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,34 @@
+id: fly
+name: Fly.io
+description: >-
+  Official Fly.io MCP server to manage apps, Machines, volumes, secrets, Managed Postgres, and
+  Sprites.
+author: Fly.io
+url: https://fly.io/docs/mcp/
+officialRegistryName: io.fly/fly-mcp
+category: cloud-infrastructure
+tags:
+  - fly
+  - hosting
+  - deployment
+  - postgres
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.fly.io"
+      }
+    prerequisites:
+      - Fly.io account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

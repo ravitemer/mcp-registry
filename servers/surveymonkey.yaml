@@ -1,0 +1,31 @@
+id: surveymonkey
+name: SurveyMonkey
+description: Official SurveyMonkey MCP server to create surveys and analyze responses.
+author: SurveyMonkey
+url: https://www.surveymonkey.com/apps/BKcduxPnkCN4NFCRokUYCw_3D_3D/details/
+category: productivity
+tags:
+  - surveymonkey
+  - surveys
+  - forms
+  - feedback
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.surveymonkey.com/mcp"
+      }
+    prerequisites:
+      - SurveyMonkey account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

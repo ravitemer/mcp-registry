@@ -1,0 +1,48 @@
+id: codacy
+name: Codacy
+description: >-
+  Official Codacy MCP server for code quality issues, security findings, coverage, and pull request
+  analysis.
+author: Codacy
+url: https://github.com/codacy/codacy-mcp-server
+license: MIT
+category: developer-tools
+tags:
+  - codacy
+  - code-quality
+  - security
+  - coverage
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run locally with npx (@codacy/codacy-mcp)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@codacy/codacy-mcp"
+        ],
+        "env": {
+          "CODACY_ACCOUNT_TOKEN": "${CODACY_ACCOUNT_TOKEN}"
+        }
+      }
+    prerequisites:
+      - Node.js
+      - Codacy account
+    parameters:
+      - name: Codacy Account Token
+        key: CODACY_ACCOUNT_TOKEN
+        description: Account API token from your Codacy account settings
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

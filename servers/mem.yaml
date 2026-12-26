@@ -1,0 +1,30 @@
+id: mem
+name: Mem
+description: Official Mem MCP server to create, search, and organize notes.
+author: Mem Labs
+url: https://docs.mem.ai/mcp/setup
+category: productivity
+tags:
+  - mem
+  - notes
+  - knowledge-base
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.mem.ai/mcp"
+      }
+    prerequisites:
+      - Mem Labs account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,32 @@
+id: basecamp
+name: Basecamp
+description: Official Basecamp MCP server for projects, to-dos, cards, messages, docs, and schedules.
+author: 37signals
+url: https://basecamp.com/mcp
+officialRegistryName: com.basecamp/mcp
+category: productivity
+tags:
+  - basecamp
+  - project-management
+  - to-dos
+  - messages
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.basecamp.com/mcp"
+      }
+    prerequisites:
+      - 37signals account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

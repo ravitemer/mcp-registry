@@ -1,0 +1,31 @@
+id: datahub
+name: DataHub
+description: Official DataHub MCP server to search the data catalog, inspect lineage, and explore metadata.
+author: DataHub
+url: https://docs.datahub.com/docs/features/feature-guides/mcp
+category: data-and-analytics
+tags:
+  - datahub
+  - data-catalog
+  - metadata
+  - lineage
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.datahub.com/mcp"
+      }
+    prerequisites:
+      - DataHub account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

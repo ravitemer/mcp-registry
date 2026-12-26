@@ -1,0 +1,63 @@
+id: porkbun
+name: Porkbun
+description: Official Porkbun MCP server for domains, DNS, SSL, and hosting.
+author: Porkbun
+url: https://porkbun.com/mcp
+officialRegistryName: com.porkbun/mcp
+category: cloud-infrastructure
+tags:
+  - porkbun
+  - domains
+  - dns
+  - registrar
+  - ssl
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.porkbun.com/mcp"
+      }
+    prerequisites:
+      - Porkbun account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: NPX
+    description: Run locally with npx (@porkbunllc/mcp-server)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@porkbunllc/mcp-server"
+        ],
+        "env": {
+          "PORKBUN_API_KEY": "${PORKBUN_API_KEY}",
+          "PORKBUN_SECRET_API_KEY": "${PORKBUN_SECRET_API_KEY}"
+        }
+      }
+    prerequisites:
+      - Node.js
+    parameters:
+      - name: Porkbun API Key
+        key: PORKBUN_API_KEY
+        description: Porkbun API key (pk1_...)
+        required: true
+        secret: true
+      - name: Porkbun Secret API Key
+        key: PORKBUN_SECRET_API_KEY
+        description: Porkbun secret API key (sk1_...)
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,39 @@
+id: ui5
+name: SAPUI5 / OpenUI5
+description: >-
+  Official UI5 MCP server for SAPUI5 and OpenUI5 development: API reference, guidelines, and project
+  tooling.
+author: SAP
+url: https://github.com/UI5/mcp-server
+license: Apache-2.0
+officialRegistryName: io.github.UI5/mcp-server
+category: developer-tools
+tags:
+  - ui5
+  - sap
+  - openui5
+  - frontend
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run locally with npx (@ui5/mcp-server)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@ui5/mcp-server"
+        ]
+      }
+    prerequisites:
+      - Node.js
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

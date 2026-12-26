@@ -1,0 +1,32 @@
+id: scrapfly
+name: Scrapfly
+description: Official Scrapfly MCP server to scrape websites, extract structured data, and capture screenshots.
+author: Scrapfly
+url: https://scrapfly.io/docs/mcp/getting-started
+officialRegistryName: io.scrapfly.mcp/mcp
+category: search-and-web
+tags:
+  - scrapfly
+  - web-scraping
+  - data-extraction
+  - screenshots
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.scrapfly.io/mcp"
+      }
+    prerequisites:
+      - Scrapfly account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

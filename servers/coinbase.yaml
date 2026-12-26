@@ -1,0 +1,33 @@
+id: coinbase
+name: Coinbase
+description: >-
+  Official Coinbase for Agents MCP server to access your Coinbase account, market data, and x402
+  payments.
+author: Coinbase
+url: https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/coinbase-mcp
+category: finance-and-payments
+tags:
+  - coinbase
+  - crypto
+  - trading
+  - x402
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://agents.coinbase.com/mcp"
+      }
+    prerequisites:
+      - Coinbase account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

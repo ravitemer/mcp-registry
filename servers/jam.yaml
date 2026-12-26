@@ -1,0 +1,34 @@
+id: jam
+name: Jam
+description: >-
+  Official Jam MCP server to pull bug report context such as console logs, network requests, and
+  user events.
+author: Jam
+url: https://jam.dev/docs/debug-a-jam/mcp
+officialRegistryName: dev.jam/jam
+category: developer-tools
+tags:
+  - jam
+  - bug-reports
+  - debugging
+  - screen-recording
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.jam.dev/mcp"
+      }
+    prerequisites:
+      - Jam account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

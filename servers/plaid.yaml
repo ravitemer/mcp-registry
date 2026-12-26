@@ -1,0 +1,31 @@
+id: plaid
+name: Plaid Dashboard
+description: Official Plaid Dashboard MCP server to diagnose Items and review Plaid integration and usage data.
+author: Plaid
+url: https://plaid.com/docs/resources/mcp/
+category: finance-and-payments
+tags:
+  - plaid
+  - banking
+  - fintech
+  - api
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://api.dashboard.plaid.com/mcp/"
+      }
+    prerequisites:
+      - Plaid account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

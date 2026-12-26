@@ -1,0 +1,32 @@
+id: bitly
+name: Bitly
+description: Official Bitly MCP server to create short links and QR codes and review click analytics.
+author: Bitly
+url: https://dev.bitly.com/bitly-mcp/
+officialRegistryName: com.bitly/mcp
+category: productivity
+tags:
+  - bitly
+  - short-links
+  - qr-codes
+  - analytics
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://api-ssl.bitly.com/v4/mcp"
+      }
+    prerequisites:
+      - Bitly account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

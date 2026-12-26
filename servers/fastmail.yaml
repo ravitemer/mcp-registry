@@ -1,0 +1,32 @@
+id: fastmail
+name: Fastmail
+description: Official Fastmail MCP server for email, calendars, and contacts.
+author: Fastmail
+url: >-
+  https://www.fastmail.help/hc/en-us/articles/15869557281295-Connecting-AI-tools-via-Fastmail-s-MCP-server
+category: communication
+tags:
+  - fastmail
+  - email
+  - calendar
+  - contacts
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://api.fastmail.com/mcp"
+      }
+    prerequisites:
+      - Fastmail account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

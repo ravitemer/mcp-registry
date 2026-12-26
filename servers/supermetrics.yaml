@@ -1,0 +1,34 @@
+id: supermetrics
+name: Supermetrics
+description: >-
+  Official Supermetrics MCP server to query marketing data across connected ad and analytics
+  platforms.
+author: Supermetrics
+url: https://mcp.supermetrics.com/docs
+officialRegistryName: com.supermetrics/supermetrics
+category: data-and-analytics
+tags:
+  - supermetrics
+  - marketing
+  - analytics
+  - reporting
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.supermetrics.com/mcp"
+      }
+    prerequisites:
+      - Supermetrics account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

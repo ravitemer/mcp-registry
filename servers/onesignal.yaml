@@ -1,0 +1,31 @@
+id: onesignal
+name: OneSignal
+description: Official OneSignal MCP server for push, email, and in-app messaging campaigns.
+author: OneSignal
+url: https://documentation.onesignal.com/docs/en/mcp-server
+category: communication
+tags:
+  - onesignal
+  - push-notifications
+  - email
+  - sms
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://api.onesignal.com/mcp/oauth"
+      }
+    prerequisites:
+      - OneSignal account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

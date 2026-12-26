@@ -1,0 +1,40 @@
+id: nuget
+name: NuGet
+description: >-
+  Official NuGet MCP server for package information, updates, and vulnerability fixes in .NET
+  projects.
+author: Microsoft
+url: https://github.com/NuGet/Home
+officialRegistryName: com.microsoft/nuget
+category: developer-tools
+tags:
+  - nuget
+  - dotnet
+  - packages
+  - dependencies
+capabilities:
+  - tools
+installations:
+  - name: DNX
+    description: Run locally with dnx from the .NET SDK
+    config: |-
+      {
+        "command": "dnx",
+        "args": [
+          "NuGet.Mcp.Server",
+          "--source",
+          "https://api.nuget.org/v3/index.json",
+          "--yes"
+        ]
+      }
+    prerequisites:
+      - .NET 10 SDK
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false
