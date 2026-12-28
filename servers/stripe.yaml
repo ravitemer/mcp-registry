@@ -1,13 +1,13 @@
 id: stripe
 name: Stripe
 description: >-
-  Official Stripe MCP server for managing customers, payment intents, invoices,
-  subscriptions, refunds, products, and searching Stripe documentation.
+  Official Stripe MCP server for managing customers, payment intents, invoices, subscriptions,
+  refunds, products, and searching Stripe documentation.
 author: Stripe
 url: https://github.com/stripe/agent-toolkit
 homepage: https://docs.stripe.com/mcp
 license: MIT
-version: 0.3.4
+version: 0.2.4
 officialRegistryName: com.stripe/mcp
 category: finance-and-payments
 tags:

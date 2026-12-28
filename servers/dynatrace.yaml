@@ -49,3 +49,6 @@ official: true
 featured: false
 verified: false
 sponsored: false
+version: 13.0.0
+icon: >-
+  https://raw.githubusercontent.com/Dynatrace/dynatrace-for-ai/main/Dynatrace_Logo_color_positive.png

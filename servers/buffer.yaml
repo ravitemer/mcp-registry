@@ -30,3 +30,6 @@ official: true
 featured: false
 verified: false
 sponsored: false
+version: 1.0.0
+icon: https://buffer.com/img/logos/buffer-logo.png
+homepage: https://developers.buffer.com/guides/integrations/mcp.html

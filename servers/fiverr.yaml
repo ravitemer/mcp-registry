@@ -30,3 +30,6 @@ official: true
 featured: false
 verified: false
 sponsored: false
+version: 1.0.0
+icon: >-
+  https://fiverr-res.cloudinary.com/image/upload/f_auto,q_auto/v1/attachments/generic_asset/asset/ef3828ba2bd94caa5833ebe069128a59-1793358849777/logo.png

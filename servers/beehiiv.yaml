@@ -30,3 +30,5 @@ official: true
 featured: false
 verified: false
 sponsored: false
+version: 0.1.0
+icon: https://media.beehiiv.com/www/logo_dark.png
