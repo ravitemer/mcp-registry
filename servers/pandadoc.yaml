@@ -32,3 +32,5 @@ official: true
 featured: false
 verified: false
 sponsored: false
+version: 1.0.0
+icon: https://raw.githubusercontent.com/PandaDoc/mcp-server-guide/main/assets/pd-logo_green.png

@@ -4,7 +4,7 @@ description: 'Auth0 MCP Server: Manage Auth0 applications, APIs, actions, logs, 
 author: Auth0
 url: https://github.com/auth0/auth0-mcp-server
 homepage: https://auth0.com
-version: 0.1.0-beta.10
+version: 0.1.0-beta.19
 officialRegistryName: com.auth0/mcp
 category: monitoring-and-security
 tags:
@@ -36,3 +36,5 @@ official: true
 featured: false
 verified: true
 sponsored: false
+icon: >-
+  https://raw.githubusercontent.com/auth0/auth0-mcp-server/89e8df431eaea3d4cd4a23fb7b611f575c964de9/icon.png

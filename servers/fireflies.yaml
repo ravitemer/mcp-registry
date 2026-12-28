@@ -33,3 +33,5 @@ official: true
 featured: false
 verified: false
 sponsored: false
+version: 1.2.2
+icon: https://fireflies.ai/icon.png

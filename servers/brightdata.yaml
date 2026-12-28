@@ -4,7 +4,7 @@ description: Bright Data's Web MCP server enabling AI agents to search, extract 
 author: Bright Data
 url: https://github.com/brightdata/brightdata-mcp
 homepage: https://brightdata.com
-version: 5.1.0
+version: 5.3.0
 officialRegistryName: io.github.brightdata/brightdata-mcp
 category: search-and-web
 tags:

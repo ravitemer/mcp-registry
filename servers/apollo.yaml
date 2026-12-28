@@ -34,3 +34,5 @@ official: true
 featured: false
 verified: false
 sponsored: false
+version: 0.1.2
+icon: https://www.apollo.io/icon.svg

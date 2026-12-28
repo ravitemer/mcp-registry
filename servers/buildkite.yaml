@@ -4,7 +4,7 @@ description: MCP server exposing Buildkite API data (pipelines, builds, jobs, te
 author: Buildkite
 url: https://github.com/buildkite/buildkite-mcp-server
 homepage: https://buildkite.com
-version: 1.43.0
+version: 1.45.0
 officialRegistryName: io.github.buildkite/buildkite-mcp-server
 category: developer-tools
 tags:

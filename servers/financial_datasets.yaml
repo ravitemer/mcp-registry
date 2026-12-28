@@ -32,3 +32,6 @@ official: true
 featured: false
 verified: false
 sponsored: false
+version: 1.0.0
+icon: https://www.financialdatasets.ai/apple-touch-icon.png
+homepage: https://docs.financialdatasets.ai/mcp-server
