@@ -1,8 +1,6 @@
 id: paytm_payments
 name: Paytm Payment Gateway
-description: >-
-  Official Paytm Payment Gateway MCP server to work with payments, payment links, and settlements
-  on Paytm.
+description: Official Paytm Payment Gateway MCP server to manage payments for a merchant account.
 author: Paytm
 url: https://www.paytmpayments.com/docs/mcp-server-overview
 category: finance-and-payments
