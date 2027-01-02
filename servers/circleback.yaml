@@ -1,0 +1,33 @@
+id: circleback
+name: Circleback
+description: >-
+  Official Circleback MCP server to search meeting notes, transcripts, and action items.
+author: Circleback
+url: https://circleback.ai/docs/mcp
+officialRegistryName: ai.circleback/circleback
+category: communication
+tags:
+  - circleback
+  - meetings
+  - transcripts
+  - notes
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://circleback.ai/api/mcp"
+      }
+    prerequisites:
+      - Circleback account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

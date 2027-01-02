@@ -1,0 +1,34 @@
+id: unblocked
+name: Unblocked
+description: >-
+  Official Unblocked MCP server to bring engineering context from code, pull requests, docs, and
+  chat to coding agents.
+author: Unblocked
+url: https://docs.getunblocked.com
+officialRegistryName: com.getunblocked/unblocked-mcp
+category: developer-tools
+tags:
+  - unblocked
+  - code-context
+  - knowledge
+  - engineering
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://getunblocked.com/api/mcpsse"
+      }
+    prerequisites:
+      - Unblocked account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

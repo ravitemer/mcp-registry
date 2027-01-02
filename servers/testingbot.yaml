@@ -1,0 +1,33 @@
+id: testingbot
+name: TestingBot
+description: >-
+  Official TestingBot MCP server to run browser, mobile, and app tests on the TestingBot cloud.
+author: TestingBot
+url: https://github.com/testingbot/mcp-server
+officialRegistryName: com.testingbot/mcp-server
+category: browser-automation
+tags:
+  - testingbot
+  - testing
+  - cross-browser
+  - mobile-testing
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.testingbot.com/mcp"
+      }
+    prerequisites:
+      - TestingBot account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

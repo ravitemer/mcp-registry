@@ -1,0 +1,32 @@
+id: coinpaprika
+name: CoinPaprika
+description: >-
+  Official CoinPaprika MCP server to get crypto prices, tickers, exchanges, and OHLCV data.
+author: CoinPaprika
+url: https://docs.coinpaprika.com/mcp-introduction
+officialRegistryName: com.coinpaprika/coinpaprika
+category: finance-and-payments
+tags:
+  - coinpaprika
+  - crypto
+  - market-data
+capabilities:
+  - tools
+installations:
+  - name: Remote
+    description: >-
+      Connect to the official hosted Streamable HTTP MCP server (no authentication required)
+    config: |-
+      {
+        "url": "https://mcp.coinpaprika.com/streamable-http"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

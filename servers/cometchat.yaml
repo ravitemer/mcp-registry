@@ -1,0 +1,33 @@
+id: cometchat
+name: CometChat
+description: >-
+  Official CometChat MCP server to search CometChat docs and manage apps, users, and settings.
+author: CometChat
+url: https://github.com/cometchat/docs-mcp
+officialRegistryName: io.github.cometchat/docs-mcp
+category: communication
+tags:
+  - cometchat
+  - chat
+  - sdk
+  - messaging
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.cometchat.com/mcp"
+      }
+    prerequisites:
+      - CometChat account (only for account tools)
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

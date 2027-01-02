@@ -1,0 +1,33 @@
+id: ihme_gbd
+name: IHME Global Burden of Disease
+description: >-
+  Official IHME Global Burden of Disease MCP server to explore Global Burden of Disease 2023
+  estimates.
+author: Institute for Health Metrics and Evaluation
+url: https://www.healthdata.org/explore-gbd-2023-study-estimates-claude
+category: research-and-docs
+tags:
+  - ihme-gbd
+  - health
+  - epidemiology
+  - statistics
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://gbdmcp.healthdata.org/mcp"
+      }
+    prerequisites:
+      - IHME account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

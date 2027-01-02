@@ -1,0 +1,31 @@
+id: profound
+name: Profound
+description: Official Profound MCP server to analyze brand visibility across AI answer engines.
+author: Profound
+url: https://docs.tryprofound.com
+category: data-and-analytics
+tags:
+  - profound
+  - ai-visibility
+  - seo
+  - marketing
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.tryprofound.com/mcp"
+      }
+    prerequisites:
+      - Profound account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

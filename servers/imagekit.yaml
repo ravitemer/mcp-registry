@@ -1,0 +1,55 @@
+id: imagekit
+name: ImageKit
+description: >-
+  Official ImageKit MCP servers to manage media assets, account settings, and image
+  transformations.
+author: ImageKit
+url: https://github.com/imagekit-developer/skills
+officialRegistryName: io.imagekit/dam
+category: design-and-media
+tags:
+  - imagekit
+  - images
+  - media-library
+  - cdn
+capabilities:
+  - tools
+installations:
+  - name: Remote Media Library (OAuth)
+    description: Connect to the official hosted media library (DAM) MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://imagekit.io/mcp/dam"
+      }
+    prerequisites:
+      - ImageKit account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: Remote Admin (OAuth)
+    description: Manage origins, URL endpoints, and usage analytics; sign in with OAuth
+    config: |-
+      {
+        "url": "https://imagekit.io/mcp/admin"
+      }
+    prerequisites:
+      - ImageKit account
+    transports:
+      - streamable-http
+    auth: oauth
+  - name: Remote DevTools
+    description: Search docs and build transformations (no authentication required)
+    config: |-
+      {
+        "url": "https://devtools-mcp.imagekit.io/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: none
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

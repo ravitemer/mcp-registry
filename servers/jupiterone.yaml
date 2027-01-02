@@ -1,0 +1,45 @@
+id: jupiterone
+name: JupiterOne
+description: >-
+  Official JupiterOne MCP server to query assets, relationships, and security findings.
+author: JupiterOne
+url: https://docs.jupiterone.io/integrations/jupiterone-mcp-server
+category: monitoring-and-security
+tags:
+  - jupiterone
+  - cyber-assets
+  - security
+  - compliance
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://${J1_SUBDOMAIN}.mcp.${J1_REGION}.jupiterone.io/mcp"
+      }
+    prerequisites:
+      - JupiterOne account
+    parameters:
+      - name: Account Subdomain
+        key: J1_SUBDOMAIN
+        description: Your JupiterOne account ID as it appears in the login URL
+        placeholder: j1dev
+        required: true
+        secret: false
+      - name: Region
+        key: J1_REGION
+        description: Region of your JupiterOne instance (us or eu)
+        placeholder: us
+        required: true
+        secret: false
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

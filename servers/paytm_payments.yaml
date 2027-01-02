@@ -1,0 +1,34 @@
+id: paytm_payments
+name: Paytm Payment Gateway
+description: >-
+  Official Paytm Payment Gateway MCP server to work with payments, payment links, and settlements
+  on Paytm.
+author: Paytm
+url: https://www.paytmpayments.com/docs/mcp-server-overview
+category: finance-and-payments
+tags:
+  - paytm-payments
+  - paytm
+  - payments
+  - india
+  - upi
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.paytmpayments.com/mcp"
+      }
+    prerequisites:
+      - Paytm merchant account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

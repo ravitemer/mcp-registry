@@ -1,0 +1,32 @@
+id: synapse
+name: Synapse
+description: >-
+  Official Synapse MCP server to explore biomedical research projects and datasets on Synapse.org.
+author: Sage Bionetworks
+url: https://www.synapse.org
+category: research-and-docs
+tags:
+  - synapse
+  - biomedical
+  - datasets
+  - open-science
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.synapse.org/mcp"
+      }
+    prerequisites:
+      - Synapse account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

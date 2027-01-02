@@ -1,0 +1,33 @@
+id: fish_audio
+name: Fish Audio
+description: >-
+  Official Fish Audio MCP server to generate speech, clone voices, and transcribe audio.
+author: Fish Audio
+url: https://docs.fish.audio/overview/mcp
+officialRegistryName: audio.fish/mcp
+category: design-and-media
+tags:
+  - fish-audio
+  - text-to-speech
+  - voice-cloning
+  - audio
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://api.fish.audio/mcp"
+      }
+    prerequisites:
+      - Fish Audio account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

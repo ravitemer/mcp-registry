@@ -1,0 +1,31 @@
+id: nutshell
+name: Nutshell CRM
+description: >-
+  Official Nutshell CRM MCP server to work with leads, contacts, and sales activity in Nutshell.
+author: Nutshell
+url: https://support.nutshell.com/en/articles/12631143-mcp-server
+category: productivity
+tags:
+  - nutshell
+  - crm
+  - sales
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://app.nutshell.com/mcp"
+      }
+    prerequisites:
+      - Nutshell account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

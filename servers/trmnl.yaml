@@ -1,0 +1,32 @@
+id: trmnl
+name: TRMNL
+description: Official TRMNL MCP server to manage TRMNL e-ink displays, playlists, and screens.
+author: TRMNL
+url: https://github.com/usetrmnl/trmnl-mcp
+officialRegistryName: com.trmnl/trmnl
+category: other
+tags:
+  - trmnl
+  - e-ink
+  - dashboard
+  - hardware
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://trmnl.com/mcp"
+      }
+    prerequisites:
+      - TRMNL account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

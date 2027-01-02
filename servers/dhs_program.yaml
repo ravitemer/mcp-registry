@@ -1,0 +1,33 @@
+id: dhs_program
+name: DHS Program
+description: >-
+  Official DHS Program MCP server to query Demographic and Health Surveys indicators across
+  countries.
+author: The DHS Program
+url: https://api.dhsprogram.com/#/mcp-overview.html
+category: research-and-docs
+tags:
+  - dhs-program
+  - health
+  - demographics
+  - surveys
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://api.dhsprogram.com/mcp"
+      }
+    prerequisites:
+      - DHS Program account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

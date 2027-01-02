@@ -1,0 +1,67 @@
+id: stackql
+name: StackQL
+description: Official StackQL MCP server to query and provision cloud infrastructure with SQL.
+author: StackQL
+url: https://github.com/stackql/stackql
+license: MIT
+category: cloud-infrastructure
+tags:
+  - stackql
+  - sql
+  - iac
+  - cloud
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run locally with npx (@stackql/mcp-server)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@stackql/mcp-server"
+        ]
+      }
+    prerequisites:
+      - Node.js
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+  - name: UVX
+    description: Run locally with uvx (stackql-mcp-server)
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "stackql-mcp-server"
+        ]
+      }
+    prerequisites:
+      - uv (Python package manager)
+    transports:
+      - stdio
+    auth: none
+  - name: Docker
+    description: Run locally with Docker (stackql/stackql-mcp)
+    config: |-
+      {
+        "command": "docker",
+        "args": [
+          "run",
+          "-i",
+          "--rm",
+          "stackql/stackql-mcp"
+        ]
+      }
+    prerequisites:
+      - Docker
+    transports:
+      - stdio
+    auth: none
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

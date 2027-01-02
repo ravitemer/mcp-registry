@@ -1,0 +1,33 @@
+id: productive
+name: Productive
+description: >-
+  Official Productive MCP server to work with projects, tasks, time entries, and budgets in
+  Productive.io.
+author: Productive
+url: https://help.productive.io/en/articles/14817386-mcp-server
+category: productivity
+tags:
+  - productive
+  - project-management
+  - time-tracking
+  - agency
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.productive.io/mcp"
+      }
+    prerequisites:
+      - Productive account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

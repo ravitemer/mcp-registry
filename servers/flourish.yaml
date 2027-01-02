@@ -1,0 +1,32 @@
+id: flourish
+name: Flourish
+description: >-
+  Official Flourish MCP server to create charts, maps, and interactive data visualizations.
+author: Flourish
+url: https://helpcenter.flourish.studio/hc/en-us/articles/16487012057999-Flourish-MCP-connector-an-intro
+category: data-and-analytics
+tags:
+  - flourish
+  - data-visualization
+  - charts
+  - maps
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://app.flourish.studio/mcp"
+      }
+    prerequisites:
+      - Flourish account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,33 @@
+id: sisense
+name: Sisense
+description: >-
+  Official Sisense MCP server to explore data models and ask analytics questions in Sisense.
+author: Sisense
+url: https://docs.sisense.com/main/SisenseLinux/mcp-connect-ai-agent.htm
+officialRegistryName: com.sisense/mcp
+category: data-and-analytics
+tags:
+  - sisense
+  - bi
+  - analytics
+  - dashboards
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.sisense.com/mcp"
+      }
+    prerequisites:
+      - Sisense account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,32 @@
+id: workable
+name: Workable
+description: >-
+  Official Workable MCP server to work with jobs, candidates, and hiring pipelines in Workable.
+author: Workable
+url: https://workable.readme.io/reference/workable-mcp-server
+category: productivity
+tags:
+  - workable
+  - recruiting
+  - ats
+  - hr
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.workable.com/mcp"
+      }
+    prerequisites:
+      - Workable account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

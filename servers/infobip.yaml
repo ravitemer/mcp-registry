@@ -1,0 +1,42 @@
+id: infobip
+name: Infobip
+description: Official Infobip MCP servers to send and track SMS and WhatsApp messages.
+author: Infobip
+url: https://github.com/infobip/mcp
+category: communication
+tags:
+  - infobip
+  - sms
+  - whatsapp
+  - messaging
+capabilities:
+  - tools
+installations:
+  - name: Remote SMS (OAuth)
+    description: Connect to the official hosted SMS MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.infobip.com/sms"
+      }
+    prerequisites:
+      - Infobip account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: Remote WhatsApp (OAuth)
+    description: Connect to the official hosted WhatsApp MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.infobip.com/whatsapp"
+      }
+    prerequisites:
+      - Infobip account
+    transports:
+      - streamable-http
+    auth: oauth
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

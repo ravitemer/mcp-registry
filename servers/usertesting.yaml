@@ -1,0 +1,32 @@
+id: usertesting
+name: UserTesting
+description: >-
+  Official UserTesting MCP server to explore user research tests, sessions, and insights.
+author: UserTesting
+url: https://help.usertesting.com/hc/en-us/articles/38351574748573-Introducing-the-UserTesting-MCP-Open-beta
+category: design-and-media
+tags:
+  - usertesting
+  - user-research
+  - ux
+  - testing
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://ai.usertesting.com/mcp"
+      }
+    prerequisites:
+      - UserTesting account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

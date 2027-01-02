@@ -1,0 +1,34 @@
+id: cloudbees
+name: CloudBees Unify
+description: >-
+  Official CloudBees Unify MCP server to query CI/CD pipelines, releases, and software delivery
+  data in CloudBees Unify.
+author: CloudBees
+url: https://docs.cloudbees.com/docs/cloudbees-unify/latest/unify-ai/explanation/understanding-the-mcp-server
+officialRegistryName: io.github.cloudbees/unify-mcp-server
+category: developer-tools
+tags:
+  - cloudbees
+  - ci-cd
+  - devops
+  - releases
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.cloudbees.io/v1/mcp"
+      }
+    prerequisites:
+      - CloudBees Unify account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

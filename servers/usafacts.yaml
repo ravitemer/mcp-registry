@@ -1,0 +1,31 @@
+id: usafacts
+name: USAFacts
+description: Official USAFacts MCP server to query US government data compiled by USAFacts.
+author: USAFacts
+url: https://usafacts.org/mcp
+category: data-and-analytics
+tags:
+  - usafacts
+  - government
+  - statistics
+  - open-data
+capabilities:
+  - tools
+installations:
+  - name: Remote
+    description: >-
+      Connect to the official hosted Streamable HTTP MCP server (no authentication required)
+    config: |-
+      {
+        "url": "https://data.mcp.usafacts.org/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

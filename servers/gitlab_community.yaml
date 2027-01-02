@@ -1,0 +1,55 @@
+id: gitlab_community
+name: GitLab (Community)
+description: >-
+  Community GitLab MCP server for projects, merge requests, issues, pipelines, and wikis,
+  including self-hosted GitLab.
+author: zereight
+url: https://github.com/zereight/gitlab-mcp
+license: MIT
+category: developer-tools
+tags:
+  - gitlab
+  - merge-requests
+  - ci-cd
+  - self-hosted
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run locally with npx (@zereight/mcp-gitlab)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@zereight/mcp-gitlab"
+        ],
+        "env": {
+          "GITLAB_PERSONAL_ACCESS_TOKEN": "${GITLAB_PERSONAL_ACCESS_TOKEN}",
+          "GITLAB_API_URL": "${GITLAB_API_URL}"
+        }
+      }
+    prerequisites:
+      - Node.js
+      - GitLab account
+    parameters:
+      - name: GitLab Personal Access Token
+        key: GITLAB_PERSONAL_ACCESS_TOKEN
+        description: Token with the scopes you want to allow
+        required: true
+        secret: true
+      - name: GitLab API URL
+        key: GITLAB_API_URL
+        description: API URL of GitLab.com or your own instance
+        placeholder: https://gitlab.com/api/v4
+        required: true
+        secret: false
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: false
+featured: false
+verified: false
+sponsored: false

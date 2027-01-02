@@ -1,0 +1,33 @@
+id: zerobounce
+name: ZeroBounce
+description: >-
+  Official ZeroBounce MCP server to validate, score, and find email addresses and test
+  deliverability.
+author: ZeroBounce
+url: https://github.com/zerobounce/zerobounce-mcp
+officialRegistryName: net.zerobounce/mcp
+category: communication
+tags:
+  - zerobounce
+  - email-validation
+  - deliverability
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.zerobounce.net/mcp"
+      }
+    prerequisites:
+      - ZeroBounce account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

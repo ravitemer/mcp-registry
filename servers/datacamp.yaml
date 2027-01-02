@@ -1,0 +1,34 @@
+id: datacamp
+name: DataCamp
+description: >-
+  Official DataCamp MCP server to search DataCamp courses, tutorials, cheat sheets, and other
+  learning content.
+author: DataCamp
+url: https://mcp-docs.datacamp.com/
+category: research-and-docs
+tags:
+  - datacamp
+  - education
+  - data-science
+  - courses
+capabilities:
+  - tools
+installations:
+  - name: Remote
+    description: >-
+      Connect to the official hosted Streamable HTTP MCP server (public tools need no
+      authentication)
+    config: |-
+      {
+        "url": "https://mcp.datacamp.com/v1/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

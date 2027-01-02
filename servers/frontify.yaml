@@ -1,0 +1,32 @@
+id: frontify
+name: Frontify
+description: >-
+  Official Frontify MCP server to search brand guidelines, assets, and libraries in Frontify.
+author: Frontify
+url: https://help.frontify.com/en/articles/14787214-frontify-mcp-beta
+category: design-and-media
+tags:
+  - frontify
+  - brand
+  - design
+  - assets
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.frontify-integrations.com/mcp"
+      }
+    prerequisites:
+      - Frontify account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,33 @@
+id: lemlist
+name: lemlist
+description: >-
+  Official lemlist MCP server to manage outreach campaigns, leads, and sales sequences.
+author: lemlist
+url: https://developer.lemlist.com/mcp/setup
+officialRegistryName: io.github.l3mpire/lemlist
+category: communication
+tags:
+  - lemlist
+  - sales
+  - outreach
+  - email
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://app.lemlist.com/mcp"
+      }
+    prerequisites:
+      - lemlist account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

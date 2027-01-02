@@ -1,0 +1,32 @@
+id: brandfetch
+name: Brandfetch
+description: Official Brandfetch MCP server to look up company logos, colors, and brand assets.
+author: Brandfetch
+url: https://brandfetch.com
+officialRegistryName: io.brandfetch/brandfetch
+category: design-and-media
+tags:
+  - brandfetch
+  - logos
+  - brand
+  - assets
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.brandfetch.io/mcp"
+      }
+    prerequisites:
+      - Brandfetch account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

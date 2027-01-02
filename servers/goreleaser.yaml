@@ -1,0 +1,37 @@
+id: goreleaser
+name: GoReleaser
+description: >-
+  Official GoReleaser MCP server to validate configurations, fix deprecations, and read the docs.
+author: GoReleaser
+url: https://github.com/goreleaser/mcp
+license: MIT
+category: developer-tools
+tags:
+  - goreleaser
+  - go
+  - releases
+  - ci-cd
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run locally with npx (@goreleaser/mcp)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@goreleaser/mcp"
+        ]
+      }
+    prerequisites:
+      - Node.js
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

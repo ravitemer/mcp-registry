@@ -1,0 +1,32 @@
+id: autodesk_help
+name: Autodesk Product Help
+description: >-
+  Official Autodesk Product Help MCP server to search help content for Autodesk products.
+author: Autodesk
+url: https://help.autodesk.com/view/ADSKMCP/ENU/?guid=ADSKMCP_KnowledgeMcp_autodesk_product_help_mcp_server_html
+category: research-and-docs
+tags:
+  - autodesk-help
+  - autodesk
+  - cad
+  - documentation
+capabilities:
+  - tools
+installations:
+  - name: Remote
+    description: >-
+      Connect to the official hosted Streamable HTTP MCP server (no authentication required)
+    config: |-
+      {
+        "url": "https://developer.api.autodesk.com/knowledge/public/v1/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

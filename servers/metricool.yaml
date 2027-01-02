@@ -1,0 +1,32 @@
+id: metricool
+name: Metricool
+description: >-
+  Official Metricool MCP server to schedule social posts and analyze social media performance.
+author: Metricool
+url: https://metricool.com/metricool-mcp-claude/
+category: communication
+tags:
+  - metricool
+  - social-media
+  - scheduling
+  - analytics
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://ai.metricool.com/mcp"
+      }
+    prerequisites:
+      - Metricool account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

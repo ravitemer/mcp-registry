@@ -1,0 +1,45 @@
+id: rubrik
+name: Rubrik
+description: Official Rubrik MCP server for the Rubrik Security Cloud GraphQL API.
+author: Rubrik
+url: https://github.com/rubrikinc/rubrik-mcp
+license: MIT
+category: monitoring-and-security
+tags:
+  - rubrik
+  - backup
+  - data-security
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run locally with uvx (rubrik-mcp)
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "rubrik-mcp"
+        ],
+        "env": {
+          "RSC_SERVICE_ACCOUNT_FILE": "${RSC_SERVICE_ACCOUNT_FILE}"
+        }
+      }
+    prerequisites:
+      - uv (Python package manager)
+      - Rubrik Security Cloud service account
+    parameters:
+      - name: Service Account File
+        key: RSC_SERVICE_ACCOUNT_FILE
+        description: Absolute path to your Rubrik Security Cloud service account JSON file
+        placeholder: /path/to/service_account.json
+        required: true
+        secret: false
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

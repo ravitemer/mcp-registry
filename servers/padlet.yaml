@@ -1,0 +1,33 @@
+id: padlet
+name: Padlet
+description: >-
+  Official Padlet MCP server to create padlets, read and write posts, and manage collaborators.
+author: Padlet
+url: https://padlet.com/llms.txt
+officialRegistryName: com.padlet/padlet
+category: productivity
+tags:
+  - padlet
+  - whiteboard
+  - education
+  - collaboration
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.padlet.com/"
+      }
+    prerequisites:
+      - Padlet account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

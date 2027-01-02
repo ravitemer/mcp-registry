@@ -1,0 +1,33 @@
+id: wavespeed
+name: WaveSpeed AI
+description: >-
+  Official WaveSpeed AI MCP server to run image, video, audio, and 3D generation models.
+author: WaveSpeed AI
+url: https://github.com/WaveSpeedAI/mcp-server
+officialRegistryName: ai.wavespeed/mcp
+category: design-and-media
+tags:
+  - wavespeed
+  - image-generation
+  - video-generation
+  - models
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://api.wavespeed.ai/mcp"
+      }
+    prerequisites:
+      - WaveSpeed AI account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

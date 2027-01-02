@@ -1,0 +1,33 @@
+id: harvest
+name: Harvest
+description: >-
+  Official Harvest MCP server to track time and work with projects, clients, and expenses in
+  Harvest.
+author: Harvest
+url: https://support.getharvest.com/hc/en-us/articles/46293697226381-Harvest-MCP
+category: productivity
+tags:
+  - harvest
+  - time-tracking
+  - invoicing
+  - projects
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://api.harvestapp.com/mcp"
+      }
+    prerequisites:
+      - Harvest account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

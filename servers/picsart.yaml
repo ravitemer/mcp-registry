@@ -1,0 +1,32 @@
+id: picsart
+name: Picsart
+description: Official Picsart MCP server to generate and edit images, video, and audio.
+author: Picsart
+url: https://picsart.com
+officialRegistryName: com.picsart.api/gen-ai
+category: design-and-media
+tags:
+  - picsart
+  - image-generation
+  - video
+  - photo-editing
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://api.picsart.com/gen-ai/mcp"
+      }
+    prerequisites:
+      - Picsart account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

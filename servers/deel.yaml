@@ -1,0 +1,33 @@
+id: deel
+name: Deel
+description: >-
+  Official Deel MCP server to access contracts, people, time off, and global employment cost data
+  in Deel.
+author: Deel
+url: https://developer.deel.com/mcp/introduction
+category: productivity
+tags:
+  - deel
+  - hr
+  - payroll
+  - contracts
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://api.letsdeel.com/mcp"
+      }
+    prerequisites:
+      - Deel account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

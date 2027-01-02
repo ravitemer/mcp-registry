@@ -1,0 +1,64 @@
+id: zscaler
+name: Zscaler
+description: >-
+  Official Zscaler MCP server for the Zero Trust Exchange, covering ZPA, ZIA, and ZDX. Read-only
+  by default.
+author: Zscaler
+url: https://github.com/zscaler/zscaler-mcp-server
+license: MIT
+category: monitoring-and-security
+tags:
+  - zscaler
+  - zero-trust
+  - network-security
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run locally with uvx (zscaler-mcp)
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "zscaler-mcp"
+        ],
+        "env": {
+          "ZSCALER_CLIENT_ID": "${ZSCALER_CLIENT_ID}",
+          "ZSCALER_CLIENT_SECRET": "${ZSCALER_CLIENT_SECRET}",
+          "ZSCALER_CUSTOMER_ID": "${ZSCALER_CUSTOMER_ID}",
+          "ZSCALER_VANITY_DOMAIN": "${ZSCALER_VANITY_DOMAIN}"
+        }
+      }
+    prerequisites:
+      - uv (Python package manager)
+      - Zscaler OneAPI credentials
+    parameters:
+      - name: Zscaler Client ID
+        key: ZSCALER_CLIENT_ID
+        description: OneAPI client ID
+        required: true
+        secret: false
+      - name: Zscaler Client Secret
+        key: ZSCALER_CLIENT_SECRET
+        description: OneAPI client secret
+        required: true
+        secret: true
+      - name: Zscaler Customer ID
+        key: ZSCALER_CUSTOMER_ID
+        description: Zscaler customer ID
+        required: true
+        secret: false
+      - name: Zscaler Vanity Domain
+        key: ZSCALER_VANITY_DOMAIN
+        description: Vanity domain of your Zscaler organization
+        required: true
+        secret: false
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,33 @@
+id: clickfunnels
+name: ClickFunnels
+description: >-
+  Official ClickFunnels MCP server to work with funnels, contacts, products, and orders in
+  ClickFunnels.
+author: ClickFunnels
+url: https://support.myclickfunnels.com/docs/clickfunnels-mcp-server-beta-1/
+category: finance-and-payments
+tags:
+  - clickfunnels
+  - funnels
+  - marketing
+  - commerce
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://agents.myclickfunnels.com/mcp"
+      }
+    prerequisites:
+      - ClickFunnels account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,31 @@
+id: read_ai
+name: Read AI
+description: Official Read AI MCP server to access meeting notes, transcripts, and summaries.
+author: Read AI
+url: https://www.read.ai/mcp
+category: communication
+tags:
+  - read-ai
+  - meetings
+  - transcripts
+  - notes
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://api.read.ai/mcp"
+      }
+    prerequisites:
+      - Read AI account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

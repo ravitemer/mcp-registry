@@ -1,0 +1,34 @@
+id: avalara
+name: Avalara AvaTax
+description: >-
+  Official Avalara AvaTax MCP server to calculate sales tax and work with tax transactions in
+  AvaTax.
+author: Avalara
+url: https://github.com/avadev/mcp
+officialRegistryName: com.avalara/avatax
+category: finance-and-payments
+tags:
+  - avalara
+  - tax
+  - compliance
+  - ecommerce
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.avalara.com/avatax"
+      }
+    prerequisites:
+      - Avalara AvaTax account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

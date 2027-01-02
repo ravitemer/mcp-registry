@@ -1,0 +1,32 @@
+id: livestorm
+name: Livestorm
+description: >-
+  Official Livestorm MCP server to work with webinars, events, and registrants in Livestorm.
+author: Livestorm
+url: https://developers.livestorm.co/docs/model-context-protocol-mcp
+category: communication
+tags:
+  - livestorm
+  - webinars
+  - events
+  - video
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.livestorm.co/mcp"
+      }
+    prerequisites:
+      - Livestorm account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

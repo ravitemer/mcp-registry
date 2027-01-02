@@ -1,0 +1,32 @@
+id: suprsend
+name: SuprSend
+description: >-
+  Official SuprSend MCP server to manage notification users, lists, workflows, and templates.
+author: SuprSend
+url: https://github.com/suprsend/mcp
+officialRegistryName: com.suprsend/mcp
+category: communication
+tags:
+  - suprsend
+  - notifications
+  - workflows
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.suprsend.com/mcp"
+      }
+    prerequisites:
+      - SuprSend account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

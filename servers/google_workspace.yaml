@@ -1,0 +1,55 @@
+id: google_workspace
+name: Google Workspace (Community)
+description: >-
+  Community Google Workspace MCP server for Gmail, Drive, Calendar, Docs, Sheets, and Slides,
+  self-hosted with your own OAuth client.
+author: taylorwilsdon
+url: https://github.com/taylorwilsdon/google_workspace_mcp
+license: MIT
+category: productivity
+tags:
+  - google-workspace
+  - gmail
+  - google-drive
+  - google-calendar
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run locally with uvx (workspace-mcp)
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "workspace-mcp",
+          "--tool-tier",
+          "core"
+        ],
+        "env": {
+          "GOOGLE_OAUTH_CLIENT_ID": "${GOOGLE_OAUTH_CLIENT_ID}",
+          "GOOGLE_OAUTH_CLIENT_SECRET": "${GOOGLE_OAUTH_CLIENT_SECRET}"
+        }
+      }
+    prerequisites:
+      - uv (Python package manager)
+      - Google Cloud OAuth client
+    parameters:
+      - name: Google OAuth Client ID
+        key: GOOGLE_OAUTH_CLIENT_ID
+        description: Client ID from your Google Cloud project
+        required: true
+        secret: false
+      - name: Google OAuth Client Secret
+        key: GOOGLE_OAUTH_CLIENT_SECRET
+        description: Client secret from your Google Cloud project
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: oauth
+    recommended: true
+status: active
+official: false
+featured: false
+verified: false
+sponsored: false

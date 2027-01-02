@@ -1,0 +1,33 @@
+id: altmetric
+name: Altmetric
+description: >-
+  Official Altmetric MCP server to track research attention across news, policy, and social media.
+author: Altmetric
+url: https://github.com/altmetric/altmetric-mcp
+officialRegistryName: com.altmetric.mcp/altmetric-mcp
+category: research-and-docs
+tags:
+  - altmetric
+  - research-metrics
+  - citations
+  - scholarly
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.altmetric.com/mcp"
+      }
+    prerequisites:
+      - Altmetric account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

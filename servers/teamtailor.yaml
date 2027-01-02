@@ -1,0 +1,32 @@
+id: teamtailor
+name: Teamtailor
+description: >-
+  Official Teamtailor MCP server to work with jobs, candidates, and recruiting data in Teamtailor.
+author: Teamtailor
+url: https://support.teamtailor.com/en/articles/15842409-connect-an-ai-assistant-to-teamtailor-using-mcp
+category: productivity
+tags:
+  - teamtailor
+  - recruiting
+  - ats
+  - hr
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.teamtailor.com/mcp"
+      }
+    prerequisites:
+      - Teamtailor account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

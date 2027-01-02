@@ -1,0 +1,33 @@
+id: elastic_email
+name: Elastic Email
+description: >-
+  Official Elastic Email MCP server to send email and manage contacts, templates, and campaigns.
+author: Elastic Email
+url: https://github.com/ElasticEmail/elasticemail-mcp-server
+officialRegistryName: com.elasticemail/mcp
+category: communication
+tags:
+  - elastic-email
+  - email
+  - campaigns
+  - transactional-email
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.elasticemail.com"
+      }
+    prerequisites:
+      - Elastic Email account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

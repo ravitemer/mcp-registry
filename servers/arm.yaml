@@ -1,0 +1,39 @@
+id: arm
+name: Arm
+description: >-
+  Official Arm MCP server for code migration, optimization, and Arm architecture guidance.
+author: Arm
+url: https://github.com/arm/mcp
+license: Apache-2.0
+category: developer-tools
+tags:
+  - arm
+  - migration
+  - performance
+capabilities:
+  - tools
+installations:
+  - name: Docker
+    description: Run locally with Docker (armlimited/arm-mcp)
+    config: |-
+      {
+        "command": "docker",
+        "args": [
+          "run",
+          "--rm",
+          "-i",
+          "--pull=always",
+          "armlimited/arm-mcp"
+        ]
+      }
+    prerequisites:
+      - Docker
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

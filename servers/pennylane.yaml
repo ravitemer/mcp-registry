@@ -1,0 +1,33 @@
+id: pennylane
+name: Pennylane
+description: >-
+  Official Pennylane MCP server to work with accounting, invoices, and financial data in
+  Pennylane.
+author: Pennylane
+url: https://pennylane-mcp.readme.io/docs/getting-started
+category: finance-and-payments
+tags:
+  - pennylane
+  - accounting
+  - invoicing
+  - france
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.pennylane.com/mcp"
+      }
+    prerequisites:
+      - Pennylane account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

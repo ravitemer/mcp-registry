@@ -1,0 +1,34 @@
+id: anima
+name: Anima
+description: >-
+  Official Anima MCP server to connect coding agents to Anima Playground, Figma, and a design
+  system.
+author: Anima
+url: https://github.com/AnimaApp/mcp-server-guide
+officialRegistryName: io.github.AnimaApp/anima
+category: design-and-media
+tags:
+  - anima
+  - design-to-code
+  - figma
+  - frontend
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://public-api.animaapp.com/v1/mcp"
+      }
+    prerequisites:
+      - Anima account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

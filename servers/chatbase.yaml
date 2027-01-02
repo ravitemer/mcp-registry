@@ -1,0 +1,33 @@
+id: chatbase
+name: Chatbase
+description: >-
+  Official Chatbase MCP server to manage Chatbase AI support agents and their conversations.
+author: Chatbase
+url: https://www.chatbase.co/docs/developer-guides/mcp
+officialRegistryName: co.chatbase/chatbase
+category: communication
+tags:
+  - chatbase
+  - customer-support
+  - chatbot
+  - ai-agents
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.chatbase.co/api/mcp"
+      }
+    prerequisites:
+      - Chatbase account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,32 @@
+id: tomorrow_io
+name: Tomorrow.io Weather
+description: >-
+  Official Tomorrow.io Weather MCP server to show current conditions, forecasts, and air quality.
+author: Tomorrow.io
+url: https://docs.tomorrow.io/reference/mcp-app
+category: data-and-analytics
+tags:
+  - tomorrow-io
+  - weather
+  - forecast
+  - air-quality
+capabilities:
+  - tools
+installations:
+  - name: Remote
+    description: >-
+      Connect to the official hosted Streamable HTTP MCP server (no authentication required)
+    config: |-
+      {
+        "url": "https://api.tomorrow.io/v4/weather-intelligence/mcp"
+      }
+    prerequisites: []
+    transports:
+      - streamable-http
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

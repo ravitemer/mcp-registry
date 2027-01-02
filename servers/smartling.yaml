@@ -1,0 +1,32 @@
+id: smartling
+name: Smartling
+description: Official Smartling MCP server to manage translation jobs and localization projects.
+author: Smartling
+url: https://help.smartling.com/hc/en-us/articles/38948520627227-Smartling-MCP-Server-Connect-Your-AI-Chat-Tools-to-Smartling
+officialRegistryName: com.smartling/smartling-mcp-server
+category: developer-tools
+tags:
+  - smartling
+  - localization
+  - translation
+  - i18n
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.smartling.com/mcp"
+      }
+    prerequisites:
+      - Smartling account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

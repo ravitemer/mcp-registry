@@ -1,0 +1,32 @@
+id: drata
+name: Drata
+description: >-
+  Official Drata MCP server to work with compliance controls, evidence, and audit readiness data.
+author: Drata
+url: https://help.drata.com/en/articles/13379899-drata-mcp-setup-usage-guide
+category: monitoring-and-security
+tags:
+  - drata
+  - compliance
+  - security
+  - audit
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.drata.com/mcp"
+      }
+    prerequisites:
+      - Drata account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

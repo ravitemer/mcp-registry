@@ -1,0 +1,32 @@
+id: levels_fyi
+name: Levels.fyi
+description: Official Levels.fyi MCP server to explore salary, level, and job data.
+author: Levels.fyi
+url: https://github.com/Levels-fyi/levels-fyi-plugin
+officialRegistryName: fyi.levels/levels-fyi
+category: data-and-analytics
+tags:
+  - levels-fyi
+  - salaries
+  - compensation
+  - jobs
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.levels.fyi/"
+      }
+    prerequisites:
+      - Levels.fyi account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

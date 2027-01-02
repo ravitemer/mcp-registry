@@ -1,0 +1,55 @@
+id: fabric_rti
+name: Microsoft Fabric Real-Time Intelligence
+description: >-
+  Official Microsoft Fabric RTI MCP server to query Eventhouse and Azure Data Explorer with KQL.
+author: Microsoft
+url: https://github.com/microsoft/fabric-rti-mcp
+license: MIT
+category: data-and-analytics
+tags:
+  - microsoft-fabric
+  - kusto
+  - kql
+  - azure-data-explorer
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run locally with uvx (microsoft-fabric-rti-mcp)
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "microsoft-fabric-rti-mcp"
+        ],
+        "env": {
+          "KUSTO_SERVICE_URI": "${KUSTO_SERVICE_URI}",
+          "KUSTO_SERVICE_DEFAULT_DB": "${KUSTO_SERVICE_DEFAULT_DB}",
+          "FABRIC_API_BASE": "https://api.fabric.microsoft.com/v1"
+        }
+      }
+    prerequisites:
+      - uv (Python package manager)
+      - Azure credentials
+    parameters:
+      - name: Kusto Service URI
+        key: KUSTO_SERVICE_URI
+        description: URI of your Eventhouse or Azure Data Explorer cluster
+        placeholder: https://help.kusto.windows.net/
+        required: true
+        secret: false
+      - name: Default Database
+        key: KUSTO_SERVICE_DEFAULT_DB
+        description: Database to query by default
+        placeholder: Samples
+        required: true
+        secret: false
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

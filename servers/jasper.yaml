@@ -1,0 +1,33 @@
+id: jasper
+name: Jasper
+description: >-
+  Official Jasper MCP server to create on-brand marketing content and analyze AI search
+  visibility.
+author: Jasper
+url: https://developers.jasper.ai/docs/jasper-mcp-server
+category: ai-and-memory
+tags:
+  - jasper
+  - marketing
+  - content
+  - brand-voice
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.jasper.ai/"
+      }
+    prerequisites:
+      - Jasper account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

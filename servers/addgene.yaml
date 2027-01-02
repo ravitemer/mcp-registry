@@ -1,0 +1,31 @@
+id: addgene
+name: Addgene
+description: Official Addgene MCP server to search plasmids and repository data at Addgene.
+author: Addgene
+url: https://help.addgene.org/hc/en-us/articles/48534756585869-How-do-I-use-the-Addgene-MCP-Connector
+category: research-and-docs
+tags:
+  - addgene
+  - biology
+  - plasmids
+  - life-sciences
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp-server.addgene.org/mcp"
+      }
+    prerequisites:
+      - Addgene account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

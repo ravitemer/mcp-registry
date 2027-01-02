@@ -1,0 +1,34 @@
+id: frame_io
+name: Frame.io
+description: >-
+  Official Frame.io MCP server to find and organize media, review comments, and create share
+  links.
+author: Frame.io
+url: https://github.com/Frameio/mcp
+officialRegistryName: io.frame.mcp/frameio
+category: design-and-media
+tags:
+  - frame-io
+  - video
+  - review
+  - adobe
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.frame.io/v1/mcp"
+      }
+    prerequisites:
+      - Frame.io account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

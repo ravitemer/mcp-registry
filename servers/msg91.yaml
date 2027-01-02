@@ -1,0 +1,34 @@
+id: msg91
+name: MSG91
+description: >-
+  Official MSG91 MCP server to find and call MSG91 APIs for SMS, OTP, WhatsApp, email, and voice.
+author: MSG91
+url: https://github.com/walkover-mcp/msg91
+officialRegistryName: com.msg91.mcp/mcp
+category: communication
+tags:
+  - msg91
+  - sms
+  - otp
+  - whatsapp
+  - india
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.msg91.com/mcp"
+      }
+    prerequisites:
+      - MSG91 account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

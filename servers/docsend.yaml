@@ -1,0 +1,33 @@
+id: docsend
+name: DocSend
+description: >-
+  Official DocSend MCP server to work with shared documents, links, and viewer analytics in
+  DocSend.
+author: Dropbox DocSend
+url: https://help.dropbox.com/integrations/connect-docsend-mcp-server
+category: productivity
+tags:
+  - docsend
+  - document-sharing
+  - analytics
+  - dropbox
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://docsend.com/mcp"
+      }
+    prerequisites:
+      - DocSend account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

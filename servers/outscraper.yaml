@@ -1,0 +1,33 @@
+id: outscraper
+name: Outscraper
+description: >-
+  Official Outscraper MCP server to extract business listings, reviews, and other public web data.
+author: Outscraper
+url: https://github.com/outscraper/outscraper-mcp-server
+officialRegistryName: io.github.outscraper/outscraper-mcp-server
+category: search-and-web
+tags:
+  - outscraper
+  - scraping
+  - google-maps
+  - enrichment
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://api.outscraper.com/mcp"
+      }
+    prerequisites:
+      - Outscraper account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

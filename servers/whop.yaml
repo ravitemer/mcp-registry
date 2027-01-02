@@ -1,0 +1,33 @@
+id: whop
+name: Whop
+description: >-
+  Official Whop MCP server to manage products, payments, members, courses, and analytics on Whop.
+author: Whop
+url: https://github.com/whopio/whop-mcp-server
+officialRegistryName: com.whop/mcp
+category: finance-and-payments
+tags:
+  - whop
+  - creators
+  - payments
+  - memberships
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.whop.com/mcp"
+      }
+    prerequisites:
+      - Whop account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

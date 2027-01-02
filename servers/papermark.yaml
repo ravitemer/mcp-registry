@@ -1,0 +1,33 @@
+id: papermark
+name: Papermark
+description: >-
+  Official Papermark MCP server to manage shared documents, data rooms, and viewer analytics.
+author: Papermark
+url: https://www.papermark.com/docs/mcp
+officialRegistryName: com.papermark/mcp
+category: productivity
+tags:
+  - papermark
+  - document-sharing
+  - data-room
+  - analytics
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.papermark.com/mcp"
+      }
+    prerequisites:
+      - Papermark account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

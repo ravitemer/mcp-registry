@@ -1,0 +1,33 @@
+id: process_street
+name: Process Street
+description: >-
+  Official Process Street MCP server to run and manage workflows, tasks, and process documents.
+author: Process Street
+url: https://www.process.st/help/docs/mcp-server/
+officialRegistryName: st.process/mcp
+category: productivity
+tags:
+  - process-street
+  - workflows
+  - checklists
+  - process-management
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.process.st/"
+      }
+    prerequisites:
+      - Process Street account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

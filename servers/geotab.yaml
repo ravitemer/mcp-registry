@@ -1,0 +1,31 @@
+id: geotab
+name: MyGeotab
+description: Official MyGeotab MCP server to query fleet vehicles, trips, and telematics data.
+author: Geotab
+url: https://developers.geotab.com/ai/mcp/mygeotab/
+category: data-and-analytics
+tags:
+  - geotab
+  - fleet
+  - telematics
+  - iot
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.geotab.com/mygeotab"
+      }
+    prerequisites:
+      - MyGeotab account with Geotab Unified Login
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,34 @@
+id: locize
+name: Locize
+description: >-
+  Official Locize MCP server to read and update translations with glossary and style guide
+  context.
+author: Locize
+url: https://github.com/locize/locize-mcp
+officialRegistryName: app.locize.mcp/server
+category: developer-tools
+tags:
+  - locize
+  - localization
+  - translation
+  - i18n
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.locize.app"
+      }
+    prerequisites:
+      - Locize account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

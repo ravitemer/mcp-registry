@@ -1,0 +1,52 @@
+id: unleash
+name: Unleash
+description: Official Unleash MCP server to create, evaluate, and clean up feature flags.
+author: Unleash
+url: https://github.com/Unleash/unleash-mcp
+officialRegistryName: io.getunleash/unleash-mcp
+license: MIT
+category: developer-tools
+tags:
+  - unleash
+  - feature-flags
+  - release-management
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run locally with npx (@unleash/mcp)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@unleash/mcp"
+        ],
+        "env": {
+          "UNLEASH_BASE_URL": "${UNLEASH_BASE_URL}",
+          "UNLEASH_PAT": "${UNLEASH_PAT}"
+        }
+      }
+    prerequisites:
+      - Node.js
+      - Unleash instance
+    parameters:
+      - name: Unleash Base URL
+        key: UNLEASH_BASE_URL
+        description: Your Unleash instance URL (local or hosted)
+        required: true
+        secret: false
+      - name: Unleash PAT
+        key: UNLEASH_PAT
+        description: Unleash personal access token
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

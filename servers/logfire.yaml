@@ -1,0 +1,47 @@
+id: logfire
+name: Pydantic Logfire
+description: Official Pydantic Logfire MCP server to query traces, metrics, and logs.
+author: Pydantic
+url: https://pydantic.dev/docs/logfire/guides/mcp-server
+officialRegistryName: dev.pydantic/logfire
+category: monitoring-and-security
+tags:
+  - logfire
+  - pydantic
+  - observability
+  - opentelemetry
+capabilities:
+  - tools
+installations:
+  - name: Remote US (OAuth)
+    description: >-
+      Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth (US
+      region)
+    config: |-
+      {
+        "url": "https://logfire-us.pydantic.dev/mcp"
+      }
+    prerequisites:
+      - Logfire account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: Remote EU (OAuth)
+    description: >-
+      Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth (EU
+      region)
+    config: |-
+      {
+        "url": "https://logfire-eu.pydantic.dev/mcp"
+      }
+    prerequisites:
+      - Logfire account
+    transports:
+      - streamable-http
+    auth: oauth
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,49 @@
+id: snyk_api_web
+name: Snyk API & Web
+description: >-
+  Official Snyk API & Web MCP server to onboard targets, run DAST scans, and triage findings.
+author: Snyk
+url: https://github.com/snyk/saw-mcp
+license: Apache-2.0
+category: monitoring-and-security
+tags:
+  - snyk
+  - dast
+  - security
+  - web-scanning
+capabilities:
+  - tools
+installations:
+  - name: UVX
+    description: Run locally with uvx (from the snyk/saw-mcp repository)
+    config: |-
+      {
+        "command": "uvx",
+        "args": [
+          "--from",
+          "git+https://github.com/snyk/saw-mcp.git",
+          "saw-mcp"
+        ],
+        "env": {
+          "MCP_SAW_API_KEY": "${MCP_SAW_API_KEY}"
+        }
+      }
+    prerequisites:
+      - uv (Python package manager)
+      - Git
+      - Snyk API & Web account
+    parameters:
+      - name: Snyk API & Web API Key
+        key: MCP_SAW_API_KEY
+        description: API key from Snyk API & Web
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,46 @@
+id: samsara
+name: Samsara
+description: Official Samsara MCP server to query fleet, safety, and operations data in Samsara.
+author: Samsara
+url: https://kb.samsara.com/hc/en-us/articles/48597600073357-Samsara-MCP
+category: data-and-analytics
+tags:
+  - samsara
+  - fleet
+  - telematics
+  - iot
+capabilities:
+  - tools
+installations:
+  - name: Remote US (OAuth)
+    description: >-
+      Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth (US
+      region)
+    config: |-
+      {
+        "url": "https://mcp.samsara.com/v2/mcp"
+      }
+    prerequisites:
+      - Samsara account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+  - name: Remote EU (OAuth)
+    description: >-
+      Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth (EU
+      region)
+    config: |-
+      {
+        "url": "https://mcp.eu.samsara.com/v2/mcp"
+      }
+    prerequisites:
+      - Samsara account
+    transports:
+      - streamable-http
+    auth: oauth
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

@@ -1,0 +1,46 @@
+id: black_duck
+name: Black Duck
+description: >-
+  Official Black Duck MCP server to scan code for security issues with Black Duck Signal.
+author: Black Duck
+url: https://github.com/blackducksoftware/mcp-server
+license: MIT
+category: monitoring-and-security
+tags:
+  - black-duck
+  - security
+  - code-scanning
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run locally with npx (@black-duck/mcp-server)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@black-duck/mcp-server"
+        ],
+        "env": {
+          "BLACKDUCK_MCP_GATEWAY_KEY": "${BLACKDUCK_MCP_GATEWAY_KEY}"
+        }
+      }
+    prerequisites:
+      - Node.js
+      - Black Duck Signal access
+    parameters:
+      - name: Black Duck Gateway Key
+        key: BLACKDUCK_MCP_GATEWAY_KEY
+        description: API key for the Black Duck MCP gateway
+        required: true
+        secret: true
+    transports:
+      - stdio
+    auth: api-key
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

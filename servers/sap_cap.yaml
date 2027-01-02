@@ -1,0 +1,38 @@
+id: sap_cap
+name: SAP CAP
+description: >-
+  Official MCP server for the SAP Cloud Application Programming Model to search CDS models and CAP
+  docs.
+author: SAP
+url: https://github.com/cap-js/mcp-server
+license: Apache-2.0
+category: developer-tools
+tags:
+  - sap
+  - cap
+  - cds
+  - documentation
+capabilities:
+  - tools
+installations:
+  - name: NPX
+    description: Run locally with npx (@cap-js/mcp-server)
+    config: |-
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@cap-js/mcp-server"
+        ]
+      }
+    prerequisites:
+      - Node.js
+    transports:
+      - stdio
+    auth: none
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

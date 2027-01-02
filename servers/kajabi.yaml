@@ -1,0 +1,33 @@
+id: kajabi
+name: Kajabi
+description: >-
+  Official Kajabi MCP server to work with courses, contacts, offers, and sales in Kajabi.
+author: Kajabi
+url: https://help.kajabi.com/articles/api-integrations/connect-kajabi-to-claude-or-chatgpt
+officialRegistryName: com.kajabi/kajabi
+category: finance-and-payments
+tags:
+  - kajabi
+  - creators
+  - courses
+  - commerce
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.kajabi.com/mcp"
+      }
+    prerequisites:
+      - Kajabi account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

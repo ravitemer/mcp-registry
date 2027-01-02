@@ -1,0 +1,33 @@
+id: listen_notes
+name: Listen Notes
+description: >-
+  Official Listen Notes MCP server to search podcasts and episodes and transcribe audio.
+author: Listen Notes
+url: https://github.com/PodcastAPI/skills
+officialRegistryName: com.listennotes/mcp
+category: search-and-web
+tags:
+  - listen-notes
+  - podcasts
+  - search
+  - transcription
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp.listennotes.com/mcp/"
+      }
+    prerequisites:
+      - Listen Notes API account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

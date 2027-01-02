@@ -1,0 +1,32 @@
+id: superhuman_docs
+name: Superhuman Docs
+description: >-
+  Official Superhuman Docs MCP server to read and edit docs, pages, and tables in Superhuman Docs.
+author: Superhuman
+url: https://help.superhuman.com/hc/en-us/articles/46210076980365-Connect-to-the-Superhuman-Docs-MCP
+category: productivity
+tags:
+  - superhuman-docs
+  - docs
+  - tables
+  - workspace
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://docs.superhuman.com/apis/mcp"
+      }
+    prerequisites:
+      - Superhuman Docs account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

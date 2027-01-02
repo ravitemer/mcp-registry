@@ -1,0 +1,35 @@
+id: sprites
+name: Sprites
+description: >-
+  Official Sprites MCP server to create and manage persistent Linux sandboxes on Fly.io for
+  running code and agents.
+author: Fly.io
+url: https://docs.sprites.dev/integrations/remote-mcp/
+officialRegistryName: dev.sprites/mcp
+category: cloud-infrastructure
+tags:
+  - sprites
+  - fly-io
+  - sandbox
+  - vm
+  - cloud
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://sprites.dev/mcp"
+      }
+    prerequisites:
+      - Fly.io account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

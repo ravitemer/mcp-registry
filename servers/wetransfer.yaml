@@ -1,0 +1,31 @@
+id: wetransfer
+name: WeTransfer
+description: >-
+  Official WeTransfer MCP server to send files and create WeTransfer links from an agent.
+author: WeTransfer
+url: https://docs.wetransfer.com/mcp
+category: productivity
+tags:
+  - wetransfer
+  - file-transfer
+  - file-sharing
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp-server.wetransfer.com/mcp"
+      }
+    prerequisites:
+      - WeTransfer account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false

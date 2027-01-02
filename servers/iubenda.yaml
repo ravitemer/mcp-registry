@@ -1,0 +1,31 @@
+id: iubenda
+name: iubenda
+description: Official iubenda MCP server to manage privacy policies and cookie banners.
+author: iubenda
+url: https://www.iubenda.com/en/help/222393-how-to-connect-iubenda-to-claude-and-chatgpt/
+category: monitoring-and-security
+tags:
+  - iubenda
+  - privacy
+  - gdpr
+  - compliance
+capabilities:
+  - tools
+installations:
+  - name: Remote (OAuth)
+    description: Connect to the official hosted Streamable HTTP MCP server and sign in with OAuth
+    config: |-
+      {
+        "url": "https://mcp-server.iubenda.com/mcp"
+      }
+    prerequisites:
+      - iubenda account
+    transports:
+      - streamable-http
+    auth: oauth
+    recommended: true
+status: active
+official: true
+featured: false
+verified: false
+sponsored: false
